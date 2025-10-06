@@ -1,0 +1,3194 @@
+VERSION 5.6 ;
+NAMESCASESENSITIVE ON ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "<>" ;
+DESIGN PWM ;
+UNITS DISTANCE MICRONS 100 ;
+
+DIEAREA ( -320 -300 ) ( 10480 9300 ) ;
+
+TRACKS Y -300 DO 97 STEP 100 LAYER metal1 ;
+TRACKS X -320.0 DO 136 STEP 80 LAYER metal2 ;
+TRACKS Y -300 DO 97 STEP 100 LAYER metal3 ;
+TRACKS X -320.0 DO 136 STEP 80 LAYER metal4 ;
+TRACKS Y -300 DO 97 STEP 100 LAYER metal5 ;
+TRACKS X -320.0 DO 68 STEP 160 LAYER metal6 ;
+
+
+VIAS 5 ;
+- viagen21_post
++ RECT metal1 ( -80 -20 ) ( 80 20 )
++ RECT metal2 ( -80 -20 ) ( 80 20 )
++ RECT via ( -45 -10 ) ( -25 10 )
++ RECT via ( 25 -10 ) ( 45 10 ) ;
+- viagen32_post
++ RECT metal3 ( -80 -20 ) ( 80 20 )
++ RECT metal2 ( -80 -20 ) ( 80 20 )
++ RECT via2 ( -45 -10 ) ( -25 10 )
++ RECT via2 ( 25 -10 ) ( 45 10 ) ;
+- viagen43_post
++ RECT metal3 ( -80 -20 ) ( 80 20 )
++ RECT metal4 ( -80 -20 ) ( 80 20 )
++ RECT via3 ( -50 -10 ) ( -30 10 )
++ RECT via3 ( 30 -10 ) ( 50 10 ) ;
+- viagen54_post
++ RECT metal5 ( -80 -20 ) ( 80 20 )
++ RECT metal4 ( -80 -20 ) ( 80 20 )
++ RECT via4 ( -45 -10 ) ( -25 10 )
++ RECT via4 ( 25 -10 ) ( 45 10 ) ;
+- viagen65_post
++ RECT metal5 ( -80 -25 ) ( 80 25 )
++ RECT metal6 ( -80 -25 ) ( 80 25 )
++ RECT via5 ( -65 -15 ) ( -35 15 )
++ RECT via5 ( 35 -15 ) ( 65 15 ) ;
+END VIAS
+
+COMPONENTS 286 ;
+- DFFPOSX1_2 DFFPOSX1 + PLACED ( 40 50 ) FS ;
+- NOR2X1_16 NOR2X1 + PLACED ( 1000 50 ) S ;
+- NAND2X1_6 NAND2X1 + PLACED ( 1240 50 ) FS ;
+- INVX2_7 INVX2 + PLACED ( 1480 50 ) FS ;
+- OAI21X1_3 OAI21X1 + PLACED ( 1640 50 ) FS ;
+- NAND2X1_5 NAND2X1 + PLACED ( 1960 50 ) FS ;
+- NOR2X1_11 NOR2X1 + PLACED ( 2200 50 ) FS ;
+- INVX1_9 INVX1 + PLACED ( 2440 50 ) FS ;
+- NOR2X1_17 NOR2X1 + PLACED ( 2600 50 ) S ;
+- FILL_0_0_0 FILL + PLACED ( 2840 50 ) FS ;
+- FILL_0_0_1 FILL + PLACED ( 2920 50 ) FS ;
+- AND2X2_5 AND2X2 + PLACED ( 3000 50 ) FS ;
+- NAND2X1_36 NAND2X1 + PLACED ( 3320 50 ) FS ;
+- INVX1_10 INVX1 + PLACED ( 3560 50 ) FS ;
+- NOR2X1_39 NOR2X1 + PLACED ( 3720 50 ) FS ;
+- NOR2X1_38 NOR2X1 + PLACED ( 3960 50 ) S ;
+- OAI21X1_25 OAI21X1 + PLACED ( 4200 50 ) S ;
+- NOR3X1_3 NOR3X1 + PLACED ( 4520 50 ) FS ;
+- INVX1_25 INVX1 + PLACED ( 5160 50 ) S ;
+- NAND2X1_35 NAND2X1 + PLACED ( 5320 50 ) S ;
+- INVX1_24 INVX1 + PLACED ( 5560 50 ) FS ;
+- NAND3X1_21 NAND3X1 + PLACED ( 5720 50 ) S ;
+- OAI21X1_24 OAI21X1 + PLACED ( 6040 50 ) FS ;
+- AOI21X1_22 AOI21X1 + PLACED ( 6360 50 ) FS ;
+- INVX2_1 INVX2 + PLACED ( 6680 50 ) S ;
+- FILL_0_1_0 FILL + PLACED ( 6840 50 ) S ;
+- FILL_0_1_1 FILL + PLACED ( 6920 50 ) S ;
+- DFFPOSX1_30 DFFPOSX1 + PLACED ( 7000 50 ) S ;
+- INVX1_19 INVX1 + PLACED ( 7960 50 ) FS ;
+- NAND3X1_17 NAND3X1 + PLACED ( 8120 50 ) FS ;
+- INVX1_20 INVX1 + PLACED ( 8440 50 ) S ;
+- INVX2_8 INVX2 + PLACED ( 8600 50 ) FS ;
+- OAI21X1_18 OAI21X1 + PLACED ( 8760 50 ) FS ;
+- AOI21X1_16 AOI21X1 + PLACED ( 9080 50 ) FS ;
+- DFFPOSX1_25 DFFPOSX1 + PLACED ( 9400 50 ) S ;
+- FILL_1_1 FILL + PLACED ( 10360 50 ) S ;
+- DFFPOSX1_4 DFFPOSX1 + PLACED ( 40 1050 ) N ;
+- NOR2X1_18 NOR2X1 + PLACED ( 1000 1050 ) FN ;
+- NAND3X1_9 NAND3X1 + PLACED ( 1240 1050 ) N ;
+- NOR2X1_13 NOR2X1 + PLACED ( 1560 1050 ) N ;
+- INVX1_11 INVX1 + PLACED ( 1800 1050 ) N ;
+- OAI21X1_1 OAI21X1 + PLACED ( 1960 1050 ) FN ;
+- DFFPOSX1_3 DFFPOSX1 + PLACED ( 2280 1050 ) FN ;
+- FILL_1_0_0 FILL + PLACED ( 3240 1050 ) N ;
+- FILL_1_0_1 FILL + PLACED ( 3320 1050 ) N ;
+- NAND2X1_37 NAND2X1 + PLACED ( 3400 1050 ) N ;
+- DFFPOSX1_33 DFFPOSX1 + PLACED ( 3640 1050 ) N ;
+- DFFPOSX1_32 DFFPOSX1 + PLACED ( 4600 1050 ) N ;
+- NOR2X1_5 NOR2X1 + PLACED ( 5560 1050 ) N ;
+- NAND3X1_4 NAND3X1 + PLACED ( 5800 1050 ) FN ;
+- INVX1_5 INVX1 + PLACED ( 6120 1050 ) FN ;
+- DFFPOSX1_31 DFFPOSX1 + PLACED ( 6280 1050 ) FN ;
+- FILL_1_1_0 FILL + PLACED ( 7240 1050 ) N ;
+- FILL_1_1_1 FILL + PLACED ( 7320 1050 ) N ;
+- AOI21X1_21 AOI21X1 + PLACED ( 7400 1050 ) N ;
+- OAI21X1_23 OAI21X1 + PLACED ( 7720 1050 ) N ;
+- NOR2X1_35 NOR2X1 + PLACED ( 8040 1050 ) N ;
+- NAND2X1_29 NAND2X1 + PLACED ( 8280 1050 ) FN ;
+- OAI21X1_17 OAI21X1 + PLACED ( 8520 1050 ) FN ;
+- AOI21X1_15 AOI21X1 + PLACED ( 8840 1050 ) N ;
+- NOR2X1_2 NOR2X1 + PLACED ( 9160 1050 ) N ;
+- DFFPOSX1_24 DFFPOSX1 + PLACED ( 9400 1050 ) FN ;
+- FILL_2_1 FILL + PLACED ( 10360 1050 ) N ;
+- DFFPOSX1_5 DFFPOSX1 + PLACED ( 40 2050 ) FS ;
+- CLKBUF1_5 CLKBUF1 + PLACED ( 1000 2050 ) S ;
+- NAND2X1_4 NAND2X1 + PLACED ( 1720 2050 ) FS ;
+- NOR2X1_12 NOR2X1 + PLACED ( 1960 2050 ) FS ;
+- NOR2X1_14 NOR2X1 + PLACED ( 2200 2050 ) FS ;
+- AND2X2_3 AND2X2 + PLACED ( 2440 2050 ) FS ;
+- AND2X2_4 AND2X2 + PLACED ( 2760 2050 ) FS ;
+- FILL_2_0_0 FILL + PLACED ( 3080 2050 ) S ;
+- FILL_2_0_1 FILL + PLACED ( 3160 2050 ) S ;
+- AOI21X1_2 AOI21X1 + PLACED ( 3240 2050 ) S ;
+- NAND3X1_7 NAND3X1 + PLACED ( 3560 2050 ) FS ;
+- OAI21X1_2 OAI21X1 + PLACED ( 3880 2050 ) S ;
+- AOI21X1_1 AOI21X1 + PLACED ( 4200 2050 ) S ;
+- INVX1_1 INVX1 + PLACED ( 4520 2050 ) S ;
+- AND2X2_1 AND2X2 + PLACED ( 4680 2050 ) S ;
+- NAND2X1_3 NAND2X1 + PLACED ( 5000 2050 ) S ;
+- NOR2X1_6 NOR2X1 + PLACED ( 5240 2050 ) FS ;
+- NOR2X1_37 NOR2X1 + PLACED ( 5480 2050 ) S ;
+- NAND3X1_20 NAND3X1 + PLACED ( 5720 2050 ) FS ;
+- DFFPOSX1_29 DFFPOSX1 + PLACED ( 6040 2050 ) S ;
+- FILL_2_1_0 FILL + PLACED ( 7000 2050 ) FS ;
+- FILL_2_1_1 FILL + PLACED ( 7080 2050 ) FS ;
+- CLKBUF1_1 CLKBUF1 + PLACED ( 7160 2050 ) FS ;
+- INVX2_9 INVX2 + PLACED ( 7880 2050 ) S ;
+- NAND2X1_30 NAND2X1 + PLACED ( 8040 2050 ) S ;
+- INVX1_18 INVX1 + PLACED ( 8280 2050 ) FS ;
+- DFFPOSX1_20 DFFPOSX1 + PLACED ( 8440 2050 ) FS ;
+- DFFPOSX1_21 DFFPOSX1 + PLACED ( 9400 2050 ) S ;
+- FILL_3_1 FILL + PLACED ( 10360 2050 ) S ;
+- INVX8_1 INVX8 + PLACED ( 40 3050 ) FN ;
+- AND2X2_6 AND2X2 + PLACED ( 440 3050 ) FN ;
+- XNOR2X1_1 XNOR2X1 + PLACED ( 760 3050 ) FN ;
+- INVX1_12 INVX1 + PLACED ( 1320 3050 ) N ;
+- INVX1_13 INVX1 + PLACED ( 1480 3050 ) N ;
+- NAND3X1_10 NAND3X1 + PLACED ( 1640 3050 ) FN ;
+- BUFX4_1 BUFX4 + PLACED ( 1960 3050 ) FN ;
+- AND2X2_2 AND2X2 + PLACED ( 2280 3050 ) FN ;
+- NAND3X1_8 NAND3X1 + PLACED ( 2600 3050 ) N ;
+- FILL_3_0_0 FILL + PLACED ( 2920 3050 ) FN ;
+- FILL_3_0_1 FILL + PLACED ( 3000 3050 ) FN ;
+- DFFPOSX1_26 DFFPOSX1 + PLACED ( 3080 3050 ) FN ;
+- INVX4_3 INVX4 + PLACED ( 4040 3050 ) FN ;
+- NAND2X1_33 NAND2X1 + PLACED ( 4280 3050 ) FN ;
+- NAND2X1_31 NAND2X1 + PLACED ( 4520 3050 ) FN ;
+- NAND3X1_3 NAND3X1 + PLACED ( 4760 3050 ) FN ;
+- NOR2X1_4 NOR2X1 + PLACED ( 5080 3050 ) N ;
+- NAND2X1_34 NAND2X1 + PLACED ( 5320 3050 ) FN ;
+- INVX1_21 INVX1 + PLACED ( 5560 3050 ) N ;
+- NAND3X1_18 NAND3X1 + PLACED ( 5720 3050 ) FN ;
+- INVX1_22 INVX1 + PLACED ( 6040 3050 ) N ;
+- OAI21X1_22 OAI21X1 + PLACED ( 6200 3050 ) FN ;
+- AOI21X1_20 AOI21X1 + PLACED ( 6520 3050 ) N ;
+- NAND3X1_19 NAND3X1 + PLACED ( 6840 3050 ) N ;
+- INVX1_23 INVX1 + PLACED ( 7160 3050 ) FN ;
+- FILL_3_1_0 FILL + PLACED ( 7320 3050 ) N ;
+- FILL_3_1_1 FILL + PLACED ( 7400 3050 ) N ;
+- OAI21X1_13 OAI21X1 + PLACED ( 7480 3050 ) N ;
+- AOI21X1_11 AOI21X1 + PLACED ( 7800 3050 ) FN ;
+- NOR2X1_3 NOR2X1 + PLACED ( 8120 3050 ) N ;
+- NAND3X1_1 NAND3X1 + PLACED ( 8360 3050 ) FN ;
+- NOR2X1_32 NOR2X1 + PLACED ( 8680 3050 ) N ;
+- NAND2X1_24 NAND2X1 + PLACED ( 8920 3050 ) FN ;
+- INVX1_2 INVX1 + PLACED ( 9160 3050 ) FN ;
+- INVX4_1 INVX4 + PLACED ( 9320 3050 ) FN ;
+- NAND2X1_25 NAND2X1 + PLACED ( 9560 3050 ) FN ;
+- OAI21X1_14 OAI21X1 + PLACED ( 9800 3050 ) FN ;
+- NAND2X1_23 NAND2X1 + PLACED ( 10120 3050 ) N ;
+- FILL_4_1 FILL + PLACED ( 10360 3050 ) N ;
+- AND2X2_7 AND2X2 + PLACED ( 40 4050 ) S ;
+- XNOR2X1_2 XNOR2X1 + PLACED ( 360 4050 ) FS ;
+- NOR3X1_1 NOR3X1 + PLACED ( 920 4050 ) S ;
+- OAI21X1_4 OAI21X1 + PLACED ( 1560 4050 ) FS ;
+- NAND2X1_7 NAND2X1 + PLACED ( 1880 4050 ) FS ;
+- NAND2X1_2 NAND2X1 + PLACED ( 2120 4050 ) FS ;
+- INVX2_6 INVX2 + PLACED ( 2360 4050 ) S ;
+- NOR2X1_10 NOR2X1 + PLACED ( 2520 4050 ) FS ;
+- NOR2X1_19 NOR2X1 + PLACED ( 2760 4050 ) FS ;
+- FILL_4_0_0 FILL + PLACED ( 3000 4050 ) S ;
+- FILL_4_0_1 FILL + PLACED ( 3080 4050 ) S ;
+- DFFPOSX1_6 DFFPOSX1 + PLACED ( 3160 4050 ) S ;
+- BUFX4_3 BUFX4 + PLACED ( 4120 4050 ) FS ;
+- AOI21X1_17 AOI21X1 + PLACED ( 4440 4050 ) S ;
+- OAI21X1_19 OAI21X1 + PLACED ( 4760 4050 ) S ;
+- AOI21X1_18 AOI21X1 + PLACED ( 5080 4050 ) S ;
+- OAI21X1_20 OAI21X1 + PLACED ( 5400 4050 ) S ;
+- NOR2X1_36 NOR2X1 + PLACED ( 5720 4050 ) S ;
+- NAND2X1_32 NAND2X1 + PLACED ( 5960 4050 ) S ;
+- INVX1_4 INVX1 + PLACED ( 6200 4050 ) S ;
+- INVX2_10 INVX2 + PLACED ( 6360 4050 ) S ;
+- DFFPOSX1_28 DFFPOSX1 + PLACED ( 6520 4050 ) S ;
+- FILL_4_1_0 FILL + PLACED ( 7480 4050 ) FS ;
+- FILL_4_1_1 FILL + PLACED ( 7560 4050 ) FS ;
+- AOI21X1_19 AOI21X1 + PLACED ( 7640 4050 ) FS ;
+- OAI21X1_21 OAI21X1 + PLACED ( 7960 4050 ) FS ;
+- INVX4_2 INVX4 + PLACED ( 8280 4050 ) FS ;
+- NAND2X1_28 NAND2X1 + PLACED ( 8520 4050 ) S ;
+- NAND2X1_26 NAND2X1 + PLACED ( 8760 4050 ) S ;
+- NOR2X1_34 NOR2X1 + PLACED ( 9000 4050 ) S ;
+- NAND3X1_2 NAND3X1 + PLACED ( 9240 4050 ) S ;
+- NAND2X1_27 NAND2X1 + PLACED ( 9560 4050 ) S ;
+- INVX1_3 INVX1 + PLACED ( 9800 4050 ) S ;
+- NOR2X1_33 NOR2X1 + PLACED ( 9960 4050 ) S ;
+- FILL_5_1 FILL + PLACED ( 10200 4050 ) S ;
+- FILL_5_2 FILL + PLACED ( 10280 4050 ) S ;
+- FILL_5_3 FILL + PLACED ( 10360 4050 ) S ;
+- DFFPOSX1_7 DFFPOSX1 + PLACED ( 40 5050 ) N ;
+- INVX2_5 INVX2 + PLACED ( 1000 5050 ) FN ;
+- NAND3X1_11 NAND3X1 + PLACED ( 1160 5050 ) FN ;
+- NOR2X1_20 NOR2X1 + PLACED ( 1480 5050 ) FN ;
+- NAND2X1_8 NAND2X1 + PLACED ( 1720 5050 ) N ;
+- OAI21X1_5 OAI21X1 + PLACED ( 1960 5050 ) N ;
+- NAND2X1_1 NAND2X1 + PLACED ( 2280 5050 ) FN ;
+- OR2X2_1 OR2X2 + PLACED ( 2520 5050 ) N ;
+- NAND2X1_9 NAND2X1 + PLACED ( 2840 5050 ) N ;
+- FILL_5_0_0 FILL + PLACED ( 3080 5050 ) N ;
+- FILL_5_0_1 FILL + PLACED ( 3160 5050 ) N ;
+- NAND2X1_10 NAND2X1 + PLACED ( 3240 5050 ) N ;
+- NOR2X1_21 NOR2X1 + PLACED ( 3480 5050 ) N ;
+- DFFPOSX1_9 DFFPOSX1 + PLACED ( 3720 5050 ) N ;
+- INVX2_4 INVX2 + PLACED ( 4680 5050 ) N ;
+- DFFPOSX1_27 DFFPOSX1 + PLACED ( 4840 5050 ) N ;
+- DFFPOSX1_14 DFFPOSX1 + PLACED ( 5800 5050 ) FN ;
+- DFFPOSX1_22 DFFPOSX1 + PLACED ( 6760 5050 ) N ;
+- FILL_5_1_0 FILL + PLACED ( 7720 5050 ) FN ;
+- FILL_5_1_1 FILL + PLACED ( 7800 5050 ) FN ;
+- AOI21X1_13 AOI21X1 + PLACED ( 7880 5050 ) FN ;
+- OAI21X1_15 OAI21X1 + PLACED ( 8200 5050 ) FN ;
+- NAND3X1_16 NAND3X1 + PLACED ( 8520 5050 ) N ;
+- OAI21X1_16 OAI21X1 + PLACED ( 8840 5050 ) N ;
+- AOI21X1_14 AOI21X1 + PLACED ( 9160 5050 ) N ;
+- DFFPOSX1_23 DFFPOSX1 + PLACED ( 9480 5050 ) N ;
+- BUFX2_1 BUFX2 + PLACED ( 40 6050 ) S ;
+- NOR2X1_15 NOR2X1 + PLACED ( 280 6050 ) FS ;
+- AOI21X1_3 AOI21X1 + PLACED ( 520 6050 ) S ;
+- DFFPOSX1_8 DFFPOSX1 + PLACED ( 840 6050 ) S ;
+- INVX1_8 INVX1 + PLACED ( 1800 6050 ) FS ;
+- BUFX4_4 BUFX4 + PLACED ( 1960 6050 ) S ;
+- DFFPOSX1_10 DFFPOSX1 + PLACED ( 2280 6050 ) FS ;
+- FILL_6_0_0 FILL + PLACED ( 3240 6050 ) FS ;
+- FILL_6_0_1 FILL + PLACED ( 3320 6050 ) FS ;
+- BUFX4_2 BUFX4 + PLACED ( 3400 6050 ) FS ;
+- NOR2X1_9 NOR2X1 + PLACED ( 3720 6050 ) S ;
+- CLKBUF1_4 CLKBUF1 + PLACED ( 3960 6050 ) S ;
+- NOR2X1_22 NOR2X1 + PLACED ( 4680 6050 ) S ;
+- NOR3X1_2 NOR3X1 + PLACED ( 4920 6050 ) FS ;
+- NAND3X1_6 NAND3X1 + PLACED ( 5560 6050 ) S ;
+- INVX2_3 INVX2 + PLACED ( 5880 6050 ) S ;
+- OAI21X1_9 OAI21X1 + PLACED ( 6040 6050 ) FS ;
+- NOR2X1_28 NOR2X1 + PLACED ( 6360 6050 ) S ;
+- NOR2X1_27 NOR2X1 + PLACED ( 6600 6050 ) S ;
+- NAND2X1_17 NAND2X1 + PLACED ( 6840 6050 ) S ;
+- OAI21X1_10 OAI21X1 + PLACED ( 7080 6050 ) FS ;
+- FILL_6_1_0 FILL + PLACED ( 7400 6050 ) FS ;
+- FILL_6_1_1 FILL + PLACED ( 7480 6050 ) FS ;
+- INVX1_7 INVX1 + PLACED ( 7560 6050 ) FS ;
+- NAND2X1_16 NAND2X1 + PLACED ( 7720 6050 ) FS ;
+- AOI21X1_7 AOI21X1 + PLACED ( 7960 6050 ) FS ;
+- OAI21X1_12 OAI21X1 + PLACED ( 8280 6050 ) S ;
+- AOI21X1_10 AOI21X1 + PLACED ( 8600 6050 ) S ;
+- NOR2X1_1 NOR2X1 + PLACED ( 8920 6050 ) S ;
+- NAND2X1_22 NAND2X1 + PLACED ( 9160 6050 ) FS ;
+- NAND2X1_21 NAND2X1 + PLACED ( 9400 6050 ) FS ;
+- XOR2X1_1 XOR2X1 + PLACED ( 9640 6050 ) S ;
+- INVX1_17 INVX1 + PLACED ( 10200 6050 ) FS ;
+- FILL_7_1 FILL + PLACED ( 10360 6050 ) S ;
+- DFFPOSX1_1 DFFPOSX1 + PLACED ( 40 7050 ) FN ;
+- DFFPOSX1_13 DFFPOSX1 + PLACED ( 1000 7050 ) N ;
+- AOI21X1_6 AOI21X1 + PLACED ( 1960 7050 ) FN ;
+- INVX1_14 INVX1 + PLACED ( 2280 7050 ) N ;
+- NAND2X1_12 NAND2X1 + PLACED ( 2440 7050 ) N ;
+- OAI21X1_6 OAI21X1 + PLACED ( 2680 7050 ) FN ;
+- FILL_7_0_0 FILL + PLACED ( 3000 7050 ) FN ;
+- FILL_7_0_1 FILL + PLACED ( 3080 7050 ) FN ;
+- AOI21X1_4 AOI21X1 + PLACED ( 3160 7050 ) FN ;
+- NOR2X1_24 NOR2X1 + PLACED ( 3480 7050 ) FN ;
+- INVX2_2 INVX2 + PLACED ( 3720 7050 ) N ;
+- NAND3X1_5 NAND3X1 + PLACED ( 3880 7050 ) FN ;
+- NOR2X1_7 NOR2X1 + PLACED ( 4200 7050 ) N ;
+- NAND2X1_13 NAND2X1 + PLACED ( 4440 7050 ) N ;
+- NOR2X1_26 NOR2X1 + PLACED ( 4680 7050 ) N ;
+- NAND2X1_20 NAND2X1 + PLACED ( 4920 7050 ) N ;
+- NAND2X1_15 NAND2X1 + PLACED ( 5160 7050 ) N ;
+- AND2X2_8 AND2X2 + PLACED ( 5400 7050 ) N ;
+- NOR2X1_8 NOR2X1 + PLACED ( 5720 7050 ) N ;
+- NAND2X1_19 NAND2X1 + PLACED ( 5960 7050 ) N ;
+- NOR2X1_30 NOR2X1 + PLACED ( 6200 7050 ) FN ;
+- NAND3X1_14 NAND3X1 + PLACED ( 6440 7050 ) FN ;
+- INVX1_15 INVX1 + PLACED ( 6760 7050 ) FN ;
+- NOR2X1_29 NOR2X1 + PLACED ( 6920 7050 ) N ;
+- FILL_7_1_0 FILL + PLACED ( 7160 7050 ) FN ;
+- FILL_7_1_1 FILL + PLACED ( 7240 7050 ) FN ;
+- DFFPOSX1_15 DFFPOSX1 + PLACED ( 7320 7050 ) FN ;
+- DFFPOSX1_18 DFFPOSX1 + PLACED ( 8280 7050 ) N ;
+- DFFPOSX1_19 DFFPOSX1 + PLACED ( 9240 7050 ) FN ;
+- NOR2X1_31 NOR2X1 + PLACED ( 10200 7050 ) FN ;
+- DFFPOSX1_12 DFFPOSX1 + PLACED ( 40 8050 ) FS ;
+- AOI21X1_5 AOI21X1 + PLACED ( 1000 8050 ) FS ;
+- OAI21X1_8 OAI21X1 + PLACED ( 1320 8050 ) S ;
+- CLKBUF1_2 CLKBUF1 + PLACED ( 1640 8050 ) FS ;
+- NAND3X1_13 NAND3X1 + PLACED ( 2360 8050 ) FS ;
+- FILL_8_0_0 FILL + PLACED ( 2680 8050 ) FS ;
+- FILL_8_0_1 FILL + PLACED ( 2760 8050 ) FS ;
+- DFFPOSX1_11 DFFPOSX1 + PLACED ( 2840 8050 ) FS ;
+- NAND3X1_12 NAND3X1 + PLACED ( 3800 8050 ) FS ;
+- OAI21X1_7 OAI21X1 + PLACED ( 4120 8050 ) FS ;
+- NOR2X1_25 NOR2X1 + PLACED ( 4440 8050 ) S ;
+- NAND2X1_14 NAND2X1 + PLACED ( 4680 8050 ) FS ;
+- INVX1_6 INVX1 + PLACED ( 4920 8050 ) FS ;
+- NOR2X1_23 NOR2X1 + PLACED ( 5080 8050 ) FS ;
+- NAND2X1_11 NAND2X1 + PLACED ( 5320 8050 ) S ;
+- CLKBUF1_3 CLKBUF1 + PLACED ( 5560 8050 ) FS ;
+- DFFPOSX1_17 DFFPOSX1 + PLACED ( 6280 8050 ) S ;
+- FILL_8_1_0 FILL + PLACED ( 7240 8050 ) S ;
+- FILL_8_1_1 FILL + PLACED ( 7320 8050 ) S ;
+- NAND2X1_18 NAND2X1 + PLACED ( 7400 8050 ) S ;
+- AOI21X1_9 AOI21X1 + PLACED ( 7640 8050 ) S ;
+- INVX1_16 INVX1 + PLACED ( 7960 8050 ) FS ;
+- NAND3X1_15 NAND3X1 + PLACED ( 8120 8050 ) FS ;
+- OAI21X1_11 OAI21X1 + PLACED ( 8440 8050 ) S ;
+- AOI21X1_8 AOI21X1 + PLACED ( 8760 8050 ) S ;
+- DFFPOSX1_16 DFFPOSX1 + PLACED ( 9080 8050 ) S ;
+- AOI21X1_12 AOI21X1 + PLACED ( 10040 8050 ) FS ;
+- FILL_9_1 FILL + PLACED ( 10360 8050 ) S ;
+END COMPONENTS
+
+PINS 5 ;
+- vdd + NET vdd
+  + LAYER metal6 ( -80 -40 ) ( 80 40 )
+  + PLACED ( 3040 -260 ) N ;
+- gnd + NET gnd
+  + LAYER metal6 ( -80 -40 ) ( 80 40 )
+  + PLACED ( 7280 -260 ) N ;
+- clk + NET clk
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 5600 9300 ) N ;
+- rst + NET rst
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 3600 -200 ) N ;
+- dout + NET dout
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( -240 6500 ) N ;
+END PINS
+
+NETS 243 ;
+- _51_
+  ( AOI21X1_1 Y ) 
+  ( BUFX4_4 A ) 
+  ( BUFX4_3 A ) 
+  ( BUFX4_2 A ) 
+  ( BUFX4_1 A ) 
++ ROUTED metal1 ( 4320 2900 ) M2_M1 
+  NEW metal2 ( 4320 2900 ) ( 4240 * ) M3_M2 
+  NEW metal3 ( 4240 2900 ) ( 2240 * ) M3_M2 
+  NEW metal2 ( 2240 2900 ) ( * 3500 ) M2_M1 
+  NEW metal1 ( 4160 4600 ) M2_M1 
+  NEW metal2 ( 4160 4600 ) ( 4240 * ) ( * 2900 ) 
+  NEW metal1 ( 3440 6600 ) M2_M1 
+  NEW metal2 ( 3440 6600 ) ( * 6300 ) M3_M2 
+  NEW metal3 ( 3440 6300 ) ( 4160 * ) M3_M2 
+  NEW metal2 ( 4160 6300 ) ( * 4600 ) 
+  NEW metal1 ( 2240 6600 ) M2_M1 
+  NEW metal2 ( 2240 6600 ) ( * 6300 ) M3_M2 
+  NEW metal3 ( 2240 6300 ) ( 3440 * ) ;
+- _51__bF$buf3
+  ( AND2X2_6 A ) 
+  ( INVX8_1 A ) 
+  ( AND2X2_5 A ) 
+  ( NAND2X1_36 A ) 
+  ( AND2X2_7 A ) 
+  ( BUFX4_1 Y ) 
++ ROUTED metal1 ( 720 3400 ) M2_M1 
+  NEW metal2 ( 720 3400 ) ( 640 * ) M3_M2 
+  NEW metal3 ( 640 3400 ) ( 2000 * ) M3_M2 
+  NEW metal2 ( 2000 3400 ) ( * 3500 ) M2_M1 
+  NEW metal1 ( 2000 3500 ) ( * 3400 ) ( 2080 * ) 
+  NEW metal1 ( 400 3400 ) M2_M1 
+  NEW metal2 ( 400 3400 ) ( 480 * ) M3_M2 
+  NEW metal3 ( 480 3400 ) ( 640 * ) 
+  NEW metal1 ( 320 4700 ) M2_M1 
+  NEW metal2 ( 320 4700 ) ( * 4600 ) ( 400 * ) ( * 3400 ) 
+  NEW metal1 ( 3040 700 ) ( 2800 * ) M2_M1 
+  NEW metal2 ( 2800 700 ) ( 2720 * ) ( * 3400 ) M3_M2 
+  NEW metal3 ( 2720 3400 ) ( 2000 * ) 
+  NEW metal1 ( 3360 700 ) M2_M1 
+  NEW metal2 ( 3360 700 ) ( 3280 * ) M3_M2 
+  NEW metal3 ( 3280 700 ) ( 2800 * ) M3_M2 ;
+- _51__bF$buf2
+  ( OAI21X1_9 C ) 
+  ( OAI21X1_12 C ) 
+  ( OAI21X1_11 C ) 
+  ( OAI21X1_15 C ) 
+  ( OAI21X1_7 C ) 
+  ( BUFX4_2 Y ) 
++ ROUTED metal1 ( 4400 8500 ) M2_M1 
+  NEW metal2 ( 4400 8500 ) ( * 7800 ) M3_M2 
+  NEW metal3 ( 4400 7800 ) ( 3600 * ) M3_M2 
+  NEW metal2 ( 3600 7800 ) ( * 6900 ) M2_M1 
+  NEW metal1 ( 6320 6500 ) M2_M1 
+  NEW metal2 ( 6320 6500 ) ( * 7000 ) M3_M2 
+  NEW metal3 ( 6320 7000 ) ( 3600 * ) M3_M2 
+  NEW metal1 ( 8320 6500 ) M2_M1 
+  NEW metal2 ( 8320 6500 ) ( * 6300 ) M3_M2 
+  NEW metal3 ( 8320 6300 ) ( 6320 * ) M3_M2 
+  NEW metal2 ( 6320 6300 ) ( * 6500 ) 
+  NEW metal1 ( 8240 5600 ) M2_M1 
+  NEW metal2 ( 8240 5600 ) ( * 6300 ) M3_M2 
+  NEW metal1 ( 8480 8500 ) M2_M1 
+  NEW metal2 ( 8480 8500 ) ( * 8300 ) M3_M2 
+  NEW metal3 ( 8480 8300 ) ( 8400 * ) M4_M3 
+  NEW metal4 ( 8400 8300 ) ( 8480 * ) ( * 6300 ) M4_M3 
+  NEW metal3 ( 8480 6300 ) ( 8320 * ) ;
+- _51__bF$buf1
+  ( OAI21X1_19 C ) 
+  ( OAI21X1_23 C ) 
+  ( OAI21X1_17 C ) 
+  ( OAI21X1_21 C ) 
+  ( OAI21X1_13 C ) 
+  ( BUFX4_3 Y ) 
++ ROUTED metal1 ( 4800 4500 ) M2_M1 
+  NEW metal2 ( 4800 4500 ) ( 4720 * ) M3_M2 
+  NEW metal3 ( 4720 4500 ) ( 4320 * ) ( * 4400 ) M3_M2 
+  NEW metal2 ( 4320 4400 ) ( * 4500 ) M2_M1 
+  NEW metal1 ( 7760 3600 ) M2_M1 
+  NEW metal2 ( 7760 3600 ) ( 7680 * ) M3_M2 
+  NEW metal3 ( 7680 3600 ) ( 4800 * ) M3_M2 
+  NEW metal2 ( 4800 3600 ) ( * 4500 ) 
+  NEW metal1 ( 8240 4500 ) M2_M1 
+  NEW metal2 ( 8240 4500 ) ( * 3600 ) M3_M2 
+  NEW metal3 ( 8240 3600 ) ( 7680 * ) 
+  NEW metal1 ( 8000 1600 ) M2_M1 
+  NEW metal2 ( 8000 1600 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 8000 2700 ) ( 7760 * ) M3_M2 
+  NEW metal2 ( 7760 2700 ) ( * 3600 ) 
+  NEW metal1 ( 8560 1600 ) M2_M1 
+  NEW metal2 ( 8560 1600 ) ( 8480 * ) M3_M2 
+  NEW metal3 ( 8480 1600 ) ( 8000 * ) M3_M2 ;
+- _51__bF$buf0
+  ( OAI21X1_6 C ) 
+  ( AOI21X1_3 A ) 
+  ( OAI21X1_8 C ) 
+  ( NOR2X1_15 B ) 
+  ( BUFX4_4 Y ) 
++ ROUTED metal1 ( 2720 7600 ) M2_M1 
+  NEW metal2 ( 2720 7600 ) ( * 7200 ) M3_M2 
+  NEW metal3 ( 2720 7200 ) ( 2080 * ) M3_M2 
+  NEW metal2 ( 2080 7200 ) ( * 6900 ) M2_M1 
+  NEW metal1 ( 1360 8500 ) M2_M1 
+  NEW metal2 ( 1360 8500 ) ( * 7200 ) M3_M2 
+  NEW metal3 ( 1360 7200 ) ( 2080 * ) 
+  NEW metal1 ( 480 6600 ) M2_M1 
+  NEW metal2 ( 480 6600 ) ( * 7200 ) M3_M2 
+  NEW metal3 ( 480 7200 ) ( 1360 * ) 
+  NEW metal1 ( 800 6600 ) M2_M1 
+  NEW metal2 ( 800 6600 ) ( * 6800 ) M3_M2 
+  NEW metal3 ( 800 6800 ) ( 480 * ) M3_M2 ;
+- clk
+  ( PIN clk ) 
+  ( CLKBUF1_5 A ) 
+  ( CLKBUF1_4 A ) 
+  ( CLKBUF1_3 A ) 
+  ( CLKBUF1_2 A ) 
+  ( CLKBUF1_1 A ) 
++ ROUTED metal1 ( 1680 2700 ) M2_M1 
+  NEW metal2 ( 1680 2700 ) ( * 3100 ) M3_M2 
+  NEW metal3 ( 1680 3100 ) ( 7040 * ) M3_M2 
+  NEW metal2 ( 7040 3100 ) ( * 2700 ) M2_M1 
+  NEW metal1 ( 7040 2700 ) ( 7200 * ) 
+  NEW metal1 ( 4640 6700 ) M2_M1 
+  NEW metal2 ( 4640 6700 ) ( * 6600 ) M3_M2 
+  NEW metal3 ( 4640 6600 ) ( * 6700 ) M4_M3 
+  NEW metal4 ( 4640 6700 ) ( * 3100 ) M4_M3 
+  NEW metal1 ( 5600 8700 ) M2_M1 
+  NEW metal2 ( 5600 8700 ) ( * 6700 ) M3_M2 
+  NEW metal3 ( 5600 6700 ) ( 4640 * ) 
+  NEW metal2 ( 5600 9300 ) ( * 8700 ) 
+  NEW metal1 ( 1680 8700 ) M2_M1 
+  NEW metal2 ( 1680 8700 ) ( * 8500 ) M3_M2 
+  NEW metal3 ( 1680 8500 ) ( 5600 * ) M3_M2 ;
+- clk_bF$buf4
+  ( DFFPOSX1_24 CLK ) 
+  ( DFFPOSX1_21 CLK ) 
+  ( DFFPOSX1_30 CLK ) 
+  ( DFFPOSX1_31 CLK ) 
+  ( DFFPOSX1_29 CLK ) 
+  ( DFFPOSX1_25 CLK ) 
+  ( DFFPOSX1_20 CLK ) 
+  ( CLKBUF1_1 Y ) 
++ ROUTED metal1 ( 8560 2700 ) M2_M1 
+  NEW metal2 ( 8560 2700 ) ( * 2500 ) M3_M2 
+  NEW metal3 ( 8560 2500 ) ( 7760 * ) ( * 2600 ) M3_M2 
+  NEW metal2 ( 7760 2600 ) ( * 2500 ) M2_M1 
+  NEW metal1 ( 7760 2500 ) ( * 2525 ) 
+  NEW metal1 ( 6880 2700 ) M2_M1 
+  NEW metal2 ( 6880 2700 ) ( * 2600 ) M3_M2 
+  NEW metal3 ( 6880 2600 ) ( 7760 * ) 
+  NEW metal1 ( 6880 1400 ) M2_M1 
+  NEW metal2 ( 6880 1400 ) ( * 2600 ) 
+  NEW metal1 ( 9760 2600 ) M2_M1 
+  NEW metal2 ( 9760 2600 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 9760 2700 ) ( * 2600 ) ( 9040 * ) M3_M2 
+  NEW metal2 ( 9040 2600 ) ( 8960 * ) M2_M1 
+  NEW metal1 ( 8960 2600 ) ( 9040 * ) 
+  NEW metal1 ( 9760 1500 ) M2_M1 
+  NEW metal2 ( 9760 1500 ) ( * 2600 ) 
+  NEW metal1 ( 10080 800 ) M2_M1 
+  NEW metal2 ( 10080 800 ) ( * 1300 ) M2_M1 
+  NEW metal1 ( 7520 700 ) M2_M1 
+  NEW metal2 ( 7520 700 ) ( * 2600 ) M3_M2 ;
+- clk_bF$buf3
+  ( DFFPOSX1_13 CLK ) 
+  ( DFFPOSX1_7 CLK ) 
+  ( DFFPOSX1_1 CLK ) 
+  ( DFFPOSX1_10 CLK ) 
+  ( DFFPOSX1_12 CLK ) 
+  ( DFFPOSX1_11 CLK ) 
+  ( DFFPOSX1_8 CLK ) 
+  ( CLKBUF1_2 Y ) 
++ ROUTED metal1 ( 2960 8700 ) M2_M1 
+  NEW metal2 ( 2960 8700 ) ( * 8800 ) M3_M2 
+  NEW metal3 ( 2960 8800 ) ( * 8700 ) ( 2320 * ) ( 2400 * ) M3_M2 
+  NEW metal2 ( 2400 8700 ) ( 2320 * ) M2_M1 
+  NEW metal1 ( 1600 7500 ) M2_M1 
+  NEW metal2 ( 1600 7500 ) ( * 7600 ) M3_M2 
+  NEW metal3 ( 1600 7600 ) ( 2240 * ) M3_M2 
+  NEW metal2 ( 2240 7600 ) ( * 8200 ) M2_M1 
+  NEW metal1 ( 955 7400 ) ( 960 * ) ( 1040 * ) ( 1045 * ) 
+  NEW metal1 ( 1520 6800 ) M2_M1 
+  NEW metal2 ( 1520 6800 ) ( * 7400 ) M2_M1 
+  NEW metal1 ( 1520 7400 ) ( 1535 * ) 
+  NEW metal1 ( 2400 6700 ) M2_M1 
+  NEW metal2 ( 2400 6700 ) ( * 7600 ) M3_M2 
+  NEW metal3 ( 2400 7600 ) ( 2240 * ) 
+  NEW metal1 ( 400 8700 ) M2_M1 
+  NEW metal2 ( 400 8700 ) ( * 7500 ) M2_M1 
+  NEW metal1 ( 400 5400 ) M2_M1 
+  NEW metal2 ( 400 5400 ) ( * 7500 ) ;
+- clk_bF$buf2
+  ( DFFPOSX1_16 CLK ) 
+  ( DFFPOSX1_18 CLK ) 
+  ( DFFPOSX1_22 CLK ) 
+  ( DFFPOSX1_15 CLK ) 
+  ( DFFPOSX1_19 CLK ) 
+  ( DFFPOSX1_23 CLK ) 
+  ( DFFPOSX1_17 CLK ) 
+  ( CLKBUF1_3 Y ) 
++ ROUTED metal1 ( 6640 8600 ) M2_M1 
+  NEW metal2 ( 6640 8600 ) ( * 8700 ) M3_M2 
+  NEW metal3 ( 6640 8700 ) ( * 8600 ) ( 6160 * ) M3_M2 
+  NEW metal2 ( 6160 8600 ) ( 6240 * ) M2_M1 
+  NEW metal1 ( 7680 7500 ) M2_M1 
+  NEW metal2 ( 7680 7500 ) ( * 8700 ) M3_M2 
+  NEW metal3 ( 7680 8700 ) ( 6640 * ) 
+  NEW metal1 ( 8325 7400 ) ( 8320 * ) ( 8240 * ) ( 8235 * ) 
+  NEW metal1 ( 9600 7500 ) M2_M1 
+  NEW metal2 ( 9600 7500 ) ( * 7600 ) M3_M2 
+  NEW metal3 ( 9600 7600 ) ( * 7500 ) ( 9040 * ) M3_M2 
+  NEW metal2 ( 9040 7500 ) ( * 7700 ) M2_M1 
+  NEW metal1 ( 9040 7700 ) ( 9005 * ) 
+  NEW metal1 ( 9440 8600 ) M2_M1 
+  NEW metal2 ( 9440 8600 ) ( * 7700 ) M2_M1 
+  NEW metal1 ( 9440 7700 ) ( 9475 * ) 
+  NEW metal1 ( 7360 5500 ) M2_M1 
+  NEW metal2 ( 7360 5500 ) ( * 5900 ) M3_M2 
+  NEW metal3 ( 7360 5900 ) ( 7680 * ) M3_M2 
+  NEW metal2 ( 7680 5900 ) ( * 7500 ) 
+  NEW metal1 ( 9600 5400 ) M2_M1 
+  NEW metal2 ( 9600 5400 ) ( * 5900 ) M3_M2 
+  NEW metal3 ( 9600 5900 ) ( 7680 * ) ;
+- clk_bF$buf1
+  ( DFFPOSX1_27 CLK ) 
+  ( DFFPOSX1_28 CLK ) 
+  ( DFFPOSX1_6 CLK ) 
+  ( DFFPOSX1_9 CLK ) 
+  ( DFFPOSX1_26 CLK ) 
+  ( DFFPOSX1_14 CLK ) 
+  ( CLKBUF1_4 Y ) 
++ ROUTED metal1 ( 4080 5400 ) M2_M1 
+  NEW metal2 ( 4080 5400 ) ( * 6200 ) M2_M1 
+  NEW metal1 ( 3840 4800 ) M2_M1 
+  NEW metal2 ( 3840 4800 ) ( * 5400 ) M2_M1 
+  NEW metal1 ( 3760 3400 ) M2_M1 
+  NEW metal2 ( 3760 3400 ) ( * 4700 ) M2_M1 
+  NEW metal1 ( 4960 5400 ) M2_M1 
+  NEW metal2 ( 4960 5400 ) ( * 5500 ) M3_M2 
+  NEW metal3 ( 4960 5500 ) ( * 5400 ) ( 4080 * ) M3_M2 
+  NEW metal1 ( 6160 5500 ) M2_M1 
+  NEW metal2 ( 6160 5500 ) ( * 5400 ) M3_M2 
+  NEW metal3 ( 6160 5400 ) ( * 5500 ) ( 4960 * ) 
+  NEW metal1 ( 6880 4600 ) M2_M1 
+  NEW metal2 ( 6880 4600 ) ( * 4700 ) M3_M2 
+  NEW metal3 ( 6880 4700 ) ( * 4600 ) ( 6640 * ) M3_M2 
+  NEW metal2 ( 6640 4600 ) ( * 5400 ) M2_M1 ;
+- clk_bF$buf0
+  ( DFFPOSX1_32 CLK ) 
+  ( DFFPOSX1_33 CLK ) 
+  ( DFFPOSX1_4 CLK ) 
+  ( DFFPOSX1_3 CLK ) 
+  ( DFFPOSX1_5 CLK ) 
+  ( DFFPOSX1_2 CLK ) 
+  ( CLKBUF1_5 Y ) 
++ ROUTED metal1 ( 640 2600 ) M2_M1 
+  NEW metal2 ( 640 2600 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 640 2700 ) ( * 2600 ) ( 1120 * ) M3_M2 
+  NEW metal2 ( 1120 2600 ) ( 1040 * ) M2_M1 
+  NEW metal1 ( 640 1500 ) M2_M1 
+  NEW metal2 ( 640 1500 ) ( * 2600 ) 
+  NEW metal1 ( 320 800 ) M2_M1 
+  NEW metal2 ( 320 800 ) ( * 1300 ) M2_M1 
+  NEW metal1 ( 2640 1500 ) M2_M1 
+  NEW metal2 ( 2640 1500 ) ( * 2600 ) M3_M2 
+  NEW metal3 ( 2640 2600 ) ( 1120 * ) 
+  NEW metal1 ( 3760 1400 ) M2_M1 
+  NEW metal2 ( 3760 1400 ) ( * 1500 ) M3_M2 
+  NEW metal3 ( 3760 1500 ) ( * 1400 ) ( 3360 * ) M3_M2 
+  NEW metal2 ( 3360 1400 ) ( 3280 * ) M2_M1 
+  NEW metal1 ( 3280 1400 ) ( 3200 * ) ( 3195 * ) 
+  NEW metal1 ( 4720 1400 ) M2_M1 
+  NEW metal2 ( 4720 1400 ) ( * 1300 ) M3_M2 
+  NEW metal3 ( 4720 1300 ) ( * 1400 ) ( 3760 * ) ;
+- count[31]
+  ( DFFPOSX1_33 Q ) 
+  ( NAND2X1_37 A ) 
+  ( AOI21X1_2 C ) 
+  ( NOR2X1_5 A ) 
+  ( INVX1_1 A ) 
++ ROUTED metal1 ( 4560 1900 ) M2_M1 
+  NEW metal2 ( 4560 1900 ) ( 4640 * ) ( * 2800 ) M2_M1 
+  NEW metal1 ( 5600 1300 ) M2_M1 
+  NEW metal2 ( 5600 1300 ) ( * 1700 ) M3_M2 
+  NEW metal3 ( 5600 1700 ) ( 4640 * ) M3_M2 
+  NEW metal2 ( 4640 1700 ) ( * 1900 ) 
+  NEW metal1 ( 3440 1400 ) M2_M1 
+  NEW metal2 ( 3440 1400 ) ( * 1700 ) M3_M2 
+  NEW metal3 ( 3440 1700 ) ( 4640 * ) 
+  NEW metal1 ( 3280 2800 ) ( 3200 * ) M2_M1 
+  NEW metal2 ( 3200 2800 ) ( * 1700 ) M3_M2 
+  NEW metal3 ( 3200 1700 ) ( 3440 * ) ;
+- _166_
+  ( AOI21X1_1 A ) 
+  ( INVX1_1 Y ) 
++ ROUTED metal1 ( 4480 2600 ) ( 4560 * ) ;
+- count[19]
+  ( DFFPOSX1_21 Q ) 
+  ( NAND2X1_25 A ) 
+  ( OAI21X1_14 C ) 
+  ( INVX1_2 A ) 
++ ROUTED metal1 ( 9440 2900 ) M2_M1 
+  NEW metal2 ( 9440 2900 ) ( * 3000 ) M3_M2 
+  NEW metal3 ( 9440 3000 ) ( * 2900 ) ( 9280 * ) M3_M2 
+  NEW metal2 ( 9280 2900 ) ( * 3300 ) M2_M1 
+  NEW metal1 ( 9760 3400 ) M2_M1 
+  NEW metal2 ( 9760 3400 ) ( * 3000 ) M3_M2 
+  NEW metal3 ( 9760 3000 ) ( 9440 * ) 
+  NEW metal1 ( 9840 3600 ) ( 9760 * ) M2_M1 
+  NEW metal2 ( 9760 3600 ) ( * 3400 ) ;
+- _167_
+  ( NAND2X1_24 A ) 
+  ( NAND3X1_1 A ) 
+  ( INVX1_2 Y ) 
++ ROUTED metal1 ( 9120 3400 ) ( 9200 * ) 
+  NEW metal1 ( 8640 3600 ) M2_M1 
+  NEW metal2 ( 8640 3600 ) ( 8720 * ) M3_M2 
+  NEW metal3 ( 8720 3600 ) ( 9120 * ) M3_M2 
+  NEW metal2 ( 9120 3600 ) ( * 3700 ) M2_M1 
+  NEW metal1 ( 9120 3700 ) ( * 3600 ) ( 9200 * ) ;
+- count[18]
+  ( DFFPOSX1_20 Q ) 
+  ( NAND2X1_25 B ) 
+  ( INVX4_1 A ) 
++ ROUTED metal1 ( 9600 3600 ) M2_M1 
+  NEW metal2 ( 9600 3600 ) ( * 3400 ) M2_M1 
+  NEW metal1 ( 9600 3400 ) ( 9520 * ) 
+  NEW metal1 ( 9360 2900 ) M2_M1 
+  NEW metal2 ( 9360 2900 ) ( * 3100 ) M3_M2 
+  NEW metal3 ( 9360 3100 ) ( 9600 * ) M3_M2 
+  NEW metal2 ( 9600 3100 ) ( * 3400 ) ;
+- _168_
+  ( NOR2X1_32 A ) 
+  ( OAI21X1_14 B ) 
+  ( AOI21X1_11 A ) 
+  ( OAI21X1_13 A ) 
+  ( NAND3X1_1 B ) 
+  ( INVX4_1 Y ) 
++ ROUTED metal1 ( 10000 3500 ) M2_M1 
+  NEW metal2 ( 10000 3500 ) ( 9920 * ) M3_M2 
+  NEW metal3 ( 9920 3500 ) ( 9440 * ) M3_M2 
+  NEW metal2 ( 9440 3500 ) ( 9520 * ) M2_M1 
+  NEW metal1 ( 9520 3500 ) ( 9440 * ) 
+  NEW metal1 ( 8560 3500 ) M2_M1 
+  NEW metal2 ( 8560 3500 ) ( 8640 * ) M3_M2 
+  NEW metal3 ( 8640 3500 ) ( 9440 * ) 
+  NEW metal1 ( 8720 3300 ) M2_M1 
+  NEW metal2 ( 8720 3300 ) ( * 3500 ) M3_M2 
+  NEW metal1 ( 8080 3500 ) M2_M1 
+  NEW metal2 ( 8080 3500 ) ( 8160 * ) M3_M2 
+  NEW metal3 ( 8160 3500 ) ( 8640 * ) 
+  NEW metal1 ( 7520 3400 ) M2_M1 
+  NEW metal2 ( 7520 3400 ) ( * 3500 ) M3_M2 
+  NEW metal3 ( 7520 3500 ) ( 8160 * ) ;
+- count[17]
+  ( DFFPOSX1_19 Q ) 
+  ( NAND2X1_22 A ) 
+  ( XOR2X1_1 B ) 
+  ( NOR2X1_1 A ) 
++ ROUTED metal1 ( 9200 6700 ) ( 9120 * ) ( * 6800 ) 
+  NEW metal1 ( 9280 7200 ) M2_M1 
+  NEW metal2 ( 9280 7200 ) ( * 7100 ) ( 9200 * ) ( * 6700 ) M2_M1 
+  NEW metal1 ( 9680 6700 ) M2_M1 
+  NEW metal2 ( 9680 6700 ) ( * 6800 ) M3_M2 
+  NEW metal3 ( 9680 6800 ) ( 9200 * ) M3_M2 ;
+- count[16]
+  ( DFFPOSX1_18 Q ) 
+  ( NAND2X1_22 B ) 
+  ( NAND2X1_21 A ) 
+  ( AOI21X1_10 A ) 
+  ( OAI21X1_12 A ) 
+  ( NOR2X1_1 B ) 
++ ROUTED metal1 ( 8880 6600 ) ( 8960 * ) 
+  NEW metal1 ( 8560 6700 ) M2_M1 
+  NEW metal2 ( 8560 6700 ) ( 8640 * ) M3_M2 
+  NEW metal3 ( 8640 6700 ) ( 8880 * ) M3_M2 
+  NEW metal2 ( 8880 6700 ) ( * 6600 ) M2_M1 
+  NEW metal1 ( 9440 6700 ) M2_M1 
+  NEW metal2 ( 9440 6700 ) ( 9360 * ) M3_M2 
+  NEW metal3 ( 9360 6700 ) ( 8880 * ) 
+  NEW metal1 ( 9360 6500 ) M2_M1 
+  NEW metal2 ( 9360 6500 ) ( * 6700 ) 
+  NEW metal1 ( 9200 7200 ) M2_M1 
+  NEW metal2 ( 9200 7200 ) ( 9120 * ) M3_M2 
+  NEW metal3 ( 9120 7200 ) ( 9440 * ) M3_M2 
+  NEW metal2 ( 9440 7200 ) ( * 6700 ) ;
+- _169_
+  ( NAND3X1_1 C ) 
+  ( NOR2X1_1 Y ) 
++ ROUTED metal1 ( 8480 3700 ) M2_M1 
+  NEW metal2 ( 8480 3700 ) ( * 4300 ) M3_M2 
+  NEW metal3 ( 8480 4300 ) ( 9040 * ) M3_M2 
+  NEW metal2 ( 9040 4300 ) ( * 6200 ) M2_M1 
+  NEW metal1 ( 9040 6200 ) ( 9025 * ) ;
+- _170_
+  ( NOR2X1_3 A ) 
+  ( NAND3X1_1 Y ) 
++ ROUTED metal1 ( 8160 3300 ) M2_M1 
+  NEW metal2 ( 8160 3300 ) ( 8240 * ) M3_M2 
+  NEW metal3 ( 8240 3300 ) ( 8480 * ) M3_M2 
+  NEW metal2 ( 8480 3300 ) ( 8560 * ) M2_M1 
+  NEW metal1 ( 8560 3300 ) ( 8480 * ) ;
+- count[21]
+  ( DFFPOSX1_23 Q ) 
+  ( NAND2X1_28 A ) 
+  ( OAI21X1_16 C ) 
+  ( INVX1_3 A ) 
++ ROUTED metal1 ( 10400 5200 ) M2_M1 
+  NEW metal2 ( 10400 5200 ) ( 10320 * ) M3_M2 
+  NEW metal3 ( 10320 5200 ) ( 10000 * ) M3_M2 
+  NEW metal2 ( 10000 5200 ) ( * 4800 ) M2_M1 
+  NEW metal1 ( 10000 4800 ) ( 9920 * ) 
+  NEW metal1 ( 9120 5600 ) M2_M1 
+  NEW metal2 ( 9120 5600 ) ( * 5200 ) M3_M2 
+  NEW metal3 ( 9120 5200 ) ( 10000 * ) 
+  NEW metal1 ( 8720 4700 ) M2_M1 
+  NEW metal2 ( 8720 4700 ) ( * 4800 ) M3_M2 
+  NEW metal3 ( 8720 4800 ) ( * 4700 ) ( 9120 * ) M3_M2 
+  NEW metal2 ( 9120 4700 ) ( * 5200 ) ;
+- _171_
+  ( NAND2X1_27 A ) 
+  ( NAND3X1_2 A ) 
+  ( INVX1_3 Y ) 
++ ROUTED metal1 ( 9760 4700 ) ( 9840 * ) 
+  NEW metal1 ( 9520 4500 ) M2_M1 
+  NEW metal2 ( 9520 4500 ) ( 9600 * ) M3_M2 
+  NEW metal3 ( 9600 4500 ) ( 9760 * ) M3_M2 
+  NEW metal2 ( 9760 4500 ) ( * 4600 ) M2_M1 
+  NEW metal1 ( 9760 4600 ) ( * 4500 ) ( 9840 * ) ;
+- count[20]
+  ( DFFPOSX1_22 Q ) 
+  ( NAND2X1_28 B ) 
+  ( INVX4_2 A ) 
++ ROUTED metal1 ( 8560 4500 ) M2_M1 
+  NEW metal2 ( 8560 4500 ) ( 8480 * ) M3_M2 
+  NEW metal3 ( 8480 4500 ) ( 8320 * ) M3_M2 
+  NEW metal2 ( 8320 4500 ) ( * 4700 ) M2_M1 
+  NEW metal1 ( 7680 5200 ) M2_M1 
+  NEW metal2 ( 7680 5200 ) ( * 5100 ) M3_M2 
+  NEW metal3 ( 7680 5100 ) ( 8320 * ) M3_M2 
+  NEW metal2 ( 8320 5100 ) ( * 4700 ) ;
+- _172_
+  ( NOR2X1_34 A ) 
+  ( OAI21X1_16 B ) 
+  ( AOI21X1_13 A ) 
+  ( OAI21X1_15 A ) 
+  ( NAND3X1_2 B ) 
+  ( INVX4_2 Y ) 
++ ROUTED metal1 ( 8480 5400 ) M2_M1 
+  NEW metal2 ( 8480 5400 ) ( * 4700 ) M2_M1 
+  NEW metal1 ( 8480 4700 ) ( 8400 * ) 
+  NEW metal1 ( 8160 5500 ) M2_M1 
+  NEW metal2 ( 8160 5500 ) ( * 5600 ) M3_M2 
+  NEW metal3 ( 8160 5600 ) ( * 5500 ) ( 8480 * ) M3_M2 
+  NEW metal2 ( 8480 5500 ) ( * 5400 ) 
+  NEW metal1 ( 8960 5500 ) M2_M1 
+  NEW metal2 ( 8960 5500 ) ( * 5300 ) M3_M2 
+  NEW metal3 ( 8960 5300 ) ( 8480 * ) M3_M2 
+  NEW metal1 ( 9200 4800 ) M2_M1 
+  NEW metal2 ( 9200 4800 ) ( * 5300 ) M3_M2 
+  NEW metal3 ( 9200 5300 ) ( 8960 * ) 
+  NEW metal1 ( 9440 4600 ) M2_M1 
+  NEW metal2 ( 9440 4600 ) ( 9360 * ) M3_M2 
+  NEW metal3 ( 9360 4600 ) ( 9200 * ) M3_M2 
+  NEW metal2 ( 9200 4600 ) ( * 4800 ) ;
+- count[23]
+  ( DFFPOSX1_25 Q ) 
+  ( NAND2X1_29 A ) 
+  ( INVX1_19 A ) 
+  ( OAI21X1_18 C ) 
+  ( NOR2X1_2 A ) 
++ ROUTED metal1 ( 9440 900 ) M2_M1 
+  NEW metal2 ( 9440 900 ) ( 9360 * ) M3_M2 
+  NEW metal3 ( 9360 900 ) ( 9200 * ) M3_M2 
+  NEW metal2 ( 9200 900 ) ( * 1300 ) M2_M1 
+  NEW metal1 ( 9040 500 ) M2_M1 
+  NEW metal2 ( 9040 500 ) ( * 900 ) M3_M2 
+  NEW metal3 ( 9040 900 ) ( 9200 * ) 
+  NEW metal1 ( 8480 1400 ) M2_M1 
+  NEW metal2 ( 8480 1400 ) ( * 1200 ) M3_M2 
+  NEW metal3 ( 8480 1200 ) ( 9200 * ) M3_M2 
+  NEW metal1 ( 8000 800 ) M2_M1 
+  NEW metal2 ( 8000 800 ) ( * 1200 ) M3_M2 
+  NEW metal3 ( 8000 1200 ) ( 8480 * ) ;
+- count[22]
+  ( DFFPOSX1_24 Q ) 
+  ( NAND2X1_29 B ) 
+  ( NAND3X1_17 B ) 
+  ( INVX2_8 A ) 
+  ( NOR2X1_2 B ) 
++ ROUTED metal1 ( 9440 1515 ) ( * 1500 ) ( 9360 * ) 
+  NEW metal1 ( 8640 700 ) M2_M1 
+  NEW metal2 ( 8640 700 ) ( * 1000 ) M3_M2 
+  NEW metal3 ( 8640 1000 ) ( 9440 * ) M3_M2 
+  NEW metal2 ( 9440 1000 ) ( * 1200 ) M2_M1 
+  NEW metal1 ( 8240 600 ) M2_M1 
+  NEW metal2 ( 8240 600 ) ( * 1000 ) M3_M2 
+  NEW metal3 ( 8240 1000 ) ( 8640 * ) 
+  NEW metal1 ( 8320 1600 ) M2_M1 
+  NEW metal2 ( 8320 1600 ) ( * 1000 ) M3_M2 ;
+- _173_
+  ( NAND3X1_2 C ) 
+  ( NOR2X1_2 Y ) 
++ ROUTED metal1 ( 9360 4400 ) M2_M1 
+  NEW metal2 ( 9360 4400 ) ( 9280 * ) M3_M2 
+  NEW metal3 ( 9280 4400 ) ( 9200 * ) M3_M2 
+  NEW metal2 ( 9200 4400 ) ( * 1500 ) M2_M1 
+  NEW metal1 ( 9200 1500 ) ( 9280 * ) ;
+- _174_
+  ( NOR2X1_3 B ) 
+  ( NAND3X1_2 Y ) 
++ ROUTED metal1 ( 8320 3500 ) M2_M1 
+  NEW metal2 ( 8320 3500 ) ( * 3800 ) M3_M2 
+  NEW metal3 ( 8320 3800 ) ( 9280 * ) M3_M2 
+  NEW metal2 ( 9280 3800 ) ( * 4200 ) M2_M1 ;
+- _175_
+  ( NAND2X1_3 A ) 
+  ( AND2X2_1 A ) 
+  ( NOR2X1_3 Y ) 
++ ROUTED metal1 ( 5200 2700 ) M2_M1 
+  NEW metal2 ( 5200 2700 ) ( * 2900 ) M3_M2 
+  NEW metal3 ( 5200 2900 ) ( 7440 * ) ( * 3000 ) ( 8240 * ) M3_M2 
+  NEW metal2 ( 8240 3000 ) ( * 3200 ) M2_M1 
+  NEW metal1 ( 4960 2700 ) M2_M1 
+  NEW metal2 ( 4960 2700 ) ( * 2900 ) M3_M2 
+  NEW metal3 ( 4960 2900 ) ( 5200 * ) ;
+- count[25]
+  ( DFFPOSX1_27 Q ) 
+  ( NAND2X1_33 A ) 
+  ( OAI21X1_20 C ) 
+  ( INVX1_4 A ) 
++ ROUTED metal1 ( 5760 5200 ) M2_M1 
+  NEW metal2 ( 5760 5200 ) ( 5840 * ) M3_M2 
+  NEW metal3 ( 5840 5200 ) ( 6320 * ) M3_M2 
+  NEW metal2 ( 6320 5200 ) ( * 4800 ) M2_M1 
+  NEW metal1 ( 5440 4500 ) M2_M1 
+  NEW metal2 ( 5440 4500 ) ( * 4700 ) M3_M2 
+  NEW metal3 ( 5440 4700 ) ( 6320 * ) M3_M2 
+  NEW metal2 ( 6320 4700 ) ( * 4800 ) 
+  NEW metal1 ( 4480 3400 ) M2_M1 
+  NEW metal2 ( 4480 3400 ) ( * 3500 ) M3_M2 
+  NEW metal3 ( 4480 3500 ) ( 5440 * ) M3_M2 
+  NEW metal2 ( 5440 3500 ) ( * 4500 ) ;
+- _176_
+  ( NAND2X1_32 A ) 
+  ( NAND3X1_3 A ) 
+  ( INVX1_4 Y ) 
++ ROUTED metal1 ( 6160 4700 ) ( 6240 * ) 
+  NEW metal1 ( 5040 3600 ) M2_M1 
+  NEW metal2 ( 5040 3600 ) ( 5120 * ) ( * 3900 ) M3_M2 
+  NEW metal3 ( 5120 3900 ) ( 6240 * ) M3_M2 
+  NEW metal2 ( 6240 3900 ) ( * 4200 ) M2_M1 ;
+- count[24]
+  ( DFFPOSX1_26 Q ) 
+  ( NAND2X1_33 B ) 
+  ( INVX4_3 A ) 
++ ROUTED metal1 ( 4320 3600 ) M2_M1 
+  NEW metal2 ( 4320 3600 ) ( * 3400 ) M2_M1 
+  NEW metal1 ( 4320 3400 ) ( 4240 * ) 
+  NEW metal1 ( 3120 3700 ) M2_M1 
+  NEW metal2 ( 3120 3700 ) ( * 3600 ) M3_M2 
+  NEW metal3 ( 3120 3600 ) ( 4320 * ) M3_M2 ;
+- _177_
+  ( NOR2X1_36 A ) 
+  ( OAI21X1_20 B ) 
+  ( AOI21X1_17 A ) 
+  ( OAI21X1_19 A ) 
+  ( NAND3X1_3 B ) 
+  ( INVX4_3 Y ) 
++ ROUTED metal1 ( 4960 3500 ) M2_M1 
+  NEW metal2 ( 4960 3500 ) ( * 3700 ) M3_M2 
+  NEW metal3 ( 4960 3700 ) ( 4160 * ) ( * 3800 ) M3_M2 
+  NEW metal2 ( 4160 3800 ) ( * 3700 ) M2_M1 
+  NEW metal1 ( 5040 4700 ) M2_M1 
+  NEW metal2 ( 5040 4700 ) ( * 3700 ) ( 4960 * ) 
+  NEW metal1 ( 4720 4600 ) M2_M1 
+  NEW metal2 ( 4720 4600 ) ( 4800 * ) M3_M2 
+  NEW metal3 ( 4800 4600 ) ( 5040 * ) M3_M2 
+  NEW metal1 ( 5600 4600 ) M2_M1 
+  NEW metal2 ( 5600 4600 ) ( 5520 * ) M3_M2 
+  NEW metal3 ( 5520 4600 ) ( 5040 * ) 
+  NEW metal1 ( 5920 4800 ) M2_M1 
+  NEW metal2 ( 5920 4800 ) ( * 4600 ) M3_M2 
+  NEW metal3 ( 5920 4600 ) ( 5520 * ) ;
+- count[27]
+  ( DFFPOSX1_29 Q ) 
+  ( NAND2X1_34 A ) 
+  ( INVX1_22 A ) 
+  ( OAI21X1_22 C ) 
+  ( NOR2X1_4 A ) 
++ ROUTED metal1 ( 5520 3400 ) M2_M1 
+  NEW metal2 ( 5520 3400 ) ( 5440 * ) M3_M2 
+  NEW metal3 ( 5440 3400 ) ( 5120 * ) M3_M2 
+  NEW metal2 ( 5120 3400 ) ( * 3300 ) M2_M1 
+  NEW metal1 ( 6080 3300 ) M2_M1 
+  NEW metal2 ( 6080 3300 ) ( 6000 * ) M3_M2 
+  NEW metal3 ( 6000 3300 ) ( 5520 * ) M3_M2 
+  NEW metal2 ( 5520 3300 ) ( * 3400 ) 
+  NEW metal1 ( 6080 2900 ) M2_M1 
+  NEW metal2 ( 6080 2900 ) ( * 3300 ) 
+  NEW metal1 ( 6240 3600 ) M2_M1 
+  NEW metal2 ( 6240 3600 ) ( * 3300 ) M3_M2 
+  NEW metal3 ( 6240 3300 ) ( 6000 * ) ;
+- count[26]
+  ( DFFPOSX1_28 Q ) 
+  ( NAND2X1_34 B ) 
+  ( NAND3X1_19 B ) 
+  ( INVX2_10 A ) 
+  ( NOR2X1_4 B ) 
++ ROUTED metal1 ( 5360 3600 ) ( * 3500 ) ( 5280 * ) 
+  NEW metal1 ( 6560 4200 ) M2_M1 
+  NEW metal2 ( 6560 4200 ) ( 6480 * ) M3_M2 
+  NEW metal3 ( 6480 4200 ) ( 5360 * ) M3_M2 
+  NEW metal2 ( 5360 4200 ) ( * 3700 ) M2_M1 
+  NEW metal1 ( 5360 3700 ) ( * 3675 ) 
+  NEW metal1 ( 6480 4700 ) ( 6560 * ) ( * 4725 ) 
+  NEW metal1 ( 6960 3500 ) M2_M1 
+  NEW metal2 ( 6960 3500 ) ( * 4200 ) M3_M2 
+  NEW metal3 ( 6960 4200 ) ( 6480 * ) ;
+- _178_
+  ( NAND3X1_3 C ) 
+  ( NOR2X1_4 Y ) 
++ ROUTED metal1 ( 4880 3700 ) M2_M1 
+  NEW metal2 ( 4880 3700 ) ( * 3300 ) M3_M2 
+  NEW metal3 ( 4880 3300 ) ( 5200 * ) M3_M2 
+  NEW metal2 ( 5200 3300 ) ( 5280 * ) M2_M1 
+  NEW metal1 ( 5280 3300 ) ( 5200 * ) ;
+- _179_
+  ( NOR2X1_6 A ) 
+  ( NAND3X1_3 Y ) 
++ ROUTED metal1 ( 5280 2800 ) M2_M1 
+  NEW metal2 ( 5280 2800 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 5280 2700 ) ( 4880 * ) M3_M2 
+  NEW metal2 ( 4880 2700 ) ( * 3200 ) M2_M1 ;
+- count[29]
+  ( DFFPOSX1_31 Q ) 
+  ( NAND2X1_35 A ) 
+  ( OAI21X1_24 C ) 
+  ( INVX1_5 A ) 
++ ROUTED metal1 ( 6320 1315 ) ( * 1300 ) ( 6240 * ) 
+  NEW metal1 ( 6320 500 ) M2_M1 
+  NEW metal2 ( 6320 500 ) ( * 1200 ) M2_M1 
+  NEW metal1 ( 5520 700 ) M2_M1 
+  NEW metal2 ( 5520 700 ) ( * 600 ) M3_M2 
+  NEW metal3 ( 5520 600 ) ( 6320 * ) M3_M2 ;
+- _180_
+  ( NAND3X1_21 A ) 
+  ( NAND3X1_4 A ) 
+  ( INVX1_5 Y ) 
++ ROUTED metal1 ( 6080 1600 ) ( 6160 * ) 
+  NEW metal1 ( 6000 500 ) M2_M1 
+  NEW metal2 ( 6000 500 ) ( * 900 ) ( 6080 * ) ( * 1500 ) M2_M1 
+  NEW metal1 ( 6080 1500 ) ( * 1525 ) ;
+- count[28]
+  ( DFFPOSX1_30 Q ) 
+  ( NAND2X1_35 B ) 
+  ( NAND3X1_21 B ) 
+  ( INVX2_1 A ) 
++ ROUTED metal1 ( 7040 900 ) ( 6960 * ) M2_M1 
+  NEW metal2 ( 6960 900 ) ( * 700 ) M2_M1 
+  NEW metal1 ( 6960 700 ) ( 6800 * ) 
+  NEW metal1 ( 5920 600 ) M2_M1 
+  NEW metal2 ( 5920 600 ) ( * 500 ) M3_M2 
+  NEW metal3 ( 5920 500 ) ( 6960 * ) M3_M2 
+  NEW metal2 ( 6960 500 ) ( * 700 ) 
+  NEW metal1 ( 5360 500 ) M2_M1 
+  NEW metal2 ( 5360 500 ) ( 5440 * ) M3_M2 
+  NEW metal3 ( 5440 500 ) ( 5920 * ) ;
+- _181_
+  ( OAI21X1_24 B ) 
+  ( AOI21X1_21 A ) 
+  ( OAI21X1_23 A ) 
+  ( NAND3X1_4 B ) 
+  ( INVX2_1 Y ) 
++ ROUTED metal1 ( 6160 600 ) M2_M1 
+  NEW metal2 ( 6160 600 ) ( * 700 ) M3_M2 
+  NEW metal3 ( 6160 700 ) ( 6720 * ) M3_M2 
+  NEW metal2 ( 6720 700 ) ( 6640 * ) M2_M1 
+  NEW metal1 ( 6640 700 ) ( 6720 * ) 
+  NEW metal1 ( 6000 1500 ) M2_M1 
+  NEW metal2 ( 6000 1500 ) ( * 1400 ) M3_M2 
+  NEW metal3 ( 6000 1400 ) ( 6160 * ) M3_M2 
+  NEW metal2 ( 6160 1400 ) ( * 700 ) 
+  NEW metal1 ( 7440 1500 ) M2_M1 
+  NEW metal2 ( 7440 1500 ) ( * 700 ) M3_M2 
+  NEW metal3 ( 7440 700 ) ( 6720 * ) 
+  NEW metal1 ( 7760 1400 ) M2_M1 
+  NEW metal2 ( 7760 1400 ) ( 7680 * ) M3_M2 
+  NEW metal3 ( 7680 1400 ) ( 7440 * ) M3_M2 ;
+- count[30]
+  ( DFFPOSX1_32 Q ) 
+  ( INVX1_25 A ) 
+  ( NOR2X1_5 B ) 
++ ROUTED metal1 ( 5520 1700 ) M2_M1 
+  NEW metal2 ( 5520 1700 ) ( * 1600 ) M3_M2 
+  NEW metal3 ( 5520 1600 ) ( 5760 * ) M3_M2 
+  NEW metal2 ( 5760 1600 ) ( * 1500 ) M2_M1 
+  NEW metal1 ( 5280 800 ) M2_M1 
+  NEW metal2 ( 5280 800 ) ( 5360 * ) ( * 1300 ) M2_M1 
+  NEW metal1 ( 5360 1300 ) ( * 1345 ) ;
+- _182_
+  ( NAND3X1_4 C ) 
+  ( NOR2X1_5 Y ) 
++ ROUTED metal1 ( 5920 1700 ) M2_M1 
+  NEW metal2 ( 5920 1700 ) ( 5840 * ) M3_M2 
+  NEW metal3 ( 5840 1700 ) ( 5680 * ) M3_M2 
+  NEW metal2 ( 5680 1700 ) ( 5760 * ) M2_M1 ;
+- _183_
+  ( NOR2X1_6 B ) 
+  ( NAND3X1_4 Y ) 
++ ROUTED metal1 ( 5440 2600 ) M2_M1 
+  NEW metal2 ( 5440 2600 ) ( * 2300 ) M3_M2 
+  NEW metal3 ( 5440 2300 ) ( 5840 * ) M3_M2 
+  NEW metal2 ( 5840 2300 ) ( * 1900 ) M2_M1 ;
+- _184_
+  ( NAND2X1_3 B ) 
+  ( AND2X2_1 B ) 
+  ( NOR2X1_6 Y ) 
++ ROUTED metal1 ( 5040 2500 ) M2_M1 
+  NEW metal2 ( 5040 2500 ) ( 5120 * ) M3_M2 
+  NEW metal3 ( 5120 2500 ) ( 5360 * ) ( * 2600 ) M3_M2 
+  NEW metal2 ( 5360 2600 ) ( * 2500 ) M2_M1 
+  NEW metal1 ( 4880 2600 ) M2_M1 
+  NEW metal2 ( 4880 2600 ) ( * 2500 ) M3_M2 
+  NEW metal3 ( 4880 2500 ) ( 5120 * ) ;
+- _185_
+  ( AOI21X1_2 A ) 
+  ( NAND3X1_7 C ) 
+  ( AND2X2_1 Y ) 
++ ROUTED metal1 ( 3760 2400 ) M2_M1 
+  NEW metal2 ( 3760 2400 ) ( 3840 * ) M3_M2 
+  NEW metal3 ( 3840 2400 ) ( 4720 * ) ( * 2500 ) M3_M2 
+  NEW metal2 ( 4720 2500 ) ( * 2400 ) M2_M1 
+  NEW metal1 ( 3520 2600 ) M2_M1 
+  NEW metal2 ( 3520 2600 ) ( 3600 * ) M3_M2 
+  NEW metal3 ( 3600 2600 ) ( 3760 * ) M3_M2 
+  NEW metal2 ( 3760 2600 ) ( * 2400 ) ;
+- count[9]
+  ( DFFPOSX1_11 Q ) 
+  ( NAND2X1_14 A ) 
+  ( NAND3X1_12 B ) 
+  ( OAI21X1_7 A ) 
+  ( INVX1_6 A ) 
++ ROUTED metal1 ( 4720 8700 ) M2_M1 
+  NEW metal2 ( 4720 8700 ) ( 4800 * ) M3_M2 
+  NEW metal3 ( 4800 8700 ) ( 4960 * ) M3_M2 
+  NEW metal2 ( 4960 8700 ) ( * 8800 ) M2_M1 
+  NEW metal1 ( 4160 8700 ) M2_M1 
+  NEW metal2 ( 4160 8700 ) ( 4240 * ) M3_M2 
+  NEW metal3 ( 4240 8700 ) ( 4800 * ) 
+  NEW metal1 ( 3920 8600 ) M2_M1 
+  NEW metal2 ( 3920 8600 ) ( * 8700 ) M3_M2 
+  NEW metal3 ( 3920 8700 ) ( 4240 * ) 
+  NEW metal1 ( 3760 8900 ) M2_M1 
+  NEW metal2 ( 3760 8900 ) ( * 8700 ) M3_M2 
+  NEW metal3 ( 3760 8700 ) ( 3920 * ) ;
+- _186_
+  ( NOR2X1_23 A ) 
+  ( NAND3X1_5 A ) 
+  ( INVX1_6 Y ) 
++ ROUTED metal1 ( 5120 8800 ) ( 5040 * ) 
+  NEW metal1 ( 4160 7600 ) M2_M1 
+  NEW metal2 ( 4160 7600 ) ( * 7700 ) M3_M2 
+  NEW metal3 ( 4160 7700 ) ( 5040 * ) M3_M2 
+  NEW metal2 ( 5040 7700 ) ( * 8200 ) M2_M1 ;
+- count[8]
+  ( DFFPOSX1_10 Q ) 
+  ( NAND2X1_14 B ) 
+  ( NAND2X1_11 A ) 
+  ( INVX2_2 A ) 
++ ROUTED metal1 ( 3200 6900 ) M2_M1 
+  NEW metal2 ( 3200 6900 ) ( 3280 * ) M3_M2 
+  NEW metal3 ( 3280 6900 ) ( 3760 * ) M3_M2 
+  NEW metal2 ( 3760 6900 ) ( * 7400 ) M2_M1 
+  NEW metal1 ( 4880 8500 ) M2_M1 
+  NEW metal2 ( 4880 8500 ) ( * 8200 ) M3_M2 
+  NEW metal3 ( 4880 8200 ) ( 3760 * ) M3_M2 
+  NEW metal2 ( 3760 8200 ) ( * 7400 ) 
+  NEW metal1 ( 5520 8700 ) M2_M1 
+  NEW metal2 ( 5520 8700 ) ( * 8200 ) M3_M2 
+  NEW metal3 ( 5520 8200 ) ( 4880 * ) ;
+- _187_
+  ( NOR2X1_24 A ) 
+  ( AOI21X1_4 A ) 
+  ( OAI21X1_6 A ) 
+  ( NAND3X1_5 B ) 
+  ( INVX2_2 Y ) 
++ ROUTED metal1 ( 3680 7300 ) M2_M1 
+  NEW metal2 ( 3680 7300 ) ( * 7500 ) M2_M1 
+  NEW metal1 ( 3680 7500 ) ( 3840 * ) 
+  NEW metal1 ( 3440 7500 ) M2_M1 
+  NEW metal2 ( 3440 7500 ) ( 3520 * ) M3_M2 
+  NEW metal3 ( 3520 7500 ) ( 3680 * ) M3_M2 
+  NEW metal1 ( 4080 7500 ) M2_M1 
+  NEW metal2 ( 4080 7500 ) ( 4000 * ) M3_M2 
+  NEW metal3 ( 4000 7500 ) ( 3680 * ) 
+  NEW metal1 ( 2960 7400 ) M2_M1 
+  NEW metal2 ( 2960 7400 ) ( 3040 * ) M3_M2 
+  NEW metal3 ( 3040 7400 ) ( 3440 * ) M3_M2 
+  NEW metal2 ( 3440 7400 ) ( * 7500 ) ;
+- count[11]
+  ( DFFPOSX1_13 Q ) 
+  ( NAND2X1_13 A ) 
+  ( INVX1_14 A ) 
+  ( NAND2X1_12 A ) 
+  ( NOR2X1_7 A ) 
++ ROUTED metal1 ( 4480 7400 ) M2_M1 
+  NEW metal2 ( 4480 7400 ) ( 4400 * ) M3_M2 
+  NEW metal3 ( 4400 7400 ) ( 4240 * ) M3_M2 
+  NEW metal2 ( 4240 7400 ) ( * 7300 ) M2_M1 
+  NEW metal1 ( 2480 7400 ) M2_M1 
+  NEW metal2 ( 2480 7400 ) ( * 7300 ) M3_M2 
+  NEW metal3 ( 2480 7300 ) ( 4240 * ) M3_M2 
+  NEW metal1 ( 2320 7300 ) M2_M1 
+  NEW metal2 ( 2320 7300 ) ( 2240 * ) M3_M2 
+  NEW metal3 ( 2240 7300 ) ( 2480 * ) 
+  NEW metal1 ( 1920 7200 ) M2_M1 
+  NEW metal2 ( 1920 7200 ) ( * 7300 ) M3_M2 
+  NEW metal3 ( 1920 7300 ) ( 2240 * ) ;
+- count[10]
+  ( DFFPOSX1_12 Q ) 
+  ( NAND2X1_13 B ) 
+  ( NAND3X1_13 B ) 
+  ( NAND3X1_12 A ) 
+  ( AOI21X1_5 A ) 
+  ( OAI21X1_8 B ) 
+  ( NOR2X1_7 B ) 
++ ROUTED metal1 ( 4640 7600 ) M2_M1 
+  NEW metal2 ( 4640 7600 ) ( 4560 * ) M3_M2 
+  NEW metal3 ( 4560 7600 ) ( 4480 * ) M3_M2 
+  NEW metal2 ( 4480 7600 ) ( * 7500 ) M2_M1 
+  NEW metal1 ( 4480 7500 ) ( 4400 * ) 
+  NEW metal1 ( 3840 8500 ) M2_M1 
+  NEW metal2 ( 3840 8500 ) ( * 8400 ) M3_M2 
+  NEW metal3 ( 3840 8400 ) ( 4480 * ) M3_M2 
+  NEW metal2 ( 4480 8400 ) ( * 7600 ) 
+  NEW metal1 ( 2480 8600 ) M2_M1 
+  NEW metal2 ( 2480 8600 ) ( * 8400 ) M3_M2 
+  NEW metal3 ( 2480 8400 ) ( 3840 * ) 
+  NEW metal1 ( 1520 8600 ) M2_M1 
+  NEW metal2 ( 1520 8600 ) ( * 8400 ) M3_M2 
+  NEW metal3 ( 1520 8400 ) ( 2480 * ) 
+  NEW metal1 ( 960 8400 ) M2_M1 
+  NEW metal2 ( 960 8400 ) ( 1040 * ) M3_M2 
+  NEW metal3 ( 1040 8400 ) ( 1520 * ) 
+  NEW metal1 ( 1040 8600 ) ( 960 * ) ( * 8585 ) ;
+- _188_
+  ( NAND3X1_5 C ) 
+  ( NOR2X1_7 Y ) 
++ ROUTED metal1 ( 4000 7700 ) M2_M1 
+  NEW metal2 ( 4000 7700 ) ( * 7600 ) M3_M2 
+  NEW metal3 ( 4000 7600 ) ( 4320 * ) ( * 7500 ) M3_M2 
+  NEW metal2 ( 4320 7500 ) ( * 7600 ) M2_M1 ;
+- _189_
+  ( NOR2X1_9 A ) 
+  ( NAND3X1_5 Y ) 
++ ROUTED metal1 ( 3920 6800 ) M2_M1 
+  NEW metal2 ( 3920 6800 ) ( * 7200 ) M2_M1 
+  NEW metal1 ( 3920 7200 ) ( 3945 * ) ;
+- count[13]
+  ( DFFPOSX1_15 Q ) 
+  ( NAND2X1_17 A ) 
+  ( OAI21X1_10 C ) 
+  ( INVX1_7 A ) 
++ ROUTED metal1 ( 7360 6500 ) ( 7440 * ) M2_M1 
+  NEW metal2 ( 7440 6500 ) ( * 6800 ) M2_M1 
+  NEW metal1 ( 7440 6800 ) ( 7600 * ) 
+  NEW metal1 ( 7360 7200 ) M2_M1 
+  NEW metal2 ( 7360 7200 ) ( 7440 * ) ( * 6800 ) 
+  NEW metal1 ( 7040 6700 ) M2_M1 
+  NEW metal2 ( 7040 6700 ) ( * 6800 ) M3_M2 
+  NEW metal3 ( 7040 6800 ) ( * 6700 ) ( 7440 * ) M3_M2 ;
+- _190_
+  ( NAND2X1_16 A ) 
+  ( NAND3X1_6 A ) 
+  ( INVX1_7 Y ) 
++ ROUTED metal1 ( 7760 6700 ) ( 7680 * ) 
+  NEW metal1 ( 5840 6500 ) M2_M1 
+  NEW metal2 ( 5840 6500 ) ( 5920 * ) M3_M2 
+  NEW metal3 ( 5920 6500 ) ( 7520 * ) M3_M2 
+  NEW metal2 ( 7520 6500 ) ( 7600 * ) M2_M1 
+  NEW metal1 ( 7600 6500 ) ( 7680 * ) ;
+- count[12]
+  ( DFFPOSX1_14 Q ) 
+  ( NAND2X1_17 B ) 
+  ( OAI21X1_9 A ) 
+  ( INVX2_3 A ) 
++ ROUTED metal1 ( 6080 6700 ) ( 6000 * ) 
+  NEW metal1 ( 5840 5900 ) M2_M1 
+  NEW metal2 ( 5840 5900 ) ( 5920 * ) M3_M2 
+  NEW metal3 ( 5920 5900 ) ( 6000 * ) M3_M2 
+  NEW metal2 ( 6000 5900 ) ( * 6700 ) M2_M1 
+  NEW metal1 ( 6880 6500 ) M2_M1 
+  NEW metal2 ( 6880 6500 ) ( * 5900 ) M3_M2 
+  NEW metal3 ( 6880 5900 ) ( 6000 * ) ;
+- _191_
+  ( OAI21X1_10 B ) 
+  ( NOR2X1_27 A ) 
+  ( NAND3X1_6 B ) 
+  ( INVX2_3 Y ) 
++ ROUTED metal1 ( 5760 6600 ) M2_M1 
+  NEW metal2 ( 5760 6600 ) ( 5840 * ) M3_M2 
+  NEW metal3 ( 5840 6600 ) ( 5920 * ) ( * 6700 ) M3_M2 
+  NEW metal2 ( 5920 6700 ) ( * 6600 ) M2_M1 
+  NEW metal1 ( 6800 6800 ) M2_M1 
+  NEW metal2 ( 6800 6800 ) ( * 6700 ) M3_M2 
+  NEW metal3 ( 6800 6700 ) ( 5920 * ) 
+  NEW metal1 ( 7200 6600 ) M2_M1 
+  NEW metal2 ( 7200 6600 ) ( 7120 * ) M3_M2 
+  NEW metal3 ( 7120 6600 ) ( 6800 * ) ( * 6700 ) ;
+- count[15]
+  ( DFFPOSX1_17 Q ) 
+  ( NAND2X1_19 A ) 
+  ( INVX1_16 A ) 
+  ( NAND2X1_18 A ) 
+  ( NOR2X1_8 A ) 
++ ROUTED metal1 ( 6000 7400 ) M2_M1 
+  NEW metal2 ( 6000 7400 ) ( 5920 * ) M3_M2 
+  NEW metal3 ( 5920 7400 ) ( 5760 * ) M3_M2 
+  NEW metal2 ( 5760 7400 ) ( * 7300 ) M2_M1 
+  NEW metal1 ( 6320 8200 ) M2_M1 
+  NEW metal2 ( 6320 8200 ) ( * 7400 ) M3_M2 
+  NEW metal3 ( 6320 7400 ) ( 5920 * ) 
+  NEW metal1 ( 7600 8700 ) M2_M1 
+  NEW metal2 ( 7600 8700 ) ( * 8800 ) M3_M2 
+  NEW metal3 ( 7600 8800 ) ( 6640 * ) ( 6720 * ) M3_M2 
+  NEW metal2 ( 6720 8800 ) ( 6640 * ) M2_M1 
+  NEW metal1 ( 6640 8800 ) ( 6480 * ) ( * 8755 ) 
+  NEW metal1 ( 8000 8800 ) M2_M1 
+  NEW metal2 ( 8000 8800 ) ( * 8500 ) M3_M2 
+  NEW metal3 ( 8000 8500 ) ( 7600 * ) M3_M2 
+  NEW metal2 ( 7600 8500 ) ( * 8700 ) ;
+- count[14]
+  ( DFFPOSX1_16 Q ) 
+  ( NAND2X1_19 B ) 
+  ( NAND3X1_15 B ) 
+  ( NAND3X1_14 A ) 
+  ( AOI21X1_8 A ) 
+  ( OAI21X1_11 B ) 
+  ( NOR2X1_8 B ) 
++ ROUTED metal1 ( 6160 7600 ) M2_M1 
+  NEW metal2 ( 6160 7600 ) ( 6080 * ) M3_M2 
+  NEW metal3 ( 6080 7600 ) ( 6000 * ) M3_M2 
+  NEW metal2 ( 6000 7600 ) ( * 7500 ) M2_M1 
+  NEW metal1 ( 6000 7500 ) ( 5920 * ) 
+  NEW metal1 ( 6720 7600 ) ( 6640 * ) M2_M1 
+  NEW metal2 ( 6640 7600 ) ( 6560 * ) M3_M2 
+  NEW metal3 ( 6560 7600 ) ( 6080 * ) 
+  NEW metal1 ( 8640 8600 ) M2_M1 
+  NEW metal2 ( 8640 8600 ) ( * 7600 ) M3_M2 
+  NEW metal3 ( 8640 7600 ) ( 6560 * ) 
+  NEW metal1 ( 8240 8600 ) M2_M1 
+  NEW metal2 ( 8240 8600 ) ( 8320 * ) M3_M2 
+  NEW metal3 ( 8320 8600 ) ( 8640 * ) M3_M2 
+  NEW metal1 ( 9120 8300 ) M2_M1 
+  NEW metal2 ( 9120 8300 ) ( 9040 * ) M3_M2 
+  NEW metal3 ( 9040 8300 ) ( 8640 * ) M3_M2 
+  NEW metal1 ( 9040 8600 ) ( 9120 * ) ( * 8585 ) ;
+- _192_
+  ( NAND3X1_6 C ) 
+  ( NOR2X1_8 Y ) 
++ ROUTED metal1 ( 5680 6400 ) M2_M1 
+  NEW metal2 ( 5680 6400 ) ( * 6700 ) M3_M2 
+  NEW metal3 ( 5680 6700 ) ( 5840 * ) M3_M2 
+  NEW metal2 ( 5840 6700 ) ( * 7200 ) M2_M1 ;
+- _193_
+  ( NOR2X1_9 B ) 
+  ( NAND3X1_6 Y ) 
++ ROUTED metal1 ( 3760 6600 ) M2_M1 
+  NEW metal2 ( 3760 6600 ) ( * 6500 ) M3_M2 
+  NEW metal3 ( 3760 6500 ) ( 5520 * ) M3_M2 
+  NEW metal2 ( 5520 6500 ) ( * 6600 ) M2_M1 
+  NEW metal1 ( 5520 6600 ) ( * 6500 ) ( 5600 * ) ;
+- _194_
+  ( NAND3X1_8 C ) 
+  ( AND2X2_2 A ) 
+  ( NOR2X1_9 Y ) 
++ ROUTED metal1 ( 2800 3700 ) M2_M1 
+  NEW metal2 ( 2800 3700 ) ( * 4200 ) M3_M2 
+  NEW metal3 ( 2800 4200 ) ( 3760 * ) M4_M3 
+  NEW metal4 ( 3760 4200 ) ( * 5800 ) M4_M3 
+  NEW metal3 ( 3760 5800 ) ( 3840 * ) M3_M2 
+  NEW metal2 ( 3840 5800 ) ( 3760 * ) ( * 6200 ) M2_M1 
+  NEW metal1 ( 2560 3400 ) M2_M1 
+  NEW metal2 ( 2560 3400 ) ( * 3700 ) M2_M1 
+  NEW metal1 ( 2560 3700 ) ( 2800 * ) ;
+- count[7]
+  ( DFFPOSX1_9 Q ) 
+  ( INVX2_4 A ) 
++ ROUTED metal1 ( 4640 5375 ) ( * 5400 ) ( 4720 * ) ;
+- _195_
+  ( NOR3X1_2 A ) 
+  ( NOR2X1_22 A ) 
+  ( NAND2X1_9 A ) 
+  ( OR2X2_1 B ) 
+  ( NAND2X1_1 A ) 
+  ( INVX2_4 Y ) 
++ ROUTED metal1 ( 4880 6800 ) M2_M1 
+  NEW metal2 ( 4880 6800 ) ( * 6700 ) ( 4800 * ) ( * 5900 ) M2_M1 
+  NEW metal1 ( 5040 6800 ) ( 4880 * ) 
+  NEW metal1 ( 2880 5400 ) M2_M1 
+  NEW metal2 ( 2880 5400 ) ( * 5700 ) M3_M2 
+  NEW metal3 ( 2880 5700 ) ( 4800 * ) M3_M2 
+  NEW metal2 ( 4800 5700 ) ( * 5900 ) 
+  NEW metal1 ( 2640 5400 ) M2_M1 
+  NEW metal2 ( 2640 5400 ) ( 2720 * ) M3_M2 
+  NEW metal3 ( 2720 5400 ) ( 2880 * ) M3_M2 
+  NEW metal1 ( 2480 5400 ) ( 2640 * ) ;
+- count[6]
+  ( DFFPOSX1_8 Q ) 
+  ( NAND3X1_11 A ) 
+  ( INVX1_8 A ) 
++ ROUTED metal1 ( 880 6900 ) M2_M1 
+  NEW metal2 ( 880 6900 ) ( 960 * ) M3_M2 
+  NEW metal3 ( 960 6900 ) ( 1840 * ) M3_M2 
+  NEW metal2 ( 1840 6900 ) ( * 6800 ) M2_M1 
+  NEW metal1 ( 1440 5600 ) M2_M1 
+  NEW metal2 ( 1440 5600 ) ( * 6900 ) M3_M2 ;
+- _196_
+  ( OAI21X1_5 C ) 
+  ( NAND2X1_1 B ) 
+  ( INVX1_8 Y ) 
++ ROUTED metal1 ( 2240 5600 ) M2_M1 
+  NEW metal2 ( 2240 5600 ) ( * 5800 ) M3_M2 
+  NEW metal3 ( 2240 5800 ) ( 1920 * ) M3_M2 
+  NEW metal2 ( 1920 5800 ) ( * 6200 ) M2_M1 
+  NEW metal1 ( 2320 5600 ) ( 2240 * ) ;
+- _197_
+  ( NOR2X1_10 A ) 
+  ( NAND2X1_1 Y ) 
++ ROUTED metal1 ( 2560 4800 ) M2_M1 
+  NEW metal2 ( 2560 4800 ) ( 2480 * ) M3_M2 
+  NEW metal3 ( 2480 4800 ) ( 2400 * ) M3_M2 
+  NEW metal2 ( 2400 4800 ) ( * 5200 ) M2_M1 
+  NEW metal1 ( 2400 5200 ) ( 2385 * ) ;
+- count[5]
+  ( DFFPOSX1_7 Q ) 
+  ( NAND3X1_11 B ) 
+  ( INVX2_5 A ) 
++ ROUTED metal1 ( 1360 5500 ) M2_M1 
+  NEW metal2 ( 1360 5500 ) ( 1280 * ) M3_M2 
+  NEW metal3 ( 1280 5500 ) ( 1120 * ) M3_M2 
+  NEW metal2 ( 1120 5500 ) ( * 5400 ) M2_M1 
+  NEW metal1 ( 960 5700 ) M2_M1 
+  NEW metal2 ( 960 5700 ) ( * 5500 ) M3_M2 
+  NEW metal3 ( 960 5500 ) ( 1120 * ) ;
+- _33_
+  ( OAI21X1_5 B ) 
+  ( XNOR2X1_2 B ) 
+  ( NAND2X1_2 A ) 
+  ( INVX2_5 Y ) 
++ ROUTED metal1 ( 880 4700 ) ( 1040 * ) M2_M1 
+  NEW metal2 ( 1040 4700 ) ( * 5200 ) M2_M1 
+  NEW metal1 ( 2160 4700 ) M2_M1 
+  NEW metal2 ( 2160 4700 ) ( * 4800 ) M3_M2 
+  NEW metal3 ( 2160 4800 ) ( 1040 * ) M3_M2 
+  NEW metal1 ( 2080 5500 ) M2_M1 
+  NEW metal2 ( 2080 5500 ) ( 2160 * ) ( * 4800 ) ;
+- count[4]
+  ( DFFPOSX1_6 Q ) 
+  ( NAND3X1_10 B ) 
+  ( INVX2_6 A ) 
++ ROUTED metal1 ( 3200 4400 ) ( 3040 * ) M2_M1 
+  NEW metal2 ( 3040 4400 ) ( 2960 * ) M3_M2 
+  NEW metal3 ( 2960 4400 ) ( 2560 * ) M3_M2 
+  NEW metal2 ( 2560 4400 ) ( * 4700 ) M2_M1 
+  NEW metal1 ( 2560 4700 ) ( 2480 * ) 
+  NEW metal1 ( 1840 3500 ) M2_M1 
+  NEW metal2 ( 1840 3500 ) ( * 4400 ) M3_M2 
+  NEW metal3 ( 1840 4400 ) ( 2560 * ) ;
+- _34_
+  ( NOR3X1_1 B ) 
+  ( OAI21X1_4 C ) 
+  ( NAND2X1_2 B ) 
+  ( INVX2_6 Y ) 
++ ROUTED metal1 ( 2320 4500 ) ( 2400 * ) 
+  NEW metal1 ( 1840 4500 ) M2_M1 
+  NEW metal2 ( 1840 4500 ) ( 1920 * ) M3_M2 
+  NEW metal3 ( 1920 4500 ) ( 2320 * ) M3_M2 
+  NEW metal2 ( 2320 4500 ) ( * 4600 ) M2_M1 
+  NEW metal1 ( 2320 4600 ) ( * 4500 ) 
+  NEW metal1 ( 1360 4700 ) M2_M1 
+  NEW metal2 ( 1360 4700 ) ( * 4500 ) M3_M2 
+  NEW metal3 ( 1360 4500 ) ( 1920 * ) ;
+- _35_
+  ( NOR2X1_10 B ) 
+  ( NAND2X1_2 Y ) 
++ ROUTED metal1 ( 2720 4600 ) M2_M1 
+  NEW metal2 ( 2720 4600 ) ( 2640 * ) M3_M2 
+  NEW metal3 ( 2640 4600 ) ( 2240 * ) M3_M2 
+  NEW metal2 ( 2240 4600 ) ( 2160 * ) M2_M1 
+  NEW metal1 ( 2160 4600 ) ( 2240 * ) ;
+- _36_
+  ( NAND3X1_8 A ) 
+  ( AND2X2_2 B ) 
+  ( NOR2X1_10 Y ) 
++ ROUTED metal1 ( 2640 3600 ) M2_M1 
+  NEW metal2 ( 2640 3600 ) ( * 4200 ) M2_M1 
+  NEW metal1 ( 2640 4200 ) ( 2655 * ) 
+  NEW metal1 ( 2480 3500 ) M2_M1 
+  NEW metal2 ( 2480 3500 ) ( * 3600 ) M3_M2 
+  NEW metal3 ( 2480 3600 ) ( 2640 * ) M3_M2 ;
+- _37_
+  ( AND2X2_4 A ) 
+  ( NAND3X1_7 B ) 
+  ( AND2X2_2 Y ) 
++ ROUTED metal1 ( 2800 2700 ) M2_M1 
+  NEW metal2 ( 2800 2700 ) ( * 3000 ) M3_M2 
+  NEW metal3 ( 2800 3000 ) ( 2320 * ) M3_M2 
+  NEW metal2 ( 2320 3000 ) ( * 3200 ) M2_M1 
+  NEW metal1 ( 3680 2600 ) M2_M1 
+  NEW metal2 ( 3680 2600 ) ( * 3000 ) M3_M2 
+  NEW metal3 ( 3680 3000 ) ( 2800 * ) ;
+- count[0]
+  ( DFFPOSX1_2 Q ) 
+  ( NAND3X1_9 B ) 
+  ( NOR2X1_16 A ) 
+  ( NOR2X1_13 A ) 
+  ( INVX2_7 A ) 
++ ROUTED metal1 ( 1200 800 ) M2_M1 
+  NEW metal2 ( 1200 800 ) ( * 700 ) M3_M2 
+  NEW metal3 ( 1200 700 ) ( * 800 ) ( 1440 * ) M3_M2 
+  NEW metal2 ( 1440 800 ) ( * 700 ) M2_M1 
+  NEW metal1 ( 1440 700 ) ( 1520 * ) 
+  NEW metal1 ( 960 900 ) M2_M1 
+  NEW metal2 ( 960 900 ) ( * 800 ) M3_M2 
+  NEW metal3 ( 960 800 ) ( 1200 * ) 
+  NEW metal1 ( 1600 1300 ) M2_M1 
+  NEW metal2 ( 1600 1300 ) ( * 800 ) M3_M2 
+  NEW metal3 ( 1600 800 ) ( 1440 * ) 
+  NEW metal1 ( 1360 1500 ) M2_M1 
+  NEW metal2 ( 1360 1500 ) ( 1440 * ) M3_M2 
+  NEW metal3 ( 1440 1500 ) ( 1600 * ) M3_M2 
+  NEW metal2 ( 1600 1500 ) ( * 1300 ) ;
+- _38_
+  ( OAI21X1_3 A ) 
+  ( NAND2X1_5 B ) 
+  ( NOR2X1_11 A ) 
+  ( INVX2_7 Y ) 
++ ROUTED metal1 ( 1680 700 ) ( 1600 * ) 
+  NEW metal1 ( 2160 500 ) M2_M1 
+  NEW metal2 ( 2160 500 ) ( 2080 * ) M3_M2 
+  NEW metal3 ( 2080 500 ) ( 1600 * ) ( * 600 ) M3_M2 
+  NEW metal2 ( 1600 600 ) ( * 500 ) M2_M1 
+  NEW metal1 ( 2240 800 ) M2_M1 
+  NEW metal2 ( 2240 800 ) ( * 500 ) M3_M2 
+  NEW metal3 ( 2240 500 ) ( 2080 * ) ;
+- count[1]
+  ( DFFPOSX1_3 Q ) 
+  ( NAND3X1_9 C ) 
+  ( NOR2X1_13 B ) 
+  ( NAND2X1_5 A ) 
+  ( INVX1_9 A ) 
++ ROUTED metal1 ( 2320 1200 ) M2_M1 
+  NEW metal2 ( 2320 1200 ) ( 2400 * ) ( * 800 ) M2_M1 
+  NEW metal1 ( 2400 800 ) ( 2480 * ) 
+  NEW metal1 ( 2000 700 ) M2_M1 
+  NEW metal2 ( 2000 700 ) ( 2080 * ) M3_M2 
+  NEW metal3 ( 2080 700 ) ( 2400 * ) M3_M2 
+  NEW metal2 ( 2400 700 ) ( * 800 ) 
+  NEW metal1 ( 1760 1500 ) M2_M1 
+  NEW metal2 ( 1760 1500 ) ( * 700 ) M3_M2 
+  NEW metal3 ( 1760 700 ) ( 2080 * ) 
+  NEW metal1 ( 1440 1700 ) M2_M1 
+  NEW metal2 ( 1440 1700 ) ( 1520 * ) M3_M2 
+  NEW metal3 ( 1520 1700 ) ( 1760 * ) M3_M2 
+  NEW metal2 ( 1760 1700 ) ( * 1500 ) ;
+- _39_
+  ( OAI21X1_3 B ) 
+  ( NOR2X1_11 B ) 
+  ( INVX1_9 Y ) 
++ ROUTED metal1 ( 2400 600 ) ( 2560 * ) 
+  NEW metal1 ( 1760 600 ) M2_M1 
+  NEW metal2 ( 1760 600 ) ( 1840 * ) M3_M2 
+  NEW metal3 ( 1840 600 ) ( 2480 * ) M3_M2 
+  NEW metal2 ( 2480 600 ) ( 2400 * ) M2_M1 ;
+- _40_
+  ( NOR2X1_17 B ) 
+  ( OAI21X1_1 A ) 
+  ( NOR2X1_11 Y ) 
++ ROUTED metal1 ( 2240 1400 ) M2_M1 
+  NEW metal2 ( 2240 1400 ) ( * 1100 ) ( 2320 * ) ( * 900 ) M2_M1 
+  NEW metal1 ( 2640 600 ) M2_M1 
+  NEW metal2 ( 2640 600 ) ( * 800 ) M3_M2 
+  NEW metal3 ( 2640 800 ) ( 2320 * ) M3_M2 
+  NEW metal2 ( 2320 800 ) ( * 900 ) ;
+- count[2]
+  ( DFFPOSX1_4 Q ) 
+  ( NAND3X1_9 A ) 
+  ( NOR2X1_14 B ) 
+  ( INVX1_11 A ) 
+  ( OAI21X1_1 B ) 
++ ROUTED metal1 ( 1840 1300 ) M2_M1 
+  NEW metal2 ( 1840 1300 ) ( 1920 * ) M3_M2 
+  NEW metal3 ( 1920 1300 ) ( 2160 * ) M3_M2 
+  NEW metal2 ( 2160 1300 ) ( * 1500 ) M2_M1 
+  NEW metal1 ( 1280 1600 ) M2_M1 
+  NEW metal2 ( 1280 1600 ) ( * 1300 ) M3_M2 
+  NEW metal3 ( 1280 1300 ) ( 1920 * ) 
+  NEW metal1 ( 960 1200 ) M2_M1 
+  NEW metal2 ( 960 1200 ) ( * 1300 ) M3_M2 
+  NEW metal3 ( 960 1300 ) ( 1280 * ) 
+  NEW metal1 ( 2400 2600 ) M2_M1 
+  NEW metal2 ( 2400 2600 ) ( * 1300 ) M3_M2 
+  NEW metal3 ( 2400 1300 ) ( 2160 * ) ;
+- count[3]
+  ( DFFPOSX1_5 Q ) 
+  ( NAND3X1_10 A ) 
+  ( INVX1_12 A ) 
+  ( XNOR2X1_1 B ) 
+  ( NOR2X1_14 A ) 
+  ( NAND2X1_4 A ) 
+  ( OAI21X1_1 C ) 
++ ROUTED metal1 ( 1760 2700 ) M2_M1 
+  NEW metal2 ( 1760 2700 ) ( 1840 * ) M3_M2 
+  NEW metal3 ( 1840 2700 ) ( 2000 * ) M3_M2 
+  NEW metal2 ( 2000 2700 ) ( * 1700 ) M2_M1 
+  NEW metal1 ( 2000 1700 ) ( 2005 * ) 
+  NEW metal1 ( 2240 2800 ) M2_M1 
+  NEW metal2 ( 2240 2800 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 2240 2700 ) ( 2000 * ) 
+  NEW metal1 ( 1920 3600 ) M2_M1 
+  NEW metal2 ( 1920 3600 ) ( * 2700 ) M3_M2 
+  NEW metal1 ( 1360 3300 ) M2_M1 
+  NEW metal2 ( 1360 3300 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 1360 2700 ) ( 1840 * ) 
+  NEW metal1 ( 960 2900 ) M2_M1 
+  NEW metal2 ( 960 2900 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 960 2700 ) ( 1360 * ) 
+  NEW metal1 ( 800 3400 ) M2_M1 
+  NEW metal2 ( 800 3400 ) ( * 2800 ) M2_M1 
+  NEW metal1 ( 800 2800 ) ( * 2755 ) ;
+- _41_
+  ( NAND3X1_7 A ) 
+  ( OAI21X1_1 Y ) 
++ ROUTED metal1 ( 3600 2500 ) ( 3680 * ) M2_M1 
+  NEW metal2 ( 3680 2500 ) ( * 2400 ) M3_M2 
+  NEW metal3 ( 3680 2400 ) ( 2160 * ) M3_M2 
+  NEW metal2 ( 2160 2400 ) ( * 1900 ) M2_M1 
+  NEW metal1 ( 2160 1900 ) ( 2145 * ) ;
+- _42_
+  ( AOI21X1_1 B ) 
+  ( NAND3X1_7 Y ) 
++ ROUTED metal1 ( 4400 2700 ) M2_M1 
+  NEW metal2 ( 4400 2700 ) ( 4320 * ) M3_M2 
+  NEW metal3 ( 4320 2700 ) ( 3760 * ) M3_M2 
+  NEW metal2 ( 3760 2700 ) ( 3840 * ) M2_M1 
+  NEW metal1 ( 3840 2700 ) ( 3815 * ) ;
+- rst
+  ( PIN rst ) 
+  ( INVX1_10 A ) 
++ ROUTED metal2 ( 3600 -199 ) ( * 800 ) M2_M1 ;
+- _43_
+  ( NAND2X1_37 B ) 
+  ( OAI21X1_2 C ) 
+  ( INVX1_10 Y ) 
++ ROUTED metal1 ( 3600 1600 ) M2_M1 
+  NEW metal2 ( 3600 1600 ) ( * 1200 ) ( 3680 * ) ( * 900 ) M2_M1 
+  NEW metal1 ( 3920 2500 ) M2_M1 
+  NEW metal2 ( 3920 2500 ) ( 3840 * ) M3_M2 
+  NEW metal3 ( 3840 2500 ) ( 3600 * ) M3_M2 
+  NEW metal2 ( 3600 2500 ) ( * 1600 ) ;
+- _44_
+  ( OAI21X1_2 B ) 
+  ( NAND2X1_3 Y ) 
++ ROUTED metal1 ( 4080 2600 ) M2_M1 
+  NEW metal2 ( 4080 2600 ) ( 4000 * ) M3_M2 
+  NEW metal3 ( 4000 2600 ) ( 5040 * ) M3_M2 
+  NEW metal2 ( 5040 2600 ) ( * 2700 ) M2_M1 
+  NEW metal1 ( 5040 2700 ) ( * 2600 ) ( 5120 * ) ;
+- _45_
+  ( OAI21X1_3 C ) 
+  ( NAND2X1_4 B ) 
+  ( INVX1_11 Y ) 
++ ROUTED metal1 ( 1920 2500 ) M2_M1 
+  NEW metal2 ( 1920 2500 ) ( * 1900 ) M2_M1 
+  NEW metal1 ( 1920 500 ) M2_M1 
+  NEW metal2 ( 1920 500 ) ( * 1200 ) M2_M1 ;
+- _46_
+  ( NOR2X1_12 A ) 
+  ( NAND2X1_4 Y ) 
++ ROUTED metal1 ( 2000 2800 ) ( 1920 * ) ( 1875 * ) ;
+- _47_
+  ( NOR2X1_12 B ) 
+  ( NAND2X1_5 Y ) 
++ ROUTED metal1 ( 2160 2600 ) M2_M1 
+  NEW metal2 ( 2160 2600 ) ( 2080 * ) ( * 900 ) M2_M1 
+  NEW metal1 ( 2080 900 ) ( 2095 * ) ;
+- _48_
+  ( NAND3X1_8 B ) 
+  ( NOR2X1_12 Y ) 
++ ROUTED metal1 ( 2720 3500 ) M2_M1 
+  NEW metal2 ( 2720 3500 ) ( 2640 * ) M3_M2 
+  NEW metal3 ( 2640 3500 ) ( 2080 * ) M3_M2 
+  NEW metal2 ( 2080 3500 ) ( * 2900 ) M2_M1 ;
+- _49_
+  ( OAI21X1_2 A ) 
+  ( NAND3X1_8 Y ) 
++ ROUTED metal1 ( 4160 2700 ) M2_M1 
+  NEW metal2 ( 4160 2700 ) ( 4080 * ) ( * 2800 ) M3_M2 
+  NEW metal3 ( 4080 2800 ) ( 3040 * ) M3_M2 
+  NEW metal2 ( 3040 2800 ) ( * 3200 ) M2_M1 
+  NEW metal1 ( 3040 3200 ) ( 2880 * ) ( 2855 * ) ;
+- _50_
+  ( AOI21X1_1 C ) 
+  ( OAI21X1_2 Y ) 
++ ROUTED metal1 ( 4240 2800 ) M2_M1 
+  NEW metal2 ( 4240 2800 ) ( 4160 * ) ( * 2900 ) ( 4000 * ) ( * 2700 ) M2_M1 ;
+- _52_
+  ( NOR2X1_17 A ) 
+  ( AND2X2_3 A ) 
+  ( NOR2X1_13 Y ) 
++ ROUTED metal1 ( 2480 2700 ) M2_M1 
+  NEW metal2 ( 2480 2700 ) ( * 1900 ) M3_M2 
+  NEW metal3 ( 2480 1900 ) ( 1680 * ) M3_M2 
+  NEW metal2 ( 1680 1900 ) ( 1760 * ) M2_M1 
+  NEW metal1 ( 2800 800 ) M2_M1 
+  NEW metal2 ( 2800 800 ) ( * 1900 ) M3_M2 
+  NEW metal3 ( 2800 1900 ) ( 2480 * ) ;
+- _53_
+  ( AND2X2_3 B ) 
+  ( NOR2X1_14 Y ) 
++ ROUTED metal1 ( 2560 2680 ) M2_M1 
+  NEW metal2 ( 2560 2680 ) ( * 2800 ) M3_M2 
+  NEW metal3 ( 2560 2800 ) ( * 2700 ) ( 2400 * ) M3_M2 
+  NEW metal2 ( 2400 2700 ) ( * 2800 ) M2_M1 
+  NEW metal1 ( 2400 2800 ) ( * 2700 ) ( 2320 * ) ;
+- _54_
+  ( AND2X2_4 B ) 
+  ( AND2X2_3 Y ) 
++ ROUTED metal1 ( 2880 2600 ) M2_M1 
+  NEW metal2 ( 2880 2600 ) ( 2800 * ) ( * 2500 ) M2_M1 
+  NEW metal1 ( 2800 2500 ) ( 2720 * ) ;
+- _55_
+  ( AOI21X1_2 B ) 
+  ( AND2X2_4 Y ) 
++ ROUTED metal1 ( 3440 2700 ) M2_M1 
+  NEW metal2 ( 3440 2700 ) ( * 2600 ) M3_M2 
+  NEW metal3 ( 3440 2600 ) ( 3120 * ) M3_M2 
+  NEW metal2 ( 3120 2600 ) ( * 2700 ) M2_M1 
+  NEW metal1 ( 3120 2700 ) ( * 2600 ) ( 3040 * ) ;
+- _56_
+  ( AOI21X1_3 B ) 
+  ( AOI21X1_2 Y ) 
++ ROUTED metal1 ( 720 6700 ) M2_M1 
+  NEW metal2 ( 720 6700 ) ( * 6600 ) M3_M2 
+  NEW metal3 ( 720 6600 ) ( * 6700 ) ( 3280 * ) M3_M2 
+  NEW metal2 ( 3280 6700 ) ( * 2700 ) M2_M1 
+  NEW metal1 ( 3280 2700 ) ( 3360 * ) ;
+- _198_
+  ( BUFX2_1 A ) 
+  ( DFFPOSX1_1 Q ) 
+  ( NOR2X1_15 A ) 
++ ROUTED metal1 ( 240 6600 ) ( 320 * ) M2_M1 
+  NEW metal2 ( 320 6600 ) ( * 6800 ) M2_M1 
+  NEW metal1 ( 80 7200 ) M2_M1 
+  NEW metal2 ( 80 7200 ) ( * 7100 ) M3_M2 
+  NEW metal3 ( 80 7100 ) ( 320 * ) M3_M2 
+  NEW metal2 ( 320 7100 ) ( * 6800 ) ;
+- _57_
+  ( AOI21X1_3 C ) 
+  ( NOR2X1_15 Y ) 
++ ROUTED metal1 ( 560 6800 ) ( 400 * ) ;
+- _0_
+  ( DFFPOSX1_1 D ) 
+  ( AOI21X1_3 Y ) 
++ ROUTED metal1 ( 640 7500 ) M2_M1 
+  NEW metal2 ( 640 7500 ) ( * 6900 ) M2_M1 ;
+- _58_
+  ( AOI21X1_22 C ) 
+  ( AOI21X1_20 C ) 
+  ( AOI21X1_18 C ) 
+  ( AOI21X1_16 C ) 
+  ( AOI21X1_14 C ) 
+  ( AOI21X1_12 C ) 
+  ( NOR2X1_31 A ) 
+  ( AOI21X1_9 C ) 
+  ( AOI21X1_7 C ) 
+  ( AOI21X1_6 C ) 
+  ( NOR2X1_21 B ) 
+  ( NOR2X1_20 B ) 
+  ( NOR2X1_19 B ) 
+  ( NOR2X1_18 B ) 
+  ( NOR2X1_16 B ) 
+  ( INVX8_1 Y ) 
++ ROUTED metal1 ( 1040 1500 ) M2_M1 
+  NEW metal2 ( 1040 1500 ) ( 960 * ) M3_M2 
+  NEW metal3 ( 960 1500 ) ( 320 * ) M3_M2 
+  NEW metal2 ( 320 1500 ) ( * 3200 ) M2_M1 
+  NEW metal1 ( 1040 600 ) M2_M1 
+  NEW metal2 ( 1040 600 ) ( * 1500 ) 
+  NEW metal1 ( 1520 5500 ) M2_M1 
+  NEW metal2 ( 1520 5500 ) ( * 4400 ) M3_M2 
+  NEW metal3 ( 1520 4400 ) ( 320 * ) M3_M2 
+  NEW metal2 ( 320 4400 ) ( * 3900 ) M2_M1 
+  NEW metal1 ( 2960 4600 ) M2_M1 
+  NEW metal2 ( 2960 4600 ) ( * 4700 ) M3_M2 
+  NEW metal3 ( 2960 4700 ) ( 1520 * ) M3_M2 
+  NEW metal1 ( 3680 5500 ) M2_M1 
+  NEW metal2 ( 3680 5500 ) ( * 4700 ) M3_M2 
+  NEW metal3 ( 3680 4700 ) ( 2960 * ) 
+  NEW metal1 ( 5120 4800 ) M2_M1 
+  NEW metal2 ( 5120 4800 ) ( 5040 * ) M3_M2 
+  NEW metal3 ( 5040 4800 ) ( 3680 * ) M3_M2 
+  NEW metal1 ( 2000 7300 ) M2_M1 
+  NEW metal2 ( 2000 7300 ) ( * 5600 ) M3_M2 
+  NEW metal3 ( 2000 5600 ) ( 1520 * ) M3_M2 
+  NEW metal2 ( 1520 5600 ) ( * 5500 ) 
+  NEW metal1 ( 6800 3300 ) M2_M1 
+  NEW metal2 ( 6800 3300 ) ( * 4100 ) M3_M2 
+  NEW metal3 ( 6800 4100 ) ( 5120 * ) M3_M2 
+  NEW metal2 ( 5120 4100 ) ( * 4800 ) 
+  NEW metal1 ( 6640 800 ) M2_M1 
+  NEW metal2 ( 6640 800 ) ( * 3000 ) M3_M2 
+  NEW metal3 ( 6640 3000 ) ( 6800 * ) M3_M2 
+  NEW metal2 ( 6800 3000 ) ( * 3300 ) 
+  NEW metal1 ( 9360 800 ) M2_M1 
+  NEW metal2 ( 9360 800 ) ( 9280 * ) M3_M2 
+  NEW metal3 ( 9280 800 ) ( 6640 * ) M3_M2 
+  NEW metal1 ( 9440 5300 ) M2_M1 
+  NEW metal2 ( 9440 5300 ) ( * 5000 ) M3_M2 
+  NEW metal3 ( 9440 5000 ) ( 8240 * ) M4_M3 
+  NEW metal4 ( 8240 5000 ) ( * 4100 ) M4_M3 
+  NEW metal3 ( 8240 4100 ) ( 6800 * ) 
+  NEW metal1 ( 8240 6800 ) M2_M1 
+  NEW metal2 ( 8240 6800 ) ( * 6700 ) M3_M2 
+  NEW metal3 ( 8240 6700 ) ( * 6800 ) M4_M3 
+  NEW metal4 ( 8240 6800 ) ( * 5000 ) 
+  NEW metal1 ( 7680 8800 ) M2_M1 
+  NEW metal2 ( 7680 8800 ) ( 7760 * ) M3_M2 
+  NEW metal3 ( 7760 8800 ) ( 8240 * ) M4_M3 
+  NEW metal4 ( 8240 8800 ) ( * 6800 ) 
+  NEW metal1 ( 10320 8800 ) M2_M1 
+  NEW metal2 ( 10320 8800 ) ( 10240 * ) M3_M2 
+  NEW metal3 ( 10240 8800 ) ( 8240 * ) 
+  NEW metal1 ( 10400 7300 ) M2_M1 
+  NEW metal2 ( 10400 7300 ) ( * 8800 ) ( 10320 * ) ;
+- _1_
+  ( DFFPOSX1_2 D ) 
+  ( NOR2X1_16 Y ) 
++ ROUTED metal1 ( 400 600 ) M2_M1 
+  NEW metal2 ( 400 600 ) ( 480 * ) M3_M2 
+  NEW metal3 ( 480 600 ) ( 1120 * ) M3_M2 
+  NEW metal2 ( 1120 600 ) ( 1200 * ) M2_M1 
+  NEW metal1 ( 1200 600 ) ( 1120 * ) ;
+- _59_
+  ( AND2X2_5 B ) 
+  ( NOR2X1_17 Y ) 
++ ROUTED metal1 ( 3120 600 ) M2_M1 
+  NEW metal2 ( 3120 600 ) ( 3040 * ) M3_M2 
+  NEW metal3 ( 3040 600 ) ( 2960 * ) M3_M2 
+  NEW metal2 ( 2960 600 ) ( 2880 * ) M2_M1 
+  NEW metal1 ( 2880 600 ) ( 2720 * ) ;
+- _2_
+  ( DFFPOSX1_3 D ) 
+  ( AND2X2_5 Y ) 
++ ROUTED metal1 ( 2960 1490 ) M2_M1 
+  NEW metal2 ( 2960 1490 ) ( * 1300 ) M3_M2 
+  NEW metal3 ( 2960 1300 ) ( 3280 * ) M3_M2 
+  NEW metal2 ( 3280 1300 ) ( * 900 ) M2_M1 ;
+- _60_
+  ( NAND2X1_6 B ) 
+  ( OAI21X1_3 Y ) 
++ ROUTED metal1 ( 1440 500 ) M2_M1 
+  NEW metal2 ( 1440 500 ) ( * 400 ) M3_M2 
+  NEW metal3 ( 1440 400 ) ( 1760 * ) ( * 300 ) M3_M2 
+  NEW metal2 ( 1760 300 ) ( * 400 ) M2_M1 
+  NEW metal1 ( 1760 400 ) ( 1775 * ) ;
+- _61_
+  ( NOR3X1_1 C ) 
+  ( INVX1_13 A ) 
+  ( OAI21X1_4 A ) 
+  ( XNOR2X1_1 A ) 
+  ( NAND2X1_6 A ) 
+  ( NAND3X1_9 Y ) 
++ ROUTED metal1 ( 1520 3300 ) M2_M1 
+  NEW metal2 ( 1520 3300 ) ( * 1900 ) M2_M1 
+  NEW metal1 ( 1280 3400 ) M2_M1 
+  NEW metal2 ( 1280 3400 ) ( * 3300 ) M3_M2 
+  NEW metal3 ( 1280 3300 ) ( 1520 * ) M3_M2 
+  NEW metal1 ( 1280 4600 ) M2_M1 
+  NEW metal2 ( 1280 4600 ) ( * 3400 ) 
+  NEW metal1 ( 1600 4700 ) ( * 4600 ) ( 1280 * ) 
+  NEW metal1 ( 1280 700 ) M2_M1 
+  NEW metal2 ( 1280 700 ) ( * 1000 ) ( 1360 * ) ( * 1200 ) M2_M1 
+  NEW metal1 ( 1360 1200 ) ( 1440 * ) ;
+- _62_
+  ( NOR2X1_18 A ) 
+  ( NAND2X1_6 Y ) 
++ ROUTED metal1 ( 1200 1300 ) M2_M1 
+  NEW metal2 ( 1200 1300 ) ( * 900 ) M3_M2 
+  NEW metal3 ( 1200 900 ) ( 1440 * ) M3_M2 
+  NEW metal2 ( 1440 900 ) ( 1360 * ) M2_M1 
+  NEW metal1 ( 1360 900 ) ( 1375 * ) ;
+- _3_
+  ( DFFPOSX1_4 D ) 
+  ( NOR2X1_18 Y ) 
++ ROUTED metal1 ( 400 1500 ) M2_M1 
+  NEW metal2 ( 400 1500 ) ( * 1400 ) M3_M2 
+  NEW metal3 ( 400 1400 ) ( 1120 * ) M3_M2 
+  NEW metal2 ( 1120 1400 ) ( 1200 * ) M2_M1 
+  NEW metal1 ( 1200 1400 ) ( 1120 * ) ;
+- _63_
+  ( AND2X2_6 B ) 
+  ( XNOR2X1_1 Y ) 
++ ROUTED metal1 ( 640 3500 ) M2_M1 
+  NEW metal2 ( 640 3500 ) ( 720 * ) M3_M2 
+  NEW metal3 ( 720 3500 ) ( 800 * ) ( * 3600 ) M3_M2 
+  NEW metal2 ( 800 3600 ) ( * 3500 ) M2_M1 
+  NEW metal1 ( 800 3500 ) ( 960 * ) ;
+- _4_
+  ( DFFPOSX1_5 D ) 
+  ( AND2X2_6 Y ) 
++ ROUTED metal1 ( 400 2600 ) ( 480 * ) M2_M1 
+  NEW metal2 ( 480 2600 ) ( * 3200 ) M2_M1 ;
+- _64_
+  ( NOR3X1_1 A ) 
+  ( OAI21X1_4 B ) 
+  ( INVX1_12 Y ) 
++ ROUTED metal1 ( 1440 4800 ) M2_M1 
+  NEW metal2 ( 1440 4800 ) ( * 3900 ) M2_M1 
+  NEW metal1 ( 1680 4600 ) M2_M1 
+  NEW metal2 ( 1680 4600 ) ( 1600 * ) M3_M2 
+  NEW metal3 ( 1600 4600 ) ( 1440 * ) M3_M2 ;
+- _65_
+  ( NAND2X1_7 A ) 
+  ( OAI21X1_4 Y ) 
++ ROUTED metal1 ( 1920 4700 ) ( 1840 * ) ;
+- _66_
+  ( NAND3X1_10 C ) 
+  ( INVX1_13 Y ) 
++ ROUTED metal1 ( 1760 3700 ) M2_M1 
+  NEW metal2 ( 1760 3700 ) ( 1680 * ) M3_M2 
+  NEW metal3 ( 1680 3700 ) ( 1600 * ) M3_M2 
+  NEW metal2 ( 1600 3700 ) ( 1520 * ) M2_M1 
+  NEW metal1 ( 1520 3700 ) ( 1600 * ) ;
+- _67_
+  ( OAI21X1_5 A ) 
+  ( NAND2X1_7 B ) 
+  ( NAND3X1_10 Y ) 
++ ROUTED metal1 ( 2080 4500 ) M2_M1 
+  NEW metal2 ( 2080 4500 ) ( * 4300 ) M3_M2 
+  NEW metal3 ( 2080 4300 ) ( 1680 * ) M3_M2 
+  NEW metal2 ( 1680 4300 ) ( * 3900 ) M2_M1 
+  NEW metal1 ( 2000 5400 ) M2_M1 
+  NEW metal2 ( 2000 5400 ) ( * 5300 ) M3_M2 
+  NEW metal3 ( 2000 5300 ) ( * 5200 ) M4_M3 
+  NEW metal4 ( 2000 5200 ) ( * 4300 ) M4_M3 ;
+- _68_
+  ( NOR2X1_19 A ) 
+  ( NAND2X1_7 Y ) 
++ ROUTED metal1 ( 2800 4800 ) M2_M1 
+  NEW metal2 ( 2800 4800 ) ( * 4900 ) M3_M2 
+  NEW metal3 ( 2800 4900 ) ( 2000 * ) M3_M2 
+  NEW metal2 ( 2000 4900 ) ( 2080 * ) M2_M1 ;
+- _5_
+  ( DFFPOSX1_6 D ) 
+  ( NOR2X1_19 Y ) 
++ ROUTED metal1 ( 3760 4600 ) ( 3680 * ) M2_M1 
+  NEW metal2 ( 3680 4600 ) ( 3600 * ) M3_M2 
+  NEW metal3 ( 3600 4600 ) ( 2880 * ) M3_M2 
+  NEW metal2 ( 2880 4600 ) ( 2800 * ) M2_M1 
+  NEW metal1 ( 2800 4600 ) ( 2880 * ) ;
+- _69_
+  ( NAND3X1_11 C ) 
+  ( XNOR2X1_2 A ) 
+  ( NOR3X1_1 Y ) 
++ ROUTED metal1 ( 1280 5700 ) M2_M1 
+  NEW metal2 ( 1280 5700 ) ( 1200 * ) ( * 4900 ) M2_M1 
+  NEW metal1 ( 400 4700 ) M2_M1 
+  NEW metal2 ( 400 4700 ) ( * 4800 ) M3_M2 
+  NEW metal3 ( 400 4800 ) ( * 4700 ) ( 1200 * ) M3_M2 
+  NEW metal2 ( 1200 4700 ) ( * 4900 ) ;
+- _70_
+  ( AND2X2_7 B ) 
+  ( XNOR2X1_2 Y ) 
++ ROUTED metal1 ( 240 4600 ) M2_M1 
+  NEW metal2 ( 240 4600 ) ( * 4500 ) M3_M2 
+  NEW metal3 ( 240 4500 ) ( 560 * ) M3_M2 
+  NEW metal2 ( 560 4500 ) ( * 4400 ) M2_M1 
+  NEW metal1 ( 560 4400 ) ( 585 * ) ;
+- _6_
+  ( DFFPOSX1_7 D ) 
+  ( AND2X2_7 Y ) 
++ ROUTED metal1 ( 320 5490 ) M2_M1 
+  NEW metal2 ( 320 5490 ) ( * 5200 ) M3_M2 
+  NEW metal3 ( 320 5200 ) ( 80 * ) M3_M2 
+  NEW metal2 ( 80 5200 ) ( * 4900 ) M2_M1 ;
+- _71_
+  ( NOR3X1_2 C ) 
+  ( NOR2X1_22 B ) 
+  ( NAND2X1_9 B ) 
+  ( OR2X2_1 A ) 
+  ( NAND2X1_8 A ) 
+  ( NAND3X1_11 Y ) 
++ ROUTED metal1 ( 1760 5400 ) M2_M1 
+  NEW metal2 ( 1760 5400 ) ( * 5700 ) M3_M2 
+  NEW metal3 ( 1760 5700 ) ( 1360 * ) M3_M2 
+  NEW metal2 ( 1360 5700 ) ( * 5800 ) M2_M1 
+  NEW metal1 ( 2560 5300 ) M2_M1 
+  NEW metal2 ( 2560 5300 ) ( * 5400 ) M3_M2 
+  NEW metal3 ( 2560 5400 ) ( 1760 * ) M3_M2 
+  NEW metal1 ( 3040 5600 ) M2_M1 
+  NEW metal2 ( 3040 5600 ) ( * 5500 ) M3_M2 
+  NEW metal3 ( 3040 5500 ) ( 2560 * ) ( * 5400 ) 
+  NEW metal1 ( 4720 6600 ) M2_M1 
+  NEW metal2 ( 4720 6600 ) ( * 5900 ) M3_M2 
+  NEW metal3 ( 4720 5900 ) ( 3040 * ) M3_M2 
+  NEW metal2 ( 3040 5900 ) ( * 5600 ) 
+  NEW metal1 ( 5200 6600 ) M2_M1 
+  NEW metal2 ( 5200 6600 ) ( 5120 * ) M3_M2 
+  NEW metal3 ( 5120 6600 ) ( 4720 * ) M3_M2 ;
+- _72_
+  ( NAND2X1_8 B ) 
+  ( OAI21X1_5 Y ) 
++ ROUTED metal1 ( 1920 5600 ) M2_M1 
+  NEW metal2 ( 1920 5600 ) ( * 5700 ) M3_M2 
+  NEW metal3 ( 1920 5700 ) ( 2080 * ) ( * 5600 ) M3_M2 
+  NEW metal2 ( 2080 5600 ) ( * 5700 ) M2_M1 
+  NEW metal1 ( 2080 5700 ) ( 2095 * ) ;
+- _73_
+  ( NOR2X1_20 A ) 
+  ( NAND2X1_8 Y ) 
++ ROUTED metal1 ( 1680 5300 ) M2_M1 
+  NEW metal2 ( 1680 5300 ) ( 1760 * ) M3_M2 
+  NEW metal3 ( 1760 5300 ) ( 1920 * ) M3_M2 
+  NEW metal2 ( 1920 5300 ) ( 1840 * ) M2_M1 ;
+- _7_
+  ( DFFPOSX1_8 D ) 
+  ( NOR2X1_20 Y ) 
++ ROUTED metal1 ( 1520 6610 ) M2_M1 
+  NEW metal2 ( 1520 6610 ) ( * 5900 ) M2_M1 ;
+- _74_
+  ( NOR2X1_24 B ) 
+  ( AOI21X1_4 B ) 
+  ( OAI21X1_6 B ) 
+  ( NAND2X1_10 B ) 
+  ( OR2X2_1 Y ) 
++ ROUTED metal1 ( 3440 5600 ) M2_M1 
+  NEW metal2 ( 3440 5600 ) ( 3360 * ) M3_M2 
+  NEW metal3 ( 3360 5600 ) ( 2800 * ) ( * 5700 ) M3_M2 
+  NEW metal2 ( 2800 5700 ) ( * 5600 ) M2_M1 
+  NEW metal1 ( 3360 7400 ) M2_M1 
+  NEW metal2 ( 3360 7400 ) ( * 5600 ) 
+  NEW metal1 ( 3520 7500 ) ( * 7400 ) ( 3360 * ) 
+  NEW metal1 ( 2880 7500 ) M2_M1 
+  NEW metal2 ( 2880 7500 ) ( 2960 * ) M3_M2 
+  NEW metal3 ( 2960 7500 ) ( 3360 * ) M3_M2 
+  NEW metal2 ( 3360 7500 ) ( * 7400 ) ;
+- _75_
+  ( NAND2X1_10 A ) 
+  ( NAND2X1_9 Y ) 
++ ROUTED metal1 ( 3280 5400 ) ( 2960 * ) ;
+- _76_
+  ( NOR2X1_21 A ) 
+  ( NAND2X1_10 Y ) 
++ ROUTED metal1 ( 3520 5300 ) ( 3440 * ) ( 3395 * ) ;
+- _8_
+  ( DFFPOSX1_9 D ) 
+  ( NOR2X1_21 Y ) 
++ ROUTED metal1 ( 4000 5490 ) M2_M1 
+  NEW metal2 ( 4000 5490 ) ( * 5600 ) M3_M2 
+  NEW metal3 ( 4000 5600 ) ( * 5500 ) ( 3600 * ) M3_M2 
+  NEW metal2 ( 3600 5500 ) ( 3520 * ) M2_M1 
+  NEW metal1 ( 3520 5500 ) ( 3600 * ) ;
+- _77_
+  ( AOI21X1_4 C ) 
+  ( OAI21X1_6 Y ) 
++ ROUTED metal1 ( 3200 7300 ) M2_M1 
+  NEW metal2 ( 3200 7300 ) ( * 7200 ) M3_M2 
+  NEW metal3 ( 3200 7200 ) ( 2800 * ) M3_M2 
+  NEW metal2 ( 2800 7200 ) ( * 7400 ) M2_M1 ;
+- _9_
+  ( DFFPOSX1_10 D ) 
+  ( AOI21X1_4 Y ) 
++ ROUTED metal1 ( 2640 6600 ) ( 2800 * ) M2_M1 
+  NEW metal2 ( 2800 6600 ) ( * 7000 ) M3_M2 
+  NEW metal3 ( 2800 7000 ) ( 3280 * ) M3_M2 
+  NEW metal2 ( 3280 7000 ) ( * 7200 ) M2_M1 ;
+- _78_
+  ( AND2X2_8 A ) 
+  ( NAND2X1_15 B ) 
+  ( NAND2X1_11 B ) 
+  ( NOR2X1_22 Y ) 
++ ROUTED metal1 ( 5440 7400 ) M2_M1 
+  NEW metal2 ( 5440 7400 ) ( * 7200 ) M3_M2 
+  NEW metal3 ( 5440 7200 ) ( 4800 * ) M3_M2 
+  NEW metal2 ( 4800 7200 ) ( * 6900 ) M2_M1 
+  NEW metal1 ( 5360 7600 ) ( 5440 * ) M2_M1 
+  NEW metal2 ( 5440 7600 ) ( * 7400 ) 
+  NEW metal1 ( 5360 8500 ) M2_M1 
+  NEW metal2 ( 5360 8500 ) ( * 7700 ) M2_M1 
+  NEW metal1 ( 5360 7700 ) ( * 7675 ) ;
+- _79_
+  ( NOR2X1_23 B ) 
+  ( NAND2X1_11 Y ) 
++ ROUTED metal1 ( 5280 8600 ) ( 5440 * ) ;
+- _80_
+  ( NAND3X1_13 C ) 
+  ( AOI21X1_5 B ) 
+  ( OAI21X1_8 A ) 
+  ( NOR2X1_25 A ) 
+  ( NOR2X1_23 Y ) 
++ ROUTED metal1 ( 4640 8800 ) M2_M1 
+  NEW metal2 ( 4640 8800 ) ( 4720 * ) M3_M2 
+  NEW metal3 ( 4720 8800 ) ( 5200 * ) M3_M2 
+  NEW metal2 ( 5200 8800 ) ( 5280 * ) M2_M1 
+  NEW metal1 ( 5280 8800 ) ( 5200 * ) 
+  NEW metal1 ( 2560 8400 ) M2_M1 
+  NEW metal2 ( 2560 8400 ) ( * 8600 ) M3_M2 
+  NEW metal3 ( 2560 8600 ) ( 4640 * ) M3_M2 
+  NEW metal2 ( 4640 8600 ) ( * 8800 ) 
+  NEW metal1 ( 1600 8700 ) M2_M1 
+  NEW metal2 ( 1600 8700 ) ( * 8600 ) M3_M2 
+  NEW metal3 ( 1600 8600 ) ( 2560 * ) 
+  NEW metal1 ( 1120 8700 ) M2_M1 
+  NEW metal2 ( 1120 8700 ) ( * 8600 ) M3_M2 
+  NEW metal3 ( 1120 8600 ) ( 1600 * ) ;
+- _81_
+  ( NAND3X1_12 C ) 
+  ( OAI21X1_7 B ) 
+  ( NOR2X1_24 Y ) 
++ ROUTED metal1 ( 4000 8400 ) M2_M1 
+  NEW metal2 ( 4000 8400 ) ( * 8300 ) M3_M2 
+  NEW metal3 ( 4000 8300 ) ( 3600 * ) M3_M2 
+  NEW metal2 ( 3600 8300 ) ( * 7900 ) M2_M1 
+  NEW metal1 ( 3600 7900 ) ( 3585 * ) 
+  NEW metal1 ( 4240 8600 ) M2_M1 
+  NEW metal2 ( 4240 8600 ) ( * 8300 ) M3_M2 
+  NEW metal3 ( 4240 8300 ) ( 4000 * ) ;
+- _82_
+  ( NOR2X1_25 B ) 
+  ( OAI21X1_7 Y ) 
++ ROUTED metal1 ( 4480 8600 ) ( 4320 * ) ;
+- _10_
+  ( DFFPOSX1_11 D ) 
+  ( NOR2X1_25 Y ) 
++ ROUTED metal1 ( 3200 8600 ) M2_M1 
+  NEW metal2 ( 3200 8600 ) ( * 8800 ) M3_M2 
+  NEW metal3 ( 3200 8800 ) ( 4480 * ) M3_M2 
+  NEW metal2 ( 4480 8800 ) ( * 8700 ) M2_M1 
+  NEW metal1 ( 4480 8700 ) ( * 8800 ) ( 4560 * ) ;
+- _83_
+  ( AOI21X1_5 C ) 
+  ( OAI21X1_8 Y ) 
++ ROUTED metal1 ( 1280 8800 ) ( 1360 * ) ;
+- _11_
+  ( DFFPOSX1_12 D ) 
+  ( AOI21X1_5 Y ) 
++ ROUTED metal1 ( 400 8600 ) ( 480 * ) M2_M1 
+  NEW metal2 ( 480 8600 ) ( * 8700 ) M3_M2 
+  NEW metal3 ( 480 8700 ) ( 1200 * ) M3_M2 
+  NEW metal2 ( 1200 8700 ) ( 1280 * ) M2_M1 
+  NEW metal1 ( 1280 8700 ) ( 1200 * ) ;
+- _84_
+  ( NAND2X1_12 B ) 
+  ( NAND3X1_12 Y ) 
++ ROUTED metal1 ( 2640 7600 ) M2_M1 
+  NEW metal2 ( 2640 7600 ) ( * 7700 ) M3_M2 
+  NEW metal3 ( 2640 7700 ) ( * 7600 ) ( 3920 * ) M3_M2 
+  NEW metal2 ( 3920 7600 ) ( * 8200 ) M2_M1 ;
+- _85_
+  ( AOI21X1_6 B ) 
+  ( NAND2X1_12 Y ) 
++ ROUTED metal1 ( 2160 7400 ) M2_M1 
+  NEW metal2 ( 2160 7400 ) ( 2240 * ) M3_M2 
+  NEW metal3 ( 2240 7400 ) ( 2560 * ) M3_M2 
+  NEW metal2 ( 2560 7400 ) ( 2640 * ) M2_M1 
+  NEW metal1 ( 2640 7400 ) ( 2560 * ) ;
+- _86_
+  ( NAND3X1_13 A ) 
+  ( INVX1_14 Y ) 
++ ROUTED metal1 ( 2400 8500 ) M2_M1 
+  NEW metal2 ( 2400 8500 ) ( * 7900 ) M2_M1 ;
+- _87_
+  ( AOI21X1_6 A ) 
+  ( NAND3X1_13 Y ) 
++ ROUTED metal1 ( 2240 7500 ) M2_M1 
+  NEW metal2 ( 2240 7500 ) ( 2320 * ) M3_M2 
+  NEW metal3 ( 2320 7500 ) ( 2480 * ) M3_M2 
+  NEW metal2 ( 2480 7500 ) ( * 8200 ) M2_M1 ;
+- _12_
+  ( DFFPOSX1_13 D ) 
+  ( AOI21X1_6 Y ) 
++ ROUTED metal1 ( 1360 7500 ) ( 1520 * ) M2_M1 
+  NEW metal2 ( 1520 7500 ) ( 1440 * ) M3_M2 
+  NEW metal3 ( 1440 7500 ) ( 2000 * ) M3_M2 
+  NEW metal2 ( 2000 7500 ) ( * 7400 ) M2_M1 
+  NEW metal1 ( 2000 7400 ) ( * 7500 ) ;
+- _88_
+  ( NOR2X1_26 A ) 
+  ( NAND2X1_13 Y ) 
++ ROUTED metal1 ( 4720 7300 ) ( 4640 * ) ( 4595 * ) ;
+- _89_
+  ( NOR2X1_26 B ) 
+  ( NAND2X1_14 Y ) 
++ ROUTED metal1 ( 4880 7500 ) M2_M1 
+  NEW metal2 ( 4880 7500 ) ( 4800 * ) ( * 8200 ) M2_M1 ;
+- _90_
+  ( NAND2X1_20 A ) 
+  ( AND2X2_8 B ) 
+  ( NAND2X1_15 A ) 
+  ( NOR2X1_26 Y ) 
++ ROUTED metal1 ( 4960 7400 ) ( 4800 * ) 
+  NEW metal1 ( 5200 7400 ) M2_M1 
+  NEW metal2 ( 5200 7400 ) ( 5120 * ) M3_M2 
+  NEW metal3 ( 5120 7400 ) ( 4960 * ) M3_M2 
+  NEW metal2 ( 4960 7400 ) ( * 7500 ) M2_M1 
+  NEW metal1 ( 4960 7500 ) ( * 7400 ) 
+  NEW metal1 ( 5520 7500 ) M2_M1 
+  NEW metal2 ( 5520 7500 ) ( * 7400 ) M3_M2 
+  NEW metal3 ( 5520 7400 ) ( 5120 * ) ;
+- _91_
+  ( NOR2X1_29 B ) 
+  ( OAI21X1_10 A ) 
+  ( NOR2X1_27 B ) 
+  ( NAND2X1_15 Y ) 
++ ROUTED metal1 ( 6640 6600 ) M2_M1 
+  NEW metal2 ( 6640 6600 ) ( * 6800 ) M3_M2 
+  NEW metal3 ( 6640 6800 ) ( 5360 * ) M3_M2 
+  NEW metal2 ( 5360 6800 ) ( * 7200 ) M2_M1 
+  NEW metal1 ( 7120 6700 ) M2_M1 
+  NEW metal2 ( 7120 6700 ) ( * 6900 ) M3_M2 
+  NEW metal3 ( 7120 6900 ) ( 6640 * ) ( * 6800 ) 
+  NEW metal1 ( 7120 7500 ) M2_M1 
+  NEW metal2 ( 7120 7500 ) ( * 6900 ) ;
+- _92_
+  ( NAND2X1_16 B ) 
+  ( NOR2X1_28 A ) 
+  ( NOR2X1_27 Y ) 
++ ROUTED metal1 ( 6560 6800 ) ( 6720 * ) 
+  NEW metal1 ( 7920 6500 ) M2_M1 
+  NEW metal2 ( 7920 6500 ) ( * 6400 ) M3_M2 
+  NEW metal3 ( 7920 6400 ) ( 6640 * ) M3_M2 
+  NEW metal2 ( 6640 6400 ) ( 6720 * ) M2_M1 
+  NEW metal1 ( 6720 6400 ) ( 6705 * ) ;
+- _93_
+  ( NAND3X1_14 C ) 
+  ( OAI21X1_9 B ) 
+  ( AND2X2_8 Y ) 
++ ROUTED metal1 ( 6560 7700 ) M2_M1 
+  NEW metal2 ( 6560 7700 ) ( 6480 * ) M3_M2 
+  NEW metal3 ( 6480 7700 ) ( 5680 * ) ( * 7800 ) M3_M2 
+  NEW metal2 ( 5680 7800 ) ( * 7700 ) M2_M1 
+  NEW metal1 ( 6160 6600 ) M2_M1 
+  NEW metal2 ( 6160 6600 ) ( * 7500 ) M3_M2 
+  NEW metal3 ( 6160 7500 ) ( 6480 * ) M3_M2 
+  NEW metal2 ( 6480 7500 ) ( * 7700 ) ;
+- _94_
+  ( NOR2X1_28 B ) 
+  ( OAI21X1_9 Y ) 
++ ROUTED metal1 ( 6400 6600 ) ( 6240 * ) ;
+- _13_
+  ( DFFPOSX1_14 D ) 
+  ( NOR2X1_28 Y ) 
++ ROUTED metal1 ( 6400 5500 ) M2_M1 
+  NEW metal2 ( 6400 5500 ) ( * 6200 ) M2_M1 ;
+- _95_
+  ( AOI21X1_7 A ) 
+  ( OAI21X1_10 Y ) 
++ ROUTED metal1 ( 8000 6600 ) M2_M1 
+  NEW metal2 ( 8000 6600 ) ( 7920 * ) M3_M2 
+  NEW metal3 ( 7920 6600 ) ( 7600 * ) M3_M2 
+  NEW metal2 ( 7600 6600 ) ( 7520 * ) M2_M1 
+  NEW metal1 ( 7520 6600 ) ( 7280 * ) ;
+- _96_
+  ( AOI21X1_7 B ) 
+  ( NAND2X1_16 Y ) 
++ ROUTED metal1 ( 8080 6700 ) ( 7840 * ) ;
+- _14_
+  ( DFFPOSX1_15 D ) 
+  ( AOI21X1_7 Y ) 
++ ROUTED metal1 ( 8000 7490 ) M2_M1 
+  NEW metal2 ( 8000 7490 ) ( * 7400 ) M3_M2 
+  NEW metal3 ( 8000 7400 ) ( * 7500 ) ( 8160 * ) M3_M2 
+  NEW metal2 ( 8160 7500 ) ( * 6900 ) M2_M1 ;
+- _97_
+  ( NOR2X1_30 A ) 
+  ( INVX1_15 A ) 
+  ( NOR2X1_29 A ) 
+  ( NAND2X1_17 Y ) 
++ ROUTED metal1 ( 6880 7300 ) M2_M1 
+  NEW metal2 ( 6880 7300 ) ( * 6900 ) M2_M1 
+  NEW metal1 ( 6960 7300 ) ( 6880 * ) 
+  NEW metal1 ( 6400 7300 ) M2_M1 
+  NEW metal2 ( 6400 7300 ) ( 6480 * ) M3_M2 
+  NEW metal3 ( 6480 7300 ) ( 6880 * ) M3_M2 ;
+- _98_
+  ( NAND3X1_15 C ) 
+  ( AOI21X1_8 B ) 
+  ( OAI21X1_11 A ) 
+  ( NOR2X1_29 Y ) 
++ ROUTED metal1 ( 8320 8400 ) M2_M1 
+  NEW metal2 ( 8320 8400 ) ( * 8300 ) M3_M2 
+  NEW metal3 ( 8320 8300 ) ( * 8400 ) ( 7280 * ) M3_M2 
+  NEW metal2 ( 7280 8400 ) ( * 7900 ) M2_M1 
+  NEW metal1 ( 7280 7900 ) ( 7120 * ) 
+  NEW metal1 ( 8720 8700 ) M2_M1 
+  NEW metal2 ( 8720 8700 ) ( * 8400 ) M3_M2 
+  NEW metal3 ( 8720 8400 ) ( 8320 * ) 
+  NEW metal1 ( 8960 8700 ) M2_M1 
+  NEW metal2 ( 8960 8700 ) ( * 8400 ) M3_M2 
+  NEW metal3 ( 8960 8400 ) ( 8720 * ) ;
+- _99_
+  ( AOI21X1_8 C ) 
+  ( OAI21X1_11 Y ) 
++ ROUTED metal1 ( 8800 8800 ) M2_M1 
+  NEW metal2 ( 8800 8800 ) ( * 8700 ) M3_M2 
+  NEW metal3 ( 8800 8700 ) ( 8480 * ) M3_M2 
+  NEW metal2 ( 8480 8700 ) ( 8560 * ) M2_M1 ;
+- _15_
+  ( DFFPOSX1_16 D ) 
+  ( AOI21X1_8 Y ) 
++ ROUTED metal1 ( 9680 8600 ) M2_M1 
+  NEW metal2 ( 9680 8600 ) ( 9600 * ) M3_M2 
+  NEW metal3 ( 9600 8600 ) ( 8800 * ) M3_M2 
+  NEW metal2 ( 8800 8600 ) ( 8880 * ) M2_M1 ;
+- _100_
+  ( NAND3X1_14 B ) 
+  ( INVX1_15 Y ) 
++ ROUTED metal1 ( 6640 7500 ) M2_M1 
+  NEW metal2 ( 6640 7500 ) ( 6720 * ) M3_M2 
+  NEW metal3 ( 6720 7500 ) ( 6800 * ) M3_M2 
+  NEW metal2 ( 6800 7500 ) ( 6880 * ) M2_M1 
+  NEW metal1 ( 6880 7500 ) ( 6800 * ) ;
+- _101_
+  ( NAND2X1_18 B ) 
+  ( NAND3X1_14 Y ) 
++ ROUTED metal1 ( 7440 8500 ) M2_M1 
+  NEW metal2 ( 7440 8500 ) ( 7360 * ) M3_M2 
+  NEW metal3 ( 7360 8500 ) ( 6640 * ) M3_M2 
+  NEW metal2 ( 6640 8500 ) ( * 7900 ) M2_M1 ;
+- _102_
+  ( AOI21X1_9 B ) 
+  ( NAND2X1_18 Y ) 
++ ROUTED metal1 ( 7840 8700 ) M2_M1 
+  NEW metal2 ( 7840 8700 ) ( * 8600 ) M3_M2 
+  NEW metal3 ( 7840 8600 ) ( 7520 * ) M3_M2 
+  NEW metal2 ( 7520 8600 ) ( 7440 * ) M2_M1 
+  NEW metal1 ( 7440 8600 ) ( 7520 * ) ;
+- _103_
+  ( NAND3X1_15 A ) 
+  ( INVX1_16 Y ) 
++ ROUTED metal1 ( 8160 8500 ) ( 8080 * ) ;
+- _104_
+  ( AOI21X1_9 A ) 
+  ( NAND3X1_15 Y ) 
++ ROUTED metal1 ( 7920 8600 ) M2_M1 
+  NEW metal2 ( 7920 8600 ) ( * 8300 ) M3_M2 
+  NEW metal3 ( 7920 8300 ) ( 8240 * ) M3_M2 
+  NEW metal2 ( 8240 8300 ) ( * 8400 ) M2_M1 
+  NEW metal1 ( 8240 8400 ) ( * 8300 ) ;
+- _16_
+  ( DFFPOSX1_17 D ) 
+  ( AOI21X1_9 Y ) 
++ ROUTED metal1 ( 6960 8610 ) M2_M1 
+  NEW metal2 ( 6960 8610 ) ( * 8900 ) M3_M2 
+  NEW metal3 ( 6960 8900 ) ( 7840 * ) M3_M2 
+  NEW metal2 ( 7840 8900 ) ( 7760 * ) M2_M1 ;
+- _105_
+  ( NOR2X1_30 B ) 
+  ( NAND2X1_19 Y ) 
++ ROUTED metal1 ( 6240 7500 ) ( 6080 * ) ;
+- _106_
+  ( NAND2X1_20 B ) 
+  ( NOR2X1_30 Y ) 
++ ROUTED metal1 ( 5120 7600 ) ( 5200 * ) M2_M1 
+  NEW metal2 ( 5200 7600 ) ( 5280 * ) ( * 7300 ) M3_M2 
+  NEW metal3 ( 5280 7300 ) ( 6240 * ) M3_M2 
+  NEW metal2 ( 6240 7300 ) ( * 7400 ) M2_M1 
+  NEW metal1 ( 6240 7400 ) ( * 7300 ) ( 6320 * ) ;
+- _107_
+  ( NOR3X1_2 B ) 
+  ( NAND2X1_20 Y ) 
++ ROUTED metal1 ( 5120 6700 ) M2_M1 
+  NEW metal2 ( 5120 6700 ) ( * 7200 ) M2_M1 ;
+- _108_
+  ( NAND3X1_20 C ) 
+  ( NAND3X1_18 C ) 
+  ( NAND2X1_31 B ) 
+  ( NAND3X1_16 C ) 
+  ( NAND2X1_26 B ) 
+  ( NAND2X1_23 B ) 
+  ( NAND2X1_21 B ) 
+  ( AOI21X1_10 B ) 
+  ( OAI21X1_12 B ) 
+  ( NOR3X1_2 Y ) 
++ ROUTED metal1 ( 5840 3700 ) M2_M1 
+  NEW metal2 ( 5840 3700 ) ( * 4800 ) M3_M2 
+  NEW metal3 ( 5840 4800 ) ( 5440 * ) M3_M2 
+  NEW metal2 ( 5440 4800 ) ( * 6200 ) M2_M1 
+  NEW metal1 ( 4560 3600 ) M2_M1 
+  NEW metal2 ( 4560 3600 ) ( * 3800 ) M3_M2 
+  NEW metal3 ( 4560 3800 ) ( 5840 * ) M3_M2 
+  NEW metal1 ( 5920 2400 ) M2_M1 
+  NEW metal2 ( 5920 2400 ) ( 5840 * ) M3_M2 
+  NEW metal3 ( 5840 2400 ) ( * 2500 ) M4_M3 
+  NEW metal4 ( 5840 2500 ) ( * 3800 ) M4_M3 
+  NEW metal1 ( 8800 4500 ) M2_M1 
+  NEW metal2 ( 8800 4500 ) ( * 4400 ) M3_M2 
+  NEW metal3 ( 8800 4400 ) ( 5840 * ) M3_M2 
+  NEW metal1 ( 8800 6700 ) M2_M1 
+  NEW metal2 ( 8800 6700 ) ( * 4500 ) 
+  NEW metal1 ( 8720 5700 ) M2_M1 
+  NEW metal2 ( 8720 5700 ) ( 8800 * ) 
+  NEW metal1 ( 8480 6600 ) ( 8560 * ) M2_M1 
+  NEW metal2 ( 8560 6600 ) ( 8640 * ) M3_M2 
+  NEW metal3 ( 8640 6600 ) ( 8800 * ) M3_M2 
+  NEW metal1 ( 9600 6500 ) M2_M1 
+  NEW metal2 ( 9600 6500 ) ( * 6600 ) M3_M2 
+  NEW metal3 ( 9600 6600 ) ( 8800 * ) 
+  NEW metal1 ( 10320 3600 ) M2_M1 
+  NEW metal2 ( 10320 3600 ) ( * 3900 ) M3_M2 
+  NEW metal3 ( 10320 3900 ) ( 8800 * ) M3_M2 
+  NEW metal2 ( 8800 3900 ) ( * 4400 ) ;
+- _109_
+  ( AOI21X1_10 C ) 
+  ( OAI21X1_12 Y ) 
++ ROUTED metal1 ( 8640 6800 ) M2_M1 
+  NEW metal2 ( 8640 6800 ) ( 8560 * ) M3_M2 
+  NEW metal3 ( 8560 6800 ) ( 8400 * ) M3_M2 
+  NEW metal2 ( 8400 6800 ) ( * 6700 ) M2_M1 ;
+- _17_
+  ( DFFPOSX1_18 D ) 
+  ( AOI21X1_10 Y ) 
++ ROUTED metal1 ( 8640 7500 ) ( 8720 * ) M2_M1 
+  NEW metal2 ( 8720 7500 ) ( * 6900 ) M2_M1 ;
+- _110_
+  ( XOR2X1_1 A ) 
+  ( NAND2X1_21 Y ) 
++ ROUTED metal1 ( 10160 6700 ) M2_M1 
+  NEW metal2 ( 10160 6700 ) ( * 6600 ) M3_M2 
+  NEW metal3 ( 10160 6600 ) ( * 6700 ) ( 9520 * ) M3_M2 
+  NEW metal2 ( 9520 6700 ) ( 9600 * ) M2_M1 
+  NEW metal1 ( 9600 6700 ) ( 9520 * ) ;
+- _111_
+  ( NOR2X1_31 B ) 
+  ( XOR2X1_1 Y ) 
++ ROUTED metal1 ( 10240 7500 ) M2_M1 
+  NEW metal2 ( 10240 7500 ) ( * 7100 ) M3_M2 
+  NEW metal3 ( 10240 7100 ) ( 10000 * ) M3_M2 
+  NEW metal2 ( 10000 7100 ) ( * 6900 ) M2_M1 
+  NEW metal1 ( 10000 6900 ) ( 9975 * ) ;
+- _18_
+  ( DFFPOSX1_19 D ) 
+  ( NOR2X1_31 Y ) 
++ ROUTED metal1 ( 9920 7490 ) M2_M1 
+  NEW metal2 ( 9920 7490 ) ( * 7600 ) M3_M2 
+  NEW metal3 ( 9920 7600 ) ( * 7500 ) ( 10320 * ) ( * 7600 ) M3_M2 
+  NEW metal2 ( 10320 7600 ) ( * 7500 ) M2_M1 ;
+- _112_
+  ( NOR2X1_33 A ) 
+  ( INVX1_17 A ) 
+  ( NAND2X1_22 Y ) 
++ ROUTED metal1 ( 10240 6800 ) M2_M1 
+  NEW metal2 ( 10240 6800 ) ( * 6900 ) M3_M2 
+  NEW metal3 ( 10240 6900 ) ( 9280 * ) M3_M2 
+  NEW metal2 ( 9280 6900 ) ( 9360 * ) M2_M1 
+  NEW metal1 ( 10160 4800 ) M2_M1 
+  NEW metal2 ( 10160 4800 ) ( * 4900 ) M3_M2 
+  NEW metal3 ( 10160 4900 ) ( * 4800 ) ( 10240 * ) M4_M3 
+  NEW metal4 ( 10240 4800 ) ( * 6900 ) M4_M3 ;
+- _113_
+  ( NAND2X1_23 A ) 
+  ( INVX1_17 Y ) 
++ ROUTED metal1 ( 10160 3400 ) M2_M1 
+  NEW metal2 ( 10160 3400 ) ( 10240 * ) ( * 6400 ) M2_M1 
+  NEW metal1 ( 10240 6400 ) ( 10320 * ) ;
+- _114_
+  ( NOR2X1_32 B ) 
+  ( OAI21X1_14 A ) 
+  ( AOI21X1_11 B ) 
+  ( OAI21X1_13 B ) 
+  ( NAND2X1_23 Y ) 
++ ROUTED metal1 ( 10080 3400 ) ( * 3500 ) ( 10240 * ) 
+  NEW metal1 ( 8880 3500 ) M2_M1 
+  NEW metal2 ( 8880 3500 ) ( * 3400 ) M3_M2 
+  NEW metal3 ( 8880 3400 ) ( 10080 * ) ( * 3500 ) M3_M2 
+  NEW metal2 ( 10080 3500 ) ( * 3400 ) M2_M1 
+  NEW metal1 ( 8000 3400 ) M2_M1 
+  NEW metal2 ( 8000 3400 ) ( 8080 * ) M3_M2 
+  NEW metal3 ( 8080 3400 ) ( 8880 * ) 
+  NEW metal1 ( 7600 3500 ) M2_M1 
+  NEW metal2 ( 7600 3500 ) ( * 3400 ) M3_M2 
+  NEW metal3 ( 7600 3400 ) ( 8080 * ) ;
+- _115_
+  ( AOI21X1_11 C ) 
+  ( OAI21X1_13 Y ) 
++ ROUTED metal1 ( 7840 3300 ) ( 7760 * ) ;
+- _19_
+  ( DFFPOSX1_20 D ) 
+  ( AOI21X1_11 Y ) 
++ ROUTED metal1 ( 8720 2610 ) M2_M1 
+  NEW metal2 ( 8720 2610 ) ( * 2500 ) M3_M2 
+  NEW metal3 ( 8720 2500 ) ( * 2600 ) ( 7840 * ) M3_M2 
+  NEW metal2 ( 7840 2600 ) ( * 3400 ) M2_M1 
+  NEW metal1 ( 7840 3400 ) ( 7920 * ) ;
+- _116_
+  ( AOI21X1_12 A ) 
+  ( OAI21X1_14 Y ) 
++ ROUTED metal1 ( 10080 8600 ) M2_M1 
+  NEW metal2 ( 10080 8600 ) ( * 8500 ) M3_M2 
+  NEW metal3 ( 10080 8500 ) ( * 8600 ) M4_M3 
+  NEW metal4 ( 10080 8600 ) ( * 4700 ) M4_M3 
+  NEW metal3 ( 10080 4700 ) ( 10000 * ) M3_M2 
+  NEW metal2 ( 10000 4700 ) ( * 3900 ) M2_M1 
+  NEW metal1 ( 10000 3900 ) ( 9985 * ) ;
+- _117_
+  ( NAND2X1_24 B ) 
+  ( NOR2X1_32 Y ) 
++ ROUTED metal1 ( 8960 3675 ) ( * 3700 ) ( 8880 * ) ;
+- _118_
+  ( AOI21X1_12 B ) 
+  ( NAND2X1_24 Y ) 
++ ROUTED metal1 ( 10160 8700 ) M2_M1 
+  NEW metal2 ( 10160 8700 ) ( 10080 * ) M3_M2 
+  NEW metal3 ( 10080 8700 ) ( 10000 * ) M4_M3 
+  NEW metal4 ( 10000 8700 ) ( * 4200 ) M4_M3 
+  NEW metal3 ( 10000 4200 ) ( 9040 * ) M3_M2 
+  NEW metal2 ( 9040 4200 ) ( * 3900 ) M2_M1 ;
+- _20_
+  ( DFFPOSX1_21 D ) 
+  ( AOI21X1_12 Y ) 
++ ROUTED metal1 ( 10080 2610 ) M2_M1 
+  NEW metal2 ( 10080 2610 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 10080 2700 ) ( * 2600 ) ( 10160 * ) M4_M3 
+  NEW metal4 ( 10160 2600 ) ( * 7700 ) M4_M3 
+  NEW metal3 ( 10160 7700 ) ( 10320 * ) M3_M2 
+  NEW metal2 ( 10320 7700 ) ( * 8200 ) M2_M1 ;
+- _119_
+  ( NOR2X1_33 B ) 
+  ( NAND2X1_25 Y ) 
++ ROUTED metal1 ( 10000 4600 ) ( 9920 * ) M2_M1 
+  NEW metal2 ( 9920 4600 ) ( 9840 * ) M3_M2 
+  NEW metal3 ( 9840 4600 ) ( 9680 * ) M3_M2 
+  NEW metal2 ( 9680 4600 ) ( * 3900 ) M2_M1 ;
+- _120_
+  ( NAND2X1_30 A ) 
+  ( NAND3X1_16 A ) 
+  ( NAND2X1_26 A ) 
+  ( NOR2X1_33 Y ) 
++ ROUTED metal1 ( 8960 4700 ) M2_M1 
+  NEW metal2 ( 8960 4700 ) ( * 4800 ) M3_M2 
+  NEW metal3 ( 8960 4800 ) ( 10080 * ) ( * 4900 ) M3_M2 
+  NEW metal2 ( 10080 4900 ) ( * 4800 ) M2_M1 
+  NEW metal1 ( 8560 5600 ) M2_M1 
+  NEW metal2 ( 8560 5600 ) ( * 5100 ) M3_M2 
+  NEW metal3 ( 8560 5100 ) ( 8960 * ) M3_M2 
+  NEW metal2 ( 8960 5100 ) ( * 4800 ) 
+  NEW metal1 ( 8240 2700 ) M2_M1 
+  NEW metal2 ( 8240 2700 ) ( 8320 * ) M3_M2 
+  NEW metal3 ( 8320 2700 ) ( 8960 * ) M3_M2 
+  NEW metal2 ( 8960 2700 ) ( * 4700 ) ;
+- _121_
+  ( NOR2X1_34 B ) 
+  ( OAI21X1_16 A ) 
+  ( AOI21X1_13 B ) 
+  ( OAI21X1_15 B ) 
+  ( NAND2X1_26 Y ) 
++ ROUTED metal1 ( 9040 4600 ) ( 8880 * ) 
+  NEW metal1 ( 8880 5400 ) M2_M1 
+  NEW metal2 ( 8880 5400 ) ( * 4900 ) M2_M1 
+  NEW metal1 ( 8880 4900 ) ( 8865 * ) 
+  NEW metal1 ( 8400 5500 ) M2_M1 
+  NEW metal2 ( 8400 5500 ) ( * 5200 ) M3_M2 
+  NEW metal3 ( 8400 5200 ) ( 8880 * ) M3_M2 
+  NEW metal1 ( 8080 5400 ) M2_M1 
+  NEW metal2 ( 8080 5400 ) ( * 5200 ) M3_M2 
+  NEW metal3 ( 8080 5200 ) ( 8400 * ) ;
+- _122_
+  ( AOI21X1_13 C ) 
+  ( OAI21X1_15 Y ) 
++ ROUTED metal1 ( 7920 5300 ) M2_M1 
+  NEW metal2 ( 7920 5300 ) ( 8000 * ) M3_M2 
+  NEW metal3 ( 8000 5300 ) ( 8240 * ) ( * 5400 ) M3_M2 
+  NEW metal2 ( 8240 5400 ) ( * 5300 ) M2_M1 ;
+- _21_
+  ( DFFPOSX1_22 D ) 
+  ( AOI21X1_13 Y ) 
++ ROUTED metal1 ( 7120 5500 ) M2_M1 
+  NEW metal2 ( 7120 5500 ) ( 7200 * ) M3_M2 
+  NEW metal3 ( 7200 5500 ) ( 7760 * ) M3_M2 
+  NEW metal2 ( 7760 5500 ) ( 7840 * ) M2_M1 
+  NEW metal1 ( 7840 5500 ) ( 7920 * ) ;
+- _123_
+  ( AOI21X1_14 A ) 
+  ( OAI21X1_16 Y ) 
++ ROUTED metal1 ( 9200 5500 ) ( 9040 * ) ;
+- _124_
+  ( NAND2X1_27 B ) 
+  ( NOR2X1_34 Y ) 
++ ROUTED metal1 ( 9600 4425 ) ( 9440 * ) M2_M1 
+  NEW metal2 ( 9440 4400 ) ( * 4500 ) M3_M2 
+  NEW metal3 ( 9440 4500 ) ( 9120 * ) ( * 4400 ) M3_M2 
+  NEW metal2 ( 9120 4400 ) ( * 4500 ) M2_M1 ;
+- _125_
+  ( AOI21X1_14 B ) 
+  ( NAND2X1_27 Y ) 
++ ROUTED metal1 ( 9280 5400 ) M2_M1 
+  NEW metal2 ( 9280 5400 ) ( * 5300 ) M3_M2 
+  NEW metal3 ( 9280 5300 ) ( 9600 * ) M3_M2 
+  NEW metal2 ( 9600 5300 ) ( * 4900 ) M2_M1 ;
+- _22_
+  ( DFFPOSX1_23 D ) 
+  ( AOI21X1_14 Y ) 
++ ROUTED metal1 ( 9760 5490 ) M2_M1 
+  NEW metal2 ( 9760 5490 ) ( * 5600 ) M3_M2 
+  NEW metal3 ( 9760 5600 ) ( * 5500 ) ( 9440 * ) M3_M2 
+  NEW metal2 ( 9440 5500 ) ( * 5400 ) M2_M1 
+  NEW metal1 ( 9440 5400 ) ( * 5500 ) ;
+- _126_
+  ( OAI21X1_18 B ) 
+  ( AOI21X1_15 A ) 
+  ( OAI21X1_17 A ) 
+  ( INVX2_8 Y ) 
++ ROUTED metal1 ( 8880 600 ) ( 8720 * ) 
+  NEW metal1 ( 8880 1500 ) M2_M1 
+  NEW metal2 ( 8880 1500 ) ( * 600 ) M2_M1 
+  NEW metal1 ( 8800 1400 ) ( 8880 * ) M2_M1 ;
+- _127_
+  ( NOR2X1_35 A ) 
+  ( INVX1_18 A ) 
+  ( NAND2X1_28 Y ) 
++ ROUTED metal1 ( 8320 2800 ) M2_M1 
+  NEW metal2 ( 8320 2800 ) ( * 3300 ) ( 8400 * ) ( * 4600 ) ( 8480 * ) M2_M1 
+  NEW metal1 ( 8480 4600 ) ( 8640 * ) 
+  NEW metal1 ( 8080 1300 ) M2_M1 
+  NEW metal2 ( 8080 1300 ) ( 8160 * ) ( * 2800 ) M3_M2 
+  NEW metal3 ( 8160 2800 ) ( 8320 * ) M3_M2 ;
+- _128_
+  ( NAND3X1_16 B ) 
+  ( INVX1_18 Y ) 
++ ROUTED metal1 ( 8640 5500 ) M2_M1 
+  NEW metal2 ( 8640 5500 ) ( * 5400 ) M3_M2 
+  NEW metal3 ( 8640 5400 ) ( * 5500 ) M4_M3 
+  NEW metal4 ( 8640 5500 ) ( * 3200 ) M4_M3 
+  NEW metal3 ( 8640 3200 ) ( 8400 * ) M3_M2 
+  NEW metal2 ( 8400 3200 ) ( * 2900 ) M2_M1 ;
+- _129_
+  ( INVX1_20 A ) 
+  ( OAI21X1_18 A ) 
+  ( AOI21X1_15 B ) 
+  ( OAI21X1_17 B ) 
+  ( NAND3X1_16 Y ) 
++ ROUTED metal1 ( 8720 1500 ) ( 8800 * ) M2_M1 
+  NEW metal2 ( 8800 1500 ) ( * 3700 ) M3_M2 
+  NEW metal3 ( 8800 3700 ) ( 8640 * ) M3_M2 
+  NEW metal2 ( 8640 3700 ) ( * 5200 ) M2_M1 
+  NEW metal1 ( 8640 5200 ) ( 8720 * ) 
+  NEW metal1 ( 8800 700 ) M2_M1 
+  NEW metal2 ( 8800 700 ) ( * 1500 ) 
+  NEW metal1 ( 8960 1400 ) M2_M1 
+  NEW metal2 ( 8960 1400 ) ( * 1500 ) M3_M2 
+  NEW metal3 ( 8960 1500 ) ( * 1400 ) ( 8800 * ) M3_M2 
+  NEW metal1 ( 8560 800 ) M2_M1 
+  NEW metal2 ( 8560 800 ) ( * 900 ) M3_M2 
+  NEW metal3 ( 8560 900 ) ( 8800 * ) M3_M2 ;
+- _130_
+  ( AOI21X1_15 C ) 
+  ( OAI21X1_17 Y ) 
++ ROUTED metal1 ( 9120 1300 ) M2_M1 
+  NEW metal2 ( 9120 1300 ) ( 9040 * ) M3_M2 
+  NEW metal3 ( 9040 1300 ) ( 8640 * ) M3_M2 
+  NEW metal2 ( 8640 1300 ) ( * 1400 ) M2_M1 ;
+- _23_
+  ( DFFPOSX1_24 D ) 
+  ( AOI21X1_15 Y ) 
++ ROUTED metal1 ( 10000 1500 ) M2_M1 
+  NEW metal2 ( 10000 1500 ) ( 9920 * ) M3_M2 
+  NEW metal3 ( 9920 1500 ) ( 9120 * ) M3_M2 
+  NEW metal2 ( 9120 1500 ) ( * 1400 ) M2_M1 
+  NEW metal1 ( 9120 1400 ) ( * 1500 ) ;
+- _131_
+  ( AOI21X1_16 A ) 
+  ( OAI21X1_18 Y ) 
++ ROUTED metal1 ( 9120 600 ) ( 8960 * ) ;
+- _132_
+  ( NAND3X1_17 A ) 
+  ( INVX1_19 Y ) 
++ ROUTED metal1 ( 8160 500 ) ( 8080 * ) ;
+- _133_
+  ( NAND3X1_17 C ) 
+  ( INVX1_20 Y ) 
++ ROUTED metal1 ( 8320 400 ) M2_M1 
+  NEW metal2 ( 8320 400 ) ( 8400 * ) M3_M2 
+  NEW metal3 ( 8400 400 ) ( 8480 * ) M3_M2 
+  NEW metal2 ( 8480 400 ) ( 8560 * ) M2_M1 
+  NEW metal1 ( 8560 400 ) ( 8480 * ) ;
+- _134_
+  ( AOI21X1_16 B ) 
+  ( NAND3X1_17 Y ) 
++ ROUTED metal1 ( 9200 700 ) M2_M1 
+  NEW metal2 ( 9200 700 ) ( 9120 * ) M3_M2 
+  NEW metal3 ( 9120 700 ) ( 8320 * ) M3_M2 
+  NEW metal2 ( 8320 700 ) ( 8400 * ) M2_M1 
+  NEW metal1 ( 8400 700 ) ( 8375 * ) ;
+- _24_
+  ( DFFPOSX1_25 D ) 
+  ( AOI21X1_16 Y ) 
++ ROUTED metal1 ( 10000 600 ) ( 9840 * ) M2_M1 
+  NEW metal2 ( 9840 600 ) ( 9760 * ) M3_M2 
+  NEW metal3 ( 9760 600 ) ( 9360 * ) M3_M2 
+  NEW metal2 ( 9360 600 ) ( * 700 ) M2_M1 
+  NEW metal1 ( 9360 700 ) ( * 600 ) ;
+- _135_
+  ( NOR2X1_35 B ) 
+  ( NAND2X1_29 Y ) 
++ ROUTED metal1 ( 8240 1500 ) ( 8400 * ) ;
+- _136_
+  ( NAND2X1_30 B ) 
+  ( NOR2X1_35 Y ) 
++ ROUTED metal1 ( 8080 2500 ) M2_M1 
+  NEW metal2 ( 8080 2500 ) ( * 1500 ) M2_M1 
+  NEW metal1 ( 8080 1500 ) ( 8160 * ) ;
+- _137_
+  ( INVX2_9 A ) 
+  ( NAND2X1_30 Y ) 
++ ROUTED metal1 ( 8000 2700 ) ( 8160 * ) ;
+- _138_
+  ( NAND3X1_20 A ) 
+  ( NAND3X1_18 A ) 
+  ( NAND2X1_31 A ) 
+  ( INVX2_9 Y ) 
++ ROUTED metal1 ( 5760 2500 ) M2_M1 
+  NEW metal2 ( 5760 2500 ) ( * 2800 ) M3_M2 
+  NEW metal3 ( 5760 2800 ) ( 7920 * ) ( * 2900 ) M3_M2 
+  NEW metal2 ( 7920 2900 ) ( * 2800 ) M2_M1 
+  NEW metal1 ( 6000 3600 ) M2_M1 
+  NEW metal2 ( 6000 3600 ) ( * 3400 ) M3_M2 
+  NEW metal3 ( 6000 3400 ) ( 5760 * ) M3_M2 
+  NEW metal2 ( 5760 3400 ) ( * 2800 ) 
+  NEW metal1 ( 4720 3400 ) M2_M1 
+  NEW metal2 ( 4720 3400 ) ( * 2800 ) M3_M2 
+  NEW metal3 ( 4720 2800 ) ( 5760 * ) ;
+- _139_
+  ( NOR2X1_36 B ) 
+  ( OAI21X1_20 A ) 
+  ( AOI21X1_17 B ) 
+  ( OAI21X1_19 B ) 
+  ( NAND2X1_31 Y ) 
++ ROUTED metal1 ( 4640 4700 ) M2_M1 
+  NEW metal2 ( 4640 4700 ) ( * 3900 ) M2_M1 
+  NEW metal1 ( 4960 4600 ) M2_M1 
+  NEW metal2 ( 4960 4600 ) ( * 4700 ) M3_M2 
+  NEW metal3 ( 4960 4700 ) ( 4640 * ) M3_M2 
+  NEW metal1 ( 5760 4600 ) M2_M1 
+  NEW metal2 ( 5760 4600 ) ( * 4500 ) M3_M2 
+  NEW metal3 ( 5760 4500 ) ( 4960 * ) M3_M2 
+  NEW metal2 ( 4960 4500 ) ( * 4600 ) 
+  NEW metal1 ( 5680 4700 ) ( 5760 * ) ( * 4600 ) ;
+- _140_
+  ( AOI21X1_17 C ) 
+  ( OAI21X1_19 Y ) 
++ ROUTED metal1 ( 4480 4800 ) M2_M1 
+  NEW metal2 ( 4480 4800 ) ( * 4900 ) M3_M2 
+  NEW metal3 ( 4480 4900 ) ( 4880 * ) M3_M2 
+  NEW metal2 ( 4880 4900 ) ( 4800 * ) M2_M1 ;
+- _25_
+  ( DFFPOSX1_26 D ) 
+  ( AOI21X1_17 Y ) 
++ ROUTED metal1 ( 3680 3500 ) M2_M1 
+  NEW metal2 ( 3680 3500 ) ( * 3900 ) M3_M2 
+  NEW metal3 ( 3680 3900 ) ( 4480 * ) M3_M2 
+  NEW metal2 ( 4480 3900 ) ( * 4200 ) M2_M1 ;
+- _141_
+  ( AOI21X1_18 A ) 
+  ( OAI21X1_20 Y ) 
++ ROUTED metal1 ( 5360 4600 ) ( 5520 * ) ;
+- _142_
+  ( NAND2X1_32 B ) 
+  ( NOR2X1_36 Y ) 
++ ROUTED metal1 ( 6000 4500 ) ( * 4600 ) ( 5840 * ) ;
+- _143_
+  ( AOI21X1_18 B ) 
+  ( NAND2X1_32 Y ) 
++ ROUTED metal1 ( 5280 4700 ) M2_M1 
+  NEW metal2 ( 5280 4700 ) ( * 4900 ) M3_M2 
+  NEW metal3 ( 5280 4900 ) ( 6080 * ) M3_M2 
+  NEW metal2 ( 6080 4900 ) ( 6000 * ) M2_M1 ;
+- _26_
+  ( DFFPOSX1_27 D ) 
+  ( AOI21X1_18 Y ) 
++ ROUTED metal1 ( 5200 5500 ) M2_M1 
+  NEW metal2 ( 5200 5500 ) ( * 4900 ) M2_M1 ;
+- _144_
+  ( OAI21X1_22 B ) 
+  ( AOI21X1_19 A ) 
+  ( OAI21X1_21 A ) 
+  ( INVX2_10 Y ) 
++ ROUTED metal1 ( 6400 3500 ) M2_M1 
+  NEW metal2 ( 6400 3500 ) ( * 4200 ) M2_M1 
+  NEW metal1 ( 7680 4600 ) M2_M1 
+  NEW metal2 ( 7680 4600 ) ( * 4500 ) M3_M2 
+  NEW metal3 ( 7680 4500 ) ( 6400 * ) M3_M2 
+  NEW metal2 ( 6400 4500 ) ( * 4200 ) 
+  NEW metal1 ( 8000 4700 ) M2_M1 
+  NEW metal2 ( 8000 4700 ) ( * 4500 ) M3_M2 
+  NEW metal3 ( 8000 4500 ) ( 7680 * ) ;
+- _145_
+  ( NOR2X1_37 A ) 
+  ( INVX1_21 A ) 
+  ( NAND2X1_33 Y ) 
++ ROUTED metal1 ( 5600 3300 ) M2_M1 
+  NEW metal2 ( 5600 3300 ) ( * 3200 ) M3_M2 
+  NEW metal3 ( 5600 3200 ) ( 4320 * ) M3_M2 
+  NEW metal2 ( 4320 3200 ) ( 4400 * ) M2_M1 
+  NEW metal1 ( 4400 3200 ) ( 4385 * ) 
+  NEW metal1 ( 5680 2800 ) M2_M1 
+  NEW metal2 ( 5680 2800 ) ( * 3200 ) ( 5600 * ) ;
+- _146_
+  ( NAND3X1_18 B ) 
+  ( INVX1_21 Y ) 
++ ROUTED metal1 ( 5920 3500 ) M2_M1 
+  NEW metal2 ( 5920 3500 ) ( 5840 * ) M3_M2 
+  NEW metal3 ( 5840 3500 ) ( 5680 * ) M3_M2 
+  NEW metal2 ( 5680 3500 ) ( 5600 * ) M2_M1 
+  NEW metal1 ( 5600 3500 ) ( 5680 * ) ;
+- _147_
+  ( INVX1_23 A ) 
+  ( OAI21X1_22 A ) 
+  ( AOI21X1_19 B ) 
+  ( OAI21X1_21 B ) 
+  ( NAND3X1_18 Y ) 
++ ROUTED metal1 ( 6480 3400 ) M2_M1 
+  NEW metal2 ( 6480 3400 ) ( * 3800 ) M3_M2 
+  NEW metal3 ( 6480 3800 ) ( 5920 * ) M3_M2 
+  NEW metal2 ( 5920 3800 ) ( * 3700 ) M2_M1 
+  NEW metal1 ( 5920 3700 ) ( * 3800 ) 
+  NEW metal1 ( 7280 3300 ) M2_M1 
+  NEW metal2 ( 7280 3300 ) ( * 3800 ) M3_M2 
+  NEW metal3 ( 7280 3800 ) ( 6480 * ) 
+  NEW metal1 ( 7760 4700 ) M2_M1 
+  NEW metal2 ( 7760 4700 ) ( * 3800 ) M3_M2 
+  NEW metal3 ( 7760 3800 ) ( 7280 * ) 
+  NEW metal1 ( 8080 4600 ) M2_M1 
+  NEW metal2 ( 8080 4600 ) ( * 4700 ) M3_M2 
+  NEW metal3 ( 8080 4700 ) ( * 4600 ) ( 7760 * ) M3_M2 ;
+- _148_
+  ( AOI21X1_19 C ) 
+  ( OAI21X1_21 Y ) 
++ ROUTED metal1 ( 7920 4800 ) M2_M1 
+  NEW metal2 ( 7920 4800 ) ( 8000 * ) M3_M2 
+  NEW metal3 ( 8000 4800 ) ( 8160 * ) M3_M2 
+  NEW metal2 ( 8160 4800 ) ( * 4700 ) M2_M1 ;
+- _27_
+  ( DFFPOSX1_28 D ) 
+  ( AOI21X1_19 Y ) 
++ ROUTED metal1 ( 7200 4610 ) M2_M1 
+  NEW metal2 ( 7200 4610 ) ( * 4700 ) M3_M2 
+  NEW metal3 ( 7200 4700 ) ( 7840 * ) M3_M2 
+  NEW metal2 ( 7840 4700 ) ( 7920 * ) M2_M1 
+  NEW metal1 ( 7920 4700 ) ( 7840 * ) ;
+- _149_
+  ( AOI21X1_20 A ) 
+  ( OAI21X1_22 Y ) 
++ ROUTED metal1 ( 6560 3500 ) M2_M1 
+  NEW metal2 ( 6560 3500 ) ( * 3400 ) M3_M2 
+  NEW metal3 ( 6560 3400 ) ( * 3500 ) ( 6320 * ) ( * 3400 ) M3_M2 
+  NEW metal2 ( 6320 3400 ) ( * 3500 ) M2_M1 ;
+- _150_
+  ( NAND3X1_19 A ) 
+  ( INVX1_22 Y ) 
++ ROUTED metal1 ( 6880 3600 ) M2_M1 
+  NEW metal2 ( 6880 3600 ) ( * 3700 ) M3_M2 
+  NEW metal3 ( 6880 3700 ) ( 6160 * ) M3_M2 
+  NEW metal2 ( 6160 3700 ) ( 6080 * ) M2_M1 
+  NEW metal1 ( 6080 3700 ) ( 6160 * ) ;
+- _151_
+  ( NAND3X1_19 C ) 
+  ( INVX1_23 Y ) 
++ ROUTED metal1 ( 7040 3700 ) M2_M1 
+  NEW metal2 ( 7040 3700 ) ( 7120 * ) M3_M2 
+  NEW metal3 ( 7120 3700 ) ( 7200 * ) ( 7120 * ) M3_M2 
+  NEW metal2 ( 7120 3700 ) ( 7200 * ) M2_M1 ;
+- _152_
+  ( AOI21X1_20 B ) 
+  ( NAND3X1_19 Y ) 
++ ROUTED metal1 ( 6640 3400 ) M2_M1 
+  NEW metal2 ( 6640 3400 ) ( 6720 * ) M3_M2 
+  NEW metal3 ( 6720 3400 ) ( 6960 * ) M3_M2 
+  NEW metal2 ( 6960 3400 ) ( * 3300 ) M2_M1 
+  NEW metal1 ( 6960 3300 ) ( * 3400 ) ( 7040 * ) ( 7065 * ) ;
+- _28_
+  ( DFFPOSX1_29 D ) 
+  ( AOI21X1_20 Y ) 
++ ROUTED metal1 ( 6720 2610 ) M2_M1 
+  NEW metal2 ( 6720 2610 ) ( * 3200 ) M2_M1 ;
+- _153_
+  ( NOR2X1_37 B ) 
+  ( NAND2X1_34 Y ) 
++ ROUTED metal1 ( 5520 2600 ) ( * 2700 ) ( 5440 * ) M2_M1 
+  NEW metal2 ( 5440 2700 ) ( * 3200 ) M2_M1 
+  NEW metal1 ( 5440 3200 ) ( 5425 * ) ;
+- _154_
+  ( NAND3X1_20 B ) 
+  ( NOR2X1_37 Y ) 
++ ROUTED metal1 ( 5840 2600 ) M2_M1 
+  NEW metal2 ( 5840 2600 ) ( * 2700 ) M3_M2 
+  NEW metal3 ( 5840 2700 ) ( * 2600 ) ( 5680 * ) M3_M2 
+  NEW metal2 ( 5680 2600 ) ( * 2700 ) M2_M1 
+  NEW metal1 ( 5680 2700 ) ( * 2600 ) ( 5600 * ) ;
+- _155_
+  ( OAI21X1_25 A ) 
+  ( NOR3X1_3 C ) 
+  ( INVX1_24 A ) 
+  ( OAI21X1_24 A ) 
+  ( AOI21X1_21 B ) 
+  ( OAI21X1_23 B ) 
+  ( NAND3X1_20 Y ) 
++ ROUTED metal1 ( 6080 700 ) M2_M1 
+  NEW metal2 ( 6080 700 ) ( * 800 ) M3_M2 
+  NEW metal3 ( 6080 800 ) ( * 700 ) M4_M3 
+  NEW metal4 ( 6080 700 ) ( * 1600 ) M4_M3 
+  NEW metal3 ( 6080 1600 ) ( 6000 * ) M3_M2 
+  NEW metal2 ( 6000 1600 ) ( * 2200 ) M2_M1 
+  NEW metal1 ( 5600 800 ) M2_M1 
+  NEW metal2 ( 5600 800 ) ( 5680 * ) M3_M2 
+  NEW metal3 ( 5680 800 ) ( 6080 * ) 
+  NEW metal1 ( 4800 600 ) M2_M1 
+  NEW metal2 ( 4800 600 ) ( * 800 ) M3_M2 
+  NEW metal3 ( 4800 800 ) ( 5680 * ) 
+  NEW metal1 ( 4480 700 ) ( * 600 ) ( 4800 * ) 
+  NEW metal1 ( 7520 1400 ) ( 7360 * ) M2_M1 
+  NEW metal2 ( 7360 1400 ) ( * 1600 ) M3_M2 
+  NEW metal3 ( 7360 1600 ) ( 6080 * ) 
+  NEW metal1 ( 7840 1500 ) M2_M1 
+  NEW metal2 ( 7840 1500 ) ( * 1600 ) M3_M2 
+  NEW metal3 ( 7840 1600 ) ( 7360 * ) ;
+- _156_
+  ( AOI21X1_21 C ) 
+  ( OAI21X1_23 Y ) 
++ ROUTED metal1 ( 7680 1300 ) M2_M1 
+  NEW metal2 ( 7680 1300 ) ( 7760 * ) M3_M2 
+  NEW metal3 ( 7760 1300 ) ( 7920 * ) M3_M2 
+  NEW metal2 ( 7920 1300 ) ( * 1400 ) M2_M1 ;
+- _29_
+  ( DFFPOSX1_30 D ) 
+  ( AOI21X1_21 Y ) 
++ ROUTED metal1 ( 7600 600 ) M2_M1 
+  NEW metal2 ( 7600 600 ) ( * 1200 ) M2_M1 ;
+- _157_
+  ( AOI21X1_22 A ) 
+  ( OAI21X1_24 Y ) 
++ ROUTED metal1 ( 6400 600 ) ( 6240 * ) ;
+- _158_
+  ( NAND3X1_21 C ) 
+  ( INVX1_24 Y ) 
++ ROUTED metal1 ( 5840 400 ) M2_M1 
+  NEW metal2 ( 5840 400 ) ( 5760 * ) M3_M2 
+  NEW metal3 ( 5760 400 ) ( 5680 * ) M3_M2 
+  NEW metal2 ( 5680 400 ) ( 5600 * ) M2_M1 
+  NEW metal1 ( 5600 400 ) ( 5680 * ) ;
+- _159_
+  ( AOI21X1_22 B ) 
+  ( NAND3X1_21 Y ) 
++ ROUTED metal1 ( 6480 700 ) M2_M1 
+  NEW metal2 ( 6480 700 ) ( * 600 ) M3_M2 
+  NEW metal3 ( 6480 600 ) ( 6400 * ) M4_M3 
+  NEW metal4 ( 6400 600 ) ( 6480 * ) M5_M4 
+  NEW metal5 ( 6480 600 ) ( 6000 * ) M5_M4 
+  NEW metal4 ( 6000 600 ) ( * 700 ) M4_M3 
+  NEW metal3 ( 6000 700 ) ( 5920 * ) M3_M2 
+  NEW metal2 ( 5920 700 ) ( * 800 ) M2_M1 
+  NEW metal1 ( 5920 800 ) ( * 700 ) ( 5840 * ) ( * 705 ) ;
+- _30_
+  ( DFFPOSX1_31 D ) 
+  ( AOI21X1_22 Y ) 
++ ROUTED metal1 ( 6880 1500 ) ( 6800 * ) M2_M1 
+  NEW metal2 ( 6800 1500 ) ( * 1100 ) M3_M2 
+  NEW metal3 ( 6800 1100 ) ( 6560 * ) M3_M2 
+  NEW metal2 ( 6560 1100 ) ( * 900 ) M2_M1 ;
+- _160_
+  ( OAI21X1_25 C ) 
+  ( NOR3X1_3 A ) 
+  ( INVX1_25 Y ) 
++ ROUTED metal1 ( 4640 800 ) M2_M1 
+  NEW metal2 ( 4640 800 ) ( * 900 ) M3_M2 
+  NEW metal3 ( 4640 900 ) ( 5040 * ) M3_M2 
+  NEW metal2 ( 5040 900 ) ( 5120 * ) M2_M1 
+  NEW metal1 ( 5120 900 ) ( 5200 * ) 
+  NEW metal1 ( 4240 500 ) M2_M1 
+  NEW metal2 ( 4240 500 ) ( 4320 * ) M3_M2 
+  NEW metal3 ( 4320 500 ) ( 4640 * ) M3_M2 
+  NEW metal2 ( 4640 500 ) ( * 800 ) ;
+- _161_
+  ( OAI21X1_25 B ) 
+  ( NOR3X1_3 B ) 
+  ( NAND2X1_35 Y ) 
++ ROUTED metal1 ( 4720 700 ) M2_M1 
+  NEW metal2 ( 4720 700 ) ( * 600 ) M3_M2 
+  NEW metal3 ( 4720 600 ) ( * 700 ) ( 5280 * ) M3_M2 
+  NEW metal2 ( 5280 700 ) ( 5360 * ) M2_M1 
+  NEW metal1 ( 5360 700 ) ( 5440 * ) 
+  NEW metal1 ( 4400 600 ) M2_M1 
+  NEW metal2 ( 4400 600 ) ( 4480 * ) M3_M2 
+  NEW metal3 ( 4480 600 ) ( 4720 * ) ;
+- _162_
+  ( NOR2X1_39 B ) 
+  ( NOR2X1_38 A ) 
+  ( NOR3X1_3 Y ) 
++ ROUTED metal1 ( 4160 800 ) M2_M1 
+  NEW metal2 ( 4160 800 ) ( 4240 * ) M3_M2 
+  NEW metal3 ( 4240 800 ) ( 4720 * ) M3_M2 
+  NEW metal2 ( 4720 800 ) ( * 900 ) M2_M1 
+  NEW metal1 ( 3920 600 ) M2_M1 
+  NEW metal2 ( 3920 600 ) ( * 800 ) M3_M2 
+  NEW metal3 ( 3920 800 ) ( 4240 * ) ;
+- _163_
+  ( NAND2X1_36 B ) 
+  ( OAI21X1_25 Y ) 
++ ROUTED metal1 ( 3520 500 ) M2_M1 
+  NEW metal2 ( 3520 500 ) ( * 600 ) M3_M2 
+  NEW metal3 ( 3520 600 ) ( 4160 * ) M3_M2 
+  NEW metal2 ( 4160 600 ) ( 4240 * ) M2_M1 
+  NEW metal1 ( 4240 600 ) ( 4320 * ) ;
+- _164_
+  ( NOR2X1_38 B ) 
+  ( NAND2X1_36 Y ) 
++ ROUTED metal1 ( 4000 600 ) M2_M1 
+  NEW metal2 ( 4000 600 ) ( * 500 ) M3_M2 
+  NEW metal3 ( 4000 500 ) ( 3440 * ) M3_M2 
+  NEW metal2 ( 3440 500 ) ( 3360 * ) M2_M1 
+  NEW metal1 ( 3360 500 ) ( 3440 * ) ;
+- _31_
+  ( DFFPOSX1_32 D ) 
+  ( NOR2X1_38 Y ) 
++ ROUTED metal1 ( 4880 1490 ) M2_M1 
+  NEW metal2 ( 4880 1490 ) ( * 1400 ) M3_M2 
+  NEW metal3 ( 4880 1400 ) ( * 1500 ) ( 4080 * ) M3_M2 
+  NEW metal2 ( 4080 1500 ) ( * 900 ) M2_M1 ;
+- _165_
+  ( NOR2X1_39 A ) 
+  ( NAND2X1_37 Y ) 
++ ROUTED metal1 ( 3760 800 ) M2_M1 
+  NEW metal2 ( 3760 800 ) ( 3680 * ) M3_M2 
+  NEW metal3 ( 3680 800 ) ( 3520 * ) M3_M2 
+  NEW metal2 ( 3520 800 ) ( * 1200 ) M2_M1 
+  NEW metal1 ( 3520 1200 ) ( 3535 * ) ;
+- _32_
+  ( DFFPOSX1_33 D ) 
+  ( NOR2X1_39 Y ) 
++ ROUTED metal1 ( 4000 1500 ) M2_M1 
+  NEW metal2 ( 4000 1500 ) ( * 800 ) M2_M1 
+  NEW metal1 ( 4000 800 ) ( 3840 * ) ;
+- dout
+  ( PIN dout ) 
+  ( BUFX2_1 Y ) 
++ ROUTED metal3 ( -239 6500 ) ( 80 * ) M3_M2 
+  NEW metal2 ( 80 6500 ) ( * 6400 ) M2_M1 ;
+END NETS
+
+SPECIALNETS 47 ;
+- clk_bF$buf4
++ ROUTED metal1 40 ( 7760 2485 ) ( * 2540 ) ;
+- clk_bF$buf3
++ ROUTED metal1 40 ( 1505 7400 ) ( 1550 * ) ;
+- clk_bF$buf2
++ ROUTED metal1 40 ( 9055 7700 ) ( 8990 * ) 
+  NEW metal1 40 ( 9425 7700 ) ( 9490 * ) ;
+- clk_bF$buf0
+;
+- count[10]
++ ROUTED metal1 40 ( 960 8615 ) ( * 8570 ) ;
+- count[14]
++ ROUTED metal1 40 ( 9120 8615 ) ( * 8570 ) ;
+- count[3]
++ ROUTED metal1 40 ( 1985 1700 ) ( 2020 * ) 
+  NEW metal1 40 ( 800 2815 ) ( * 2740 ) ;
+- count[22]
++ ROUTED metal1 40 ( 9440 1530 ) ( * 1485 ) ;
+- count[26]
++ ROUTED metal1 40 ( 5360 3715 ) ( * 3660 ) 
+  NEW metal1 40 ( 6560 4685 ) ( * 4740 ) ;
+- count[15]
++ ROUTED metal1 40 ( 6480 8815 ) ( * 8740 ) ;
+- _121_
++ ROUTED metal1 40 ( 8895 4900 ) ( 8850 * ) ;
+- count[29]
++ ROUTED metal1 40 ( 6320 1330 ) ( * 1285 ) ;
+- _78_
++ ROUTED metal1 40 ( 5360 7715 ) ( * 7660 ) ;
+- _180_
++ ROUTED metal1 40 ( 6080 1485 ) ( * 1540 ) ;
+- count[30]
++ ROUTED metal1 40 ( 5360 1285 ) ( * 1360 ) ;
+- _36_
++ ROUTED metal1 40 ( 2625 4200 ) ( 2670 * ) ;
+- _81_
++ ROUTED metal1 40 ( 3615 7900 ) ( 3570 * ) ;
+- _92_
++ ROUTED metal1 40 ( 6735 6400 ) ( 6690 * ) ;
+- _145_
++ ROUTED metal1 40 ( 4415 3200 ) ( 4370 * ) ;
+- _169_
++ ROUTED metal1 40 ( 9055 6200 ) ( 9010 * ) ;
+- _189_
++ ROUTED metal1 40 ( 3905 7200 ) ( 3960 * ) ;
+- count[7]
++ ROUTED metal1 40 ( 4640 5360 ) ( * 5415 ) ;
+- _197_
++ ROUTED metal1 40 ( 2415 5200 ) ( 2370 * ) ;
+- _41_
++ ROUTED metal1 40 ( 2175 1900 ) ( 2130 * ) ;
+- _42_
++ ROUTED metal1 40 ( 3855 2700 ) ( 3800 * ) ;
+- _46_
+;
+- _47_
++ ROUTED metal1 40 ( 2065 900 ) ( 2110 * ) ;
+- _49_
+;
+- _60_
++ ROUTED metal1 40 ( 1745 400 ) ( 1790 * ) ;
+- _62_
++ ROUTED metal1 40 ( 1345 900 ) ( 1390 * ) ;
+- _70_
++ ROUTED metal1 40 ( 545 4400 ) ( 600 * ) ;
+- _72_
++ ROUTED metal1 40 ( 2065 5700 ) ( 2110 * ) ;
+- _76_
+;
+- _88_
+;
+- _111_
++ ROUTED metal1 40 ( 10015 6900 ) ( 9960 * ) ;
+- _116_
++ ROUTED metal1 40 ( 10015 3900 ) ( 9970 * ) ;
+- _117_
++ ROUTED metal1 40 ( 8960 3660 ) ( * 3715 ) ;
+- _124_
++ ROUTED metal1 40 ( 9600 4440 ) ;
+- _134_
++ ROUTED metal1 40 ( 8415 700 ) ( 8360 * ) ;
+- _152_
+;
+- _153_
++ ROUTED metal1 40 ( 5455 3200 ) ( 5410 * ) ;
+- _159_
++ ROUTED metal1 40 ( 5840 685 ) ( * 720 ) ;
+- _165_
++ ROUTED metal1 40 ( 3505 1200 ) ( 3550 * ) ;
+
+- vdd
++ FIXED metal1 40 ( 3040 50 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 50 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 50 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 50 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 50 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 2050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 2050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 2050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 2050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 2050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 2050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 2050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 2050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 2050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 2050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 4050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 4050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 4050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 4050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 4050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 4050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 4050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 4050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 4050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 4050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 6050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 6050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 6050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 6050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 6050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 6050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 6050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 6050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 6050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 6050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 8050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 8050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 8050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 8050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 8050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 3040 8050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 3040 8050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 3040 8050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 3040 8050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 3040 8050 ) ( * * ) viagen65_post
+  NEW metal6 160 ( 3040 -300 ) ( * 9300 )
+ ;
+- gnd
++ FIXED metal1 40 ( 7280 1050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 1050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 1050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 1050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 1050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 1050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 1050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 1050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 1050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 1050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 3050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 3050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 3050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 3050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 3050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 3050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 3050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 3050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 3050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 3050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 5050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 5050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 5050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 5050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 5050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 5050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 5050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 5050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 5050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 5050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 7050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 7050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 7050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 7050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 7050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 7050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 7050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 7050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 7050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 7050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 7280 9050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 7280 9050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 7280 9050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 7280 9050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 7280 9050 ) ( * * ) viagen65_post
+  NEW metal6 160 ( 7280 -300 ) ( * 9300 )
+ ;
+END SPECIALNETS
+END DESIGN
